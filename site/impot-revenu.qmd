@@ -19,6 +19,33 @@ par_enfant = ofp.valeur(tbs, "nombre_de_parts.par_enfant", DATE)
 limite_parts = ofp.valeur(tbs, "nombre_de_parts.limite_max", DATE)
 ```
 
+## Avant l'indépendance : l'héritage colonial (AOF)
+
+Avant 1960, la fiscalité directe du Sénégal relève du cadre colonial de
+l'[Afrique occidentale française](#g-aof). Son pilier est l'[impôt de capitation](#g-impot-capitation),
+un forfait par tête instauré au Sénégal par un décret impérial du 4 août 1860 et longtemps régressif
+[@diouf2005]. Dans l'entre-deux-guerres, la capitation fournit une part majeure des recettes
+publiques de l'AOF [@cogneau2018].
+
+Les impôts modernes sur le revenu ne se développent dans l'empire français qu'après 1945
+[@mesplesomps2022]. Le Sénégal fait figure d'exception précoce : un impôt sur le revenu y est
+introduit dès les années 1930 et finit par dépasser la capitation en rendement, des données
+d'imposition des revenus étant disponibles dès 1946 [@cogneau2018]. Le système s'inspire du modèle
+métropolitain : des [impôts cédulaires](#g-impot-cedulaire) par catégorie de revenu, coiffés d'une
+[surtaxe progressive](#g-surtaxe-progressive) sur le revenu global.
+
+À l'indépendance, le Sénégal hérite de cette architecture. La capitation ne disparaît que
+progressivement jusque dans les années 1970, remplacée par le prélèvement à la source sur les
+salaires [@mesplesomps2022]. L'imposition des revenus est ensuite refondue par le Code général des
+impôts de 1992 [@senegal1992cgi], puis par celui de 2012 (barème de l'article 173).
+
+::: {.callout-note title="À reconstituer via les Journaux officiels"}
+Les textes et barèmes précis des impôts cédulaires de l'AOF (traitements et salaires, bénéfices,
+valeurs mobilières) n'ont pas été retrouvés en ligne : ils restent à reconstituer dans les
+**Journaux officiels de l'AOF** et aux **Archives nationales du Sénégal** (séries S et T). Les JO
+sénégalais en ligne ne remontent qu'à **1960**.
+:::
+
 ## Le barème progressif
 
 Le revenu imposable est obtenu après abattements (voir plus bas) et arrondi au millier de francs
@@ -70,26 +97,15 @@ Markdown("\n".join(lignes))
 
 ### Continuités et ruptures du barème
 
-On remonte aussi loin que les textes le permettent (les Journaux officiels du Sénégal remontent
-à **1960**). Les périodes sont des **années de revenu**, et non les dates de publication des lois.
-La lignée du dispositif, rattachée à chaque texte :
+On remonte aussi loin que les textes le permettent. Les périodes sont des **années de revenu**, et
+non les dates de publication des lois. La lignée du dispositif, rattachée à chaque texte :
 
 ```{python}
 #| output: asis
-from socle import quarto
-chrono = [
-    {"periode": "Avant 1992", "nature": "CGI hérité depuis l'indépendance — barème à reconstituer",
-     "texte": "à reconstituer via les JO"},
-    {"periode": "à partir de 1992", "nature": "Nouveau Code général des impôts",
-     "texte": "loi n° 92-40 du 9 juillet 1992"},
-    {"periode": "2004", "nature": "Modifications du CGI (dont la contribution globale unique)",
-     "texte": "loi n° 2004-12 du 6 février 2004"},
-    {"periode": "revenus 2013", "nature": "Refonte du CGI : barème à 6 tranches (0 % à 40 %)",
-     "texte": "loi n° 2012-31 (art. 173), J.O. n° 6706", "rupture": True},
-    {"periode": "revenus 2022", "nature": "Tranches hautes : 40 % de 13,5 à 50 M, 43 % au-delà de 50 M",
-     "texte": "loi n° 2022-19, J.O. n° 7533 du 27 mai 2022", "rupture": True},
-]
-Markdown(quarto.chronologie(chrono))
+from socle import dispositif
+from socle.quarto import racine
+disp = dispositif.charger(racine() / "dispositifs" / "impot-revenu.yml")
+Markdown(dispositif.chronologie_md(disp))
 ```
 
 ::: {.callout-important title="Écart avec le droit en vigueur"}
@@ -123,11 +139,13 @@ plafond propres à chaque niveau de parts.
 
 ## Base législative {.unnumbered}
 
-::: {.callout-note title="Sources et références"}
-- **Barème** : Code général des impôts du Sénégal, **article 173** (loi n° 2012-31 du 31 décembre
-  2012, J.O. n° 6706, modifiée). Source officielle : [DGID — lois et règlements](https://www.dgid.sn/loi-reglement).
-- **Historique** : loi n° 92-40 du 9 juillet 1992 (CGI antérieur), loi n° 2004-12 du 6 février
-  2004, loi n° 2022-19 ; période 1960-1992 à reconstituer via les Journaux officiels.
-- **Abattements, parts et réduction pour charge de famille** : CGI, chapitre de l'impôt sur le
-  revenu des personnes physiques (articles 173-174).
-:::
+Les textes qui régissent le dispositif, du plus ancien au plus récent :
+
+```{python}
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```
+
+Les **abattements, parts et réduction pour charge de famille** relèvent du chapitre de l'impôt sur
+le revenu des personnes physiques du CGI (articles 173-174). Sur l'histoire coloniale de la
+fiscalité sénégalaise, voir @diouf2005 et @cogneau2018.

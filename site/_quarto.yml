@@ -10,6 +10,11 @@ book:
   chapters:
     - index.qmd
     - impot-revenu.qmd
+  appendices:
+    - _glossaire.qmd
+
+bibliography: references.json
+csl: precis.csl
 
 format:
   html:

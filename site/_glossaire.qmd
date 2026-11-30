@@ -1,0 +1,33 @@
+# Glossaire {.unnumbered}
+
+## Afrique occidentale française (AOF) {#g-aof}
+
+Fédération de colonies françaises (1895-1958) dont Dakar était la capitale, dotée d'un budget fédéral et de budgets territoriaux. Le cadre fiscal du Sénégal avant 1960 s'y rattache.
+
+## Impôt cédulaire {#g-impot-cedulaire}
+
+Impôt frappant séparément chaque catégorie (cédule) de revenu — traitements et salaires, bénéfices industriels et commerciaux, revenus des valeurs mobilières. Hérité du modèle français (lois de 1914-1917), il précède l'impôt synthétique sur le revenu global.
+
+*Voir aussi :* [Surtaxe progressive](#g-surtaxe-progressive), [Impôt de capitation](#g-impot-capitation).
+
+## Impôt de capitation {#g-impot-capitation}
+
+Impôt direct forfaitaire par tête, pilier de la fiscalité coloniale française. Instauré au Sénégal par décret impérial du 4 août 1860 ; longtemps régressif, il représentait une part majeure des recettes de l'AOF et n'a reculé qu'avec la généralisation des impôts sur le revenu.
+
+*Synonymes :* impôt personnel.
+
+*Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire).
+
+## Quotient familial {#g-quotient-familial}
+
+Mécanisme de parts qui module l'impôt selon la composition du foyer (conjoint, enfants à charge), traduit au Sénégal par une réduction pour charge de famille.
+
+*Synonymes :* parts.
+
+## Surtaxe progressive (IGR) {#g-surtaxe-progressive}
+
+Impôt progressif sur le revenu global venant coiffer les impôts cédulaires, ancêtre de l'impôt général sur le revenu (IGR). Le barème progressif actuel en est l'héritier.
+
+*Synonymes :* impôt général sur le revenu.
+
+*Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire).

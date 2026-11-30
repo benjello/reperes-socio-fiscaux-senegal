@@ -1,0 +1,65 @@
+# Glossaire du dépôt (français). Validé et rendu par socle.glossaire.
+# Chaque entrée : id (slug -> ancre #g-<id>), acronyme, statut, voir_aussi, fr{terme, definition, synonymes}.
+
+entries:
+  - id: impot-capitation
+    acronyme: null
+    statut: valide
+    references: [diouf2005, cogneau2018]
+    voir_aussi: [impot-cedulaire]
+    fr:
+      terme: Impôt de capitation
+      definition: >
+        Impôt direct forfaitaire par tête, pilier de la fiscalité coloniale française. Instauré au
+        Sénégal par décret impérial du 4 août 1860 ; longtemps régressif, il représentait une part
+        majeure des recettes de l'AOF et n'a reculé qu'avec la généralisation des impôts sur le revenu.
+      synonymes: [impôt personnel]
+
+  - id: impot-cedulaire
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [surtaxe-progressive, impot-capitation]
+    fr:
+      terme: Impôt cédulaire
+      definition: >
+        Impôt frappant séparément chaque catégorie (cédule) de revenu — traitements et salaires,
+        bénéfices industriels et commerciaux, revenus des valeurs mobilières. Hérité du modèle
+        français (lois de 1914-1917), il précède l'impôt synthétique sur le revenu global.
+      synonymes: []
+
+  - id: surtaxe-progressive
+    acronyme: IGR
+    statut: valide
+    references: []
+    voir_aussi: [impot-cedulaire]
+    fr:
+      terme: Surtaxe progressive
+      definition: >
+        Impôt progressif sur le revenu global venant coiffer les impôts cédulaires, ancêtre de
+        l'impôt général sur le revenu (IGR). Le barème progressif actuel en est l'héritier.
+      synonymes: [impôt général sur le revenu]
+
+  - id: aof
+    acronyme: AOF
+    statut: valide
+    references: [cogneau2018]
+    voir_aussi: []
+    fr:
+      terme: Afrique occidentale française
+      definition: >
+        Fédération de colonies françaises (1895-1958) dont Dakar était la capitale, dotée d'un budget
+        fédéral et de budgets territoriaux. Le cadre fiscal du Sénégal avant 1960 s'y rattache.
+      synonymes: []
+
+  - id: quotient-familial
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: []
+    fr:
+      terme: Quotient familial
+      definition: >
+        Mécanisme de parts qui module l'impôt selon la composition du foyer (conjoint, enfants à
+        charge), traduit au Sénégal par une réduction pour charge de famille.
+      synonymes: [parts]

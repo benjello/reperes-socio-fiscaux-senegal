@@ -1,0 +1,52 @@
+# Dispositif « impôt sur le revenu » du Sénégal — étapes datées et textes.
+# Validé par socle.dispositif ; alimente la chronologie ET la base législative de la page IR.
+# Dates = années de revenu. statut : verifie | annonce | a_reconstituer.
+
+id: impot-revenu
+titre: Impôt sur le revenu des personnes physiques
+etapes:
+  - periode: 1860-1960 (époque coloniale, AOF)
+    nature: >
+      Fiscalité directe coloniale : impôt de capitation (forfait par tête), puis apparition
+      d'impôts cédulaires sur le revenu dans les années 1930-1940. Barèmes et textes précis
+      à reconstituer dans les Journaux officiels de l'AOF.
+    statut: a_reconstituer
+    textes:
+      - loi: Décret impérial du 4 août 1860 (capitation au Sénégal), promulgué le 5 août 1861
+      - loi: Loi de finances du 13 avril 1900 (autonomie financière des colonies), art. 33
+
+  - periode: revenus 1992
+    nature: Code général des impôts refondant l'imposition des revenus
+    date_effet: "1992-07-09"
+    statut: verifie
+    textes:
+      - loi: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts
+        url: https://www.librairienumeriqueafricaine.com/sites/default/files/private/publications/9782917591000/htmls/SenFiscal/CGISenCorpsLivrel.026.01.html
+
+  - periode: revenus 2004
+    nature: Modifications du CGI (dont la contribution globale unique)
+    date_effet: "2004-02-06"
+    statut: annonce
+    textes:
+      - loi: Loi n° 2004-12 du 6 février 2004 modifiant le CGI
+
+  - periode: revenus 2013
+    nature: "Refonte du CGI : barème progressif à 6 tranches (0 % à 40 %)"
+    date_effet: "2013-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - loi: Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts
+        article: art. 173
+        jo: J.O. n° 6706 du 31-12-2012
+        url: https://www.dgid.sn/loi-reglement
+
+  - periode: revenus 2022
+    nature: "Tranches hautes : 40 % de 13,5 à 50 M FCFA, 43 % au-delà de 50 M"
+    date_effet: "2022-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - loi: Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)
+        article: art. 173
+        jo: J.O. n° 7533 du 27-05-2022
