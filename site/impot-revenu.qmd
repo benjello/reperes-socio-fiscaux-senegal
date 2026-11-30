@@ -57,7 +57,7 @@ de famille).
 
 ```{python}
 #| label: tbl-ir-exemples
-#| tbl-cap: "Impôt dû selon le revenu imposable (barème du modèle)"
+#| tbl-cap: "Impôt dû selon le revenu imposable (barème en vigueur)"
 #| output: asis
 revenus = [500_000, 1_000_000, 2_000_000, 4_000_000, 8_000_000, 15_000_000]
 lignes = ["| Revenu imposable (FCFA) | Impôt dû (FCFA) | Taux moyen |", "|---|---|---|"]
@@ -101,7 +101,7 @@ officiels**.
 
 ## Abattements sur les revenus
 
-Le revenu imposable se déduit des revenus bruts par des abattements, codés dans le modèle :
+Le revenu imposable se déduit des revenus bruts par les abattements prévus par la loi :
 
 - **Salaires** : abattement de **30 %**, plafonné à **900 000 FCFA**.
 - **Pensions de retraite** : abattement de **40 %**, avec un minimum de **1 800 000 FCFA**.
@@ -119,7 +119,7 @@ Markdown(
 ```
 
 L'impôt calculé par le barème est ensuite réduit selon le nombre de parts, entre un plancher et un
-plafond propres à chaque niveau de parts (paramètres `reductions_pour_charge_de_famille` du modèle).
+plafond propres à chaque niveau de parts.
 
 ## Base législative {.unnumbered}
 
