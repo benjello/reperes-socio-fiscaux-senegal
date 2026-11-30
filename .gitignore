@@ -16,3 +16,6 @@ build/
 site/_site/
 .quarto/
 **/.quarto/
+
+# figures générées au rendu
+site/figures/
