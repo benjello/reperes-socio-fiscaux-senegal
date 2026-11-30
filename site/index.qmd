@@ -1,0 +1,36 @@
+# Présentation {.unnumbered}
+
+Ces **repères socio-fiscaux du Sénégal** rassemblent les sources et les paramètres utiles à
+l'analyse des prélèvements et des politiques publiques : comptes nationaux, tableau des opérations
+financières de l'État (TOFE), indices de prix, et fiscalité.
+
+Le site est produit par le dépôt
+[`reperes-socio-fiscaux-senegal`](https://github.com/benjello/reperes-socio-fiscaux-senegal), bâti
+sur le cœur réutilisable [`socle-socio-fiscal`](https://github.com/benjello/socle-socio-fiscal).
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from _helpers import racine
+from socle.registre import charger, filtrer
+from socle.serie import charger_catalogue
+
+R = racine()
+reg = charger(R / "sources" / "registre.yml")
+series = charger_catalogue(R / "catalog.yml")
+from IPython.display import Markdown
+Markdown(f"""
+| | |
+|---|---|
+| Sources recensées | **{sum(len(v) for v in reg.values())}** |
+| dont vérifiées | **{len(filtrer(reg, statut='verifie'))}** |
+| Séries au catalogue | **{len(series)}** |
+""")
+```
+
+::: {.callout-note title="Comment c'est construit"}
+Le **registre des sources** (`sources/registre.yml`) est la source de vérité. Les **paramètres
+fiscaux** (barème, abattements, parts) sont lus dans le modèle **`openfisca-senegal`** — on en
+présente la loi, on ne recalcule pas l'impôt dans le site. Les **données macro** viennent de
+**BCEAO EDEN**.
+:::

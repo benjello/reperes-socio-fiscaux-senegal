@@ -1,0 +1,23 @@
+/*-- scss:defaults --*/
+// Thème léger, inspiré de precis/legendes.scss (précis Tunisie). À terme : remonter dans le socle.
+$primary: #1b6b4f;        // vert sobre
+$link-color: $primary;
+
+/*-- scss:rules --*/
+figure figcaption,
+.quarto-figure figcaption,
+caption,
+.quarto-float-caption {
+  font-weight: 600;
+  border-bottom: 2px solid $primary;
+  padding-bottom: .2rem;
+  margin-bottom: .4rem;
+}
+
+details.references-repliables > summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: $primary;
+}
+
+.callout { margin-block: 1rem; }

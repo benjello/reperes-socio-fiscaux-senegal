@@ -1,0 +1,47 @@
+TOFE - TABLEAU DES OPERATIONS FINANCIERES DE L'ETAT (Unite: milliards de francs CFA)
+CODE,LIBELLE,2018,2019,2020,2021,2022
+KKKFP1001A0AP,Recettes totales et dons (R1),"2425,500","2789,100","2842,700","2979,400","3469,000"
+KKKFP1002A0AP,. Recettes totales hors dons (R2),"2169,000","2564,500","2518,200","2848,800","3313,700"
+KKKFP1003A0AP,RECETTES COURANTES (R3),"2137,400","2564,500","2495,400","2914,730","3313,570"
+KKKFP1004A0AP,. Recettes fiscales,"1990,400","2410,000","2368,200","2594,100","3058,700"
+KKKFP1014A0AP,Impots directs,-,-,-,-,-
+KKKFP1009A0AP,Impots sur le commerce exterieur,-,-,-,-,-
+KKKFP1015A0AP,Recettes non fiscales,"147,000","154,490","150,010","254,730","254,890"
+KKKFP1019A0AP,Recettes en capital,-,-,-,-,-
+KKKFP1020A0AP,DONS,"256,400","224,330","324,520","130,610","155,320"
+KKKFP1023A0AP,Depenses totales et prets nets (D1),"2902,900","4139,700","4137,500","4729,800","6256,900"
+KKKFP1024A0AP,DEPENSES TOTALES (D2),"2903,000","5061,310","5312,230","5847,320","7363,020"
+KKKFP1025A0AP,.Depenses courantes (D3),"1870,700","2507,800","2434,400","2892,100","3790,200"
+KKKFP1026A0AP,Salaires et traitements,"682,000","748,660","827,350","908,670","1128,640"
+KKKFP1027A0AP,Transferts et subventions,"620,000","661,000","888,820","760,690","1283,980"
+KKKFP1028A0AP,Subventions aux entreprises publiques,-,-,-,-,-
+KKKFP1029A0AP,Autres depenses courantes,"305,500","676,020","360,340","671,310","770,040"
+KKKFP1030A0AP,Interets de la dette publique (D4),"263,200","271,180","289,550","306,530","384,140"
+KKKFP1031A0AP,Interets de la dette interieure,"52,800","38,290","37,720","52,390","61,330"
+KKKFP1033A0AP,Interets de la dette publique exterieure,"517,700","1071,500","944,400","1060,200","1438,000"
+KKKFP1034A0AP,DEPENSES EN CAPITAL (D5),-,-,-,-,-
+KKKFP1035A0AP,Sur financement interne (D51),-,-,-,-,-
+KKKFP1036A0AP,Sur financement externe (D52),-,-,-,-,-
+KKKFP1038A0AP,AUTRES DEPENSES (divers),-,-,-,-,-
+KKKFP1040A0AP,PRETS MOINS RECOUVREMENTS,"0,000","0,000","0,000","0,000","0,000"
+KKKFP1052A0AP,Solde primaire de base (R2 - D3 + D4 - D51),"46,900","-842,800","-1202,640","-1160,730","-1967,870"
+KKKFP1042A0AP,"Solde budgetaire global, hors dons (base engagement) (R2 - D1)","-733,900","-1575,200","-1619,300","-1881,000","-2943,300"
+KKKFP1043A0AP,"Solde budgetaire global, avec dons (base engagement) (R1 - D1)","-477,500","-1350,600","-1294,800","-1750,400","-2788,000"
+KKKFP1044A0AP,VARIATION DES ARRIERES,-,-,-,-,-
+KKKFP1045A0AP,Variations des arrieres issues des depenses internes,-,-,-,-,-
+KKKFP1050A0AP,SOLDE GLOBAL BASE CAISSE,"-477,600","-1351,050","-1294,630","-1683,220","-2380,260"
+KKKFP1055A0AP,FINANCEMENT,"-477,600","-1351,050","-1294,630","-1683,220","-2380,260"
+KKKFP1065A0AP,FINANCEMENT INTERIEUR,"-616,100","222,700","120,200","347,800","556,800"
+KKKFP1070A0AP,Financement bancaire,"-253,900","515,400","391,800","556,100","715,900"
+KKKFP1066A0AP,BCEAO,"-329,900","-290,000","-235,100","-186,200","-200,800"
+KKKFP1074A0AP,Financement interieur par les banques commerciales,-,-,-,-,-
+KKKFP1082A0AP,FINANCEMENT NON BANCAIRE,"-32,200","-2,800","-36,500","-22,000","41,700"
+KKKFP1086A0AP,Produits de la privatisation,-,-,-,-,-
+KKKFP1087A0AP,Autres financements non bancaires,-,-,-,-,-
+KKKFP1056A0AP,FINANCEMENT EXTERIEUR,"1093,500","1127,900","1174,600","1402,600","1623,000"
+KKKFP1057A0AP,Tirages sur emprunts,-,-,-,-,-
+KKKFP1060A0AP,Financement exterieur par amortissement de la dette exterieure,"-130,500","-405,000","-331,000","-281,000","-515,800"
+KKKFP1063A0AP,Annulations de dettes,-,-,-,-,-
+KKKFP1061A0AP,Financement exterieur par variation des arrieres d'amortissement,-,-,-,-,-
+KKKFP1064A0AP,Autres financements exterieurs,"842,200","65,200","221,300","565,900","273,800"
+KKKFP1089A0AP,ERREURS ET OMISSIONS,-,-,-,-,-

@@ -12,6 +12,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.5"]
+site = ["jupyter>=1.0", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7", "openfisca-senegal"]
 
 [project.scripts]
 reperes-sn-eden = "reperes_senegal.eden_sn:main"
@@ -28,6 +29,8 @@ packages = ["src/reperes_senegal"]
 # Le cœur est un dépôt privé : on le tire par git (SSH). Pour un dev hors-ligne, remplacer par
 # { path = "../socle-socio-fiscal", editable = true }.
 socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+# Modèle OpenFisca du Sénégal (dépôt local) — pour la page IR du site.
+openfisca-senegal = { path = "../openfisca-senegal", editable = true }
 
 [tool.ruff]
 line-length = 100
