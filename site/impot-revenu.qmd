@@ -70,7 +70,9 @@ Markdown("\n".join(lignes))
 
 ### Continuités et ruptures du barème
 
-On remonte aussi loin que les textes le permettent. La lignée du dispositif, rattachée à chaque loi :
+On remonte aussi loin que les textes le permettent (les Journaux officiels du Sénégal remontent
+à **1960**). Les périodes sont des **années de revenu**, et non les dates de publication des lois.
+La lignée du dispositif, rattachée à chaque texte :
 
 ```{python}
 #| output: asis
@@ -82,10 +84,10 @@ chrono = [
      "texte": "loi n° 92-40 du 9 juillet 1992"},
     {"periode": "2004", "nature": "Modifications du CGI (dont la contribution globale unique)",
      "texte": "loi n° 2004-12 du 6 février 2004"},
-    {"periode": "depuis 2013", "nature": "Refonte du CGI : barème à 6 tranches (0 % à 40 %)",
-     "texte": "loi n° 2012-31 (art. 173)", "rupture": True},
-    {"periode": "2022", "nature": "Tranches hautes : 40 % de 13,5 à 50 M, 43 % au-delà de 50 M",
-     "texte": "loi n° 2022-19 (modif. art. 173)", "rupture": True},
+    {"periode": "revenus 2013", "nature": "Refonte du CGI : barème à 6 tranches (0 % à 40 %)",
+     "texte": "loi n° 2012-31 (art. 173), J.O. n° 6706", "rupture": True},
+    {"periode": "revenus 2022", "nature": "Tranches hautes : 40 % de 13,5 à 50 M, 43 % au-delà de 50 M",
+     "texte": "loi n° 2022-19, J.O. n° 7533 du 27 mai 2022", "rupture": True},
 ]
 Markdown(quarto.chronologie(chrono))
 ```
