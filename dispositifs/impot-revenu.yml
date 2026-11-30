@@ -15,20 +15,28 @@ etapes:
       - loi: Décret impérial du 4 août 1860 (capitation au Sénégal), promulgué le 5 août 1861
       - loi: Loi de finances du 13 avril 1900 (autonomie financière des colonies), art. 33
 
-  - periode: revenus 1992
-    nature: Code général des impôts refondant l'imposition des revenus
+  - periode: revenus 1992-2012
+    nature: >
+      Sous le CGI de 1992, l'IR combine un droit proportionnel (cédulaire, art. 111) et un droit
+      progressif par part (art. 112, quotient familial, 5 parts au maximum) ; l'impôt total est
+      plafonné à 50 % du revenu imposable (art. 104). Barème progressif (version 1998) : 0 % jusqu'à
+      600 000, puis 18, 22, 25, 28, 30, 35, 40, 45 % et 50 % au-delà de 12 650 000 FCFA par part.
     date_effet: "1992-07-09"
     statut: verifie
     textes:
-      - loi: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts
-        url: https://www.librairienumeriqueafricaine.com/sites/default/files/private/publications/9782917591000/htmls/SenFiscal/CGISenCorpsLivrel.026.01.html
+      - titre: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts
+        jo: J.O. n° 5476 du 11 juillet 1992
+      - titre: Loi n° 98-52 du 31 décembre 1998 (barème art. 112 ; plafond 50 %)
+        article: art. 104 et 112
+      - titre: Loi n° 2004-39 du 28 décembre 2004 (LF 2005, droit proportionnel sur salaires)
+        article: art. 111
 
   - periode: revenus 2004
-    nature: Modifications du CGI (dont la contribution globale unique)
+    nature: Modifications du CGI, dont l'institution de la contribution globale unique (CGU)
     date_effet: "2004-02-06"
     statut: annonce
     textes:
-      - loi: Loi n° 2004-12 du 6 février 2004 modifiant le CGI
+      - titre: Loi n° 2004-12 du 6 février 2004 modifiant le CGI
 
   - periode: revenus 2013
     nature: "Refonte du CGI : barème progressif à 6 tranches (0 % à 40 %)"

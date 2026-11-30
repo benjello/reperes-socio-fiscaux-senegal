@@ -108,6 +108,11 @@ disp = dispositif.charger(racine() / "dispositifs" / "impot-revenu.yml")
 Markdown(dispositif.chronologie_md(disp))
 ```
 
+De 1998 à 2012, le barème progressif par part comportait **dix tranches**, de 0 % (jusqu'à
+600 000 FCFA) à 50 % (au-delà de 12 650 000), et l'impôt combinait alors un droit proportionnel
+(cédulaire) et ce droit progressif, plafonné à 50 % du revenu [@cgi-92-40-consolide]. La refonte de
+2013 a supprimé le droit proportionnel au profit d'un barème progressif unique.
+
 ::: {.callout-important title="Écart avec le droit en vigueur"}
 Le barème tracé plus haut porte une date d'effet de **2013** et s'arrête à 40 % au-delà de 13,5 M :
 il **ne reflète pas encore la rupture de 2022** (tranches 40 %/43 %). Les barèmes antérieurs à 2013
