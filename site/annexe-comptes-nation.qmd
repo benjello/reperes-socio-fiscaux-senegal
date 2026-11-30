@@ -22,6 +22,10 @@ disp = dispositif.charger(racine() / "dispositifs" / "pib.yml")
 Markdown(dispositif.chronologie_md(disp))
 ```
 
+Avant la base 1999, les comptes étaient tenus en **base 1987 selon le SCN 1968**, par la Direction de
+la prévision et de la statistique (DPS, avant l'ANSD) [@afristat2000] ; des estimations plus
+anciennes remontent aux années 1970 [@wb1973senegal].
+
 Le premier [rebasing](#g-rebasing) (base 2014, système SCN 2008) a relevé le PIB de **+29,4 %**
 [@ansd2018prcn ; @africacheck2018pib] ; le second (base 2021, novembre 2025) de **+13,5 %**
 [@aps2025rebasing]. À chaque fois, les séries antérieures sont **rétropolées** pour prolonger la

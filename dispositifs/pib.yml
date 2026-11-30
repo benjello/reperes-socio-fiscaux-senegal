@@ -4,6 +4,25 @@
 id: pib
 titre: Produit intérieur brut et ses bases
 etapes:
+  - periode: avant 1987 (SCN 1968)
+    nature: >
+      Premières estimations des comptes nationaux sous le SCN 1968 (séries aux prix des années
+      1970) et bases intermédiaires, produites par la Direction de la statistique. Années de base
+      et textes précis à reconstituer.
+    statut: a_reconstituer
+    textes:
+      - titre: Banque mondiale — The Economy of Senegal, Statistical Appendix (1973)
+        url: https://documents1.worldbank.org/curated/en/702271468107085725/txt/multi0page.txt
+
+  - periode: base 1987 (SCN 1968)
+    nature: >
+      Comptes nationaux en base 1987, système SCN 1968, produits par la Direction de la prévision
+      et de la statistique (DPS, avant l'ANSD), en vigueur jusqu'au passage à la base 1999.
+    statut: verifie
+    textes:
+      - titre: AFRISTAT — Rapport d'activités 2000 (§95)
+        url: https://afristat.org/wp-content/uploads/2022/02/rapact2000.pdf
+
   - periode: base 1999 (SCN 1993)
     nature: >
       Comptes nationaux en base 1999, système SCN 1993, en vigueur jusqu'en 2018
