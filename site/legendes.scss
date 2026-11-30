@@ -1,6 +1,6 @@
 /*-- scss:defaults --*/
-// Thème léger, inspiré de precis/legendes.scss (précis Tunisie). À terme : remonter dans le socle.
-$primary: #1b6b4f;        // vert sobre
+// Généré depuis socle.quarto.THEME_SCSS — ne pas éditer dans le dépôt-pays.
+$primary: #1b6b4f;
 $link-color: $primary;
 
 /*-- scss:rules --*/
@@ -14,7 +14,8 @@ caption,
   margin-bottom: .4rem;
 }
 
-details.references-repliables > summary {
+details.references-repliables > summary,
+details.chronologie-repliable > summary {
   cursor: pointer;
   font-weight: 600;
   color: $primary;

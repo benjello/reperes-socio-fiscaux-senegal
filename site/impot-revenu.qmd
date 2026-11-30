@@ -70,18 +70,31 @@ Markdown("\n".join(lignes))
 
 ### Continuités et ruptures du barème
 
-Le barème de l'impôt sur le revenu connaît peu de ruptures depuis la refonte du Code général des
-impôts de 2012.
+On remonte aussi loin que les textes le permettent. La lignée du dispositif, rattachée à chaque loi :
 
-| Période | Régime | Texte |
-|---|---|---|
-| Depuis le 1ᵉʳ janvier **2013** | Refonte du CGI : barème à 6 tranches (0 % à **40 %**, taux maximal au-delà de 13,5 M FCFA) | **Loi n° 2012-31** du 31 décembre 2012 (art. 173) |
-| **Continuité** 2013-2021 | Barème inchangé | — |
-| **Rupture** au 1ᵉʳ janvier **2022** | Ajout de deux tranches hautes : **40 %** de 13,5 à 50 M, **43 %** au-delà de 50 M | **Loi n° 2022-19** (modif. art. 173) |
+```{python}
+#| output: asis
+from socle import quarto
+chrono = [
+    {"periode": "Avant 1992", "nature": "CGI hérité depuis l'indépendance — barème à reconstituer",
+     "texte": "à reconstituer via les JO"},
+    {"periode": "à partir de 1992", "nature": "Nouveau Code général des impôts",
+     "texte": "loi n° 92-40 du 9 juillet 1992"},
+    {"periode": "2004", "nature": "Modifications du CGI (dont la contribution globale unique)",
+     "texte": "loi n° 2004-12 du 6 février 2004"},
+    {"periode": "depuis 2013", "nature": "Refonte du CGI : barème à 6 tranches (0 % à 40 %)",
+     "texte": "loi n° 2012-31 (art. 173)", "rupture": True},
+    {"periode": "2022", "nature": "Tranches hautes : 40 % de 13,5 à 50 M, 43 % au-delà de 50 M",
+     "texte": "loi n° 2022-19 (modif. art. 173)", "rupture": True},
+]
+Markdown(quarto.chronologie(chrono))
+```
 
 ::: {.callout-important title="Écart avec le droit en vigueur"}
 Le barème tracé plus haut porte une date d'effet de **2013** et s'arrête à 40 % au-delà de 13,5 M :
-il **ne reflète pas encore la rupture de 2022** (tranches 40 %/43 %). À corriger (reporté au suivi).
+il **ne reflète pas encore la rupture de 2022** (tranches 40 %/43 %). Les barèmes antérieurs à 2013
+(lois 92-40 et 2004-12) et la période **1960-1992** restent **à reconstituer à partir des Journaux
+officiels**.
 :::
 
 ## Abattements sur les revenus
@@ -110,8 +123,9 @@ plafond propres à chaque niveau de parts (paramètres `reductions_pour_charge_d
 
 ::: {.callout-note title="Sources et références"}
 - **Barème** : Code général des impôts du Sénégal, **article 173** (loi n° 2012-31 du 31 décembre
-  2012, J.O. n° 6706, modifiée). Source officielle :
-  [DGID — CGI](https://www.dgid.sn/loi-reglement) (fichier `CGI-2025.pdf`).
+  2012, J.O. n° 6706, modifiée). Source officielle : [DGID — lois et règlements](https://www.dgid.sn/loi-reglement).
+- **Historique** : loi n° 92-40 du 9 juillet 1992 (CGI antérieur), loi n° 2004-12 du 6 février
+  2004, loi n° 2022-19 ; période 1960-1992 à reconstituer via les Journaux officiels.
 - **Abattements, parts et réduction pour charge de famille** : CGI, chapitre de l'impôt sur le
   revenu des personnes physiques (articles 173-174).
 :::

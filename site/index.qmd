@@ -10,8 +10,7 @@ sur le cœur réutilisable [`socle-socio-fiscal`](https://github.com/benjello/so
 
 ```{python}
 #| output: asis
-import sys; sys.path.insert(0, ".")
-from _helpers import racine
+from socle.quarto import racine
 from socle.registre import charger, filtrer
 from socle.serie import charger_catalogue
 
