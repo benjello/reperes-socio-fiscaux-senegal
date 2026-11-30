@@ -1,0 +1,41 @@
+# Annexe — Le produit intérieur brut {#sec-pib}
+
+Le PIB nominal du Sénégal, tel que diffusé par la base EDEN de la BCEAO [@bceaoeden]. La série
+ci-dessous est lue dans un **instantané versionné** (le rendu ne dépend pas de la source vive).
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, ".")
+import matplotlib.pyplot as plt
+from socle import cache, quarto
+from socle.quarto import racine
+from IPython.display import Markdown
+
+lignes = cache.lire("sn-pib-nominal", racine() / "data" / "seriescache")
+annees = [int(x["periode"]) for x in lignes]
+valeurs = [float(x["valeur"].replace(",", ".")) for x in lignes]
+
+fig, ax = plt.subplots(figsize=(7, 4))
+ax.plot(annees, valeurs, marker="o", lw=2)
+ax.set_xlabel("Année")
+ax.set_ylabel("PIB nominal (milliards FCFA)")
+ax.grid(True, alpha=0.3)
+
+table = "| Année | PIB nominal (Md FCFA) |\n|---|---|\n" + "\n".join(
+    f"| {a} | {v:,.0f} |".replace(",", " ") for a, v in zip(annees, valeurs))
+sources = ("- BCEAO EDEN, comptes nationaux (base 2014).\n"
+           "- Changements de base : voir l'[annexe comptes nationaux](annexe-comptes-nation.html).")
+Markdown(quarto.figure_tabs(
+    fig, table, slug="pib-nominal",
+    caption="PIB nominal du Sénégal (base 2014), en milliards de FCFA",
+    sources_md=sources,
+    note_lecture="Série EDEN capturée puis mise en cache ; exprimée en base 2014.",
+))
+```
+
+::: {.callout-note title="Série exprimée en base 2014"}
+Cette série est en **base 2014**. Les [changements de base](#g-rebasing) (rebasing) et leurs effets
+sont documentés dans l'annexe comptes nationaux. Une série de PIB ne doit pas être raccordée à
+travers un changement de base : la base pertinente accompagne la série au catalogue.
+:::

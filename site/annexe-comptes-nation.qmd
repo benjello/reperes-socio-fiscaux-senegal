@@ -1,4 +1,4 @@
-# Comptes nationaux : le PIB et ses bases {#sec-pib}
+# Annexe — Les comptes nationaux {#sec-comptes-nation}
 
 Le produit intérieur brut (PIB) du Sénégal est mesuré par l'Agence nationale de la statistique et de
 la démographie (ANSD) et diffusé, pour les pays de l'UEMOA, par la BCEAO [@bceaoeden]. Comme toute
