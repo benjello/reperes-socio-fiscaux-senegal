@@ -10,6 +10,7 @@ book:
   chapters:
     - index.qmd
     - impot-revenu.qmd
+    - comptes-nationaux.qmd
   appendices:
     - _glossaire.qmd
 

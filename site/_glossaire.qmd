@@ -4,6 +4,20 @@
 
 Fédération de colonies françaises (1895-1958) dont Dakar était la capitale, dotée d'un budget fédéral et de budgets territoriaux. Le cadre fiscal du Sénégal avant 1960 s'y rattache.
 
+## Année de base {#g-annee-de-base}
+
+Année de référence des comptes nationaux : les prix de cette année servent à mesurer le PIB en volume et la structure de l'économie y est figée. Elle est périodiquement actualisée.
+
+*Voir aussi :* [Changement de base](#g-rebasing), [Système de comptabilité nationale](#g-scn).
+
+## Changement de base {#g-rebasing}
+
+Rénovation des comptes nationaux qui actualise l'année de base (et parfois le système comptable). Au Sénégal, le passage à la base 2014 a relevé le PIB de +29,4 %, celui à la base 2021 de +13,5 %. Un changement de base crée une rupture dans les séries.
+
+*Synonymes :* rebasing.
+
+*Voir aussi :* [Année de base](#g-annee-de-base), [Système de comptabilité nationale](#g-scn).
+
 ## Impôt cédulaire {#g-impot-cedulaire}
 
 Impôt frappant séparément chaque catégorie (cédule) de revenu — traitements et salaires, bénéfices industriels et commerciaux, revenus des valeurs mobilières. Hérité du modèle français (lois de 1914-1917), il précède l'impôt synthétique sur le revenu global.
@@ -31,3 +45,9 @@ Impôt progressif sur le revenu global venant coiffer les impôts cédulaires, a
 *Synonymes :* impôt général sur le revenu.
 
 *Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire).
+
+## Système de comptabilité nationale (SCN) {#g-scn}
+
+Cadre international normalisant la mesure du PIB et des agrégats. Le Sénégal est passé du SCN 1993 (base 1999) au SCN 2008 (bases 2014 puis 2021).
+
+*Voir aussi :* [Année de base](#g-annee-de-base).

@@ -1,0 +1,39 @@
+# Dispositif « PIB et ses bases » — série statistique traitée comme un dispositif daté.
+# Chaque changement de base (rebasing) est une RUPTURE. Validé par socle.dispositif.
+
+id: pib
+titre: Produit intérieur brut et ses bases
+etapes:
+  - periode: base 1999 (SCN 1993)
+    nature: >
+      Comptes nationaux en base 1999, système SCN 1993, en vigueur jusqu'en 2018
+      (PIB 2014 estimé à 7 555 Md FCFA).
+    statut: verifie
+    textes:
+      - titre: ANSD — comptes nationaux base 1999 (SCN 1993)
+
+  - periode: base 2014 (SCN 2008)
+    nature: >
+      1er rebasing (Projet de rénovation des comptes nationaux) : passage au SCN 2008 ; le niveau
+      du PIB est relevé de +29,4 % (PIB 2014 = 9 775 Md FCFA), avec rétropolation 1999-2013.
+    date_effet: "2018-09"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: ANSD — Synthèse des résultats du PRCN (base 2014)
+        url: https://www.ansd.sn/sites/default/files/2022-11/Synthese_Resultats_PRCN_0.pdf
+      - titre: ANSD — comptes rétropolés 1999-2013
+        url: https://www.ansd.sn/sites/default/files/2022-11/Note_Analyse_Comptes_Retropoles_1999_2013_Vf.pdf
+
+  - periode: base 2021 (SCN 2008)
+    nature: >
+      2e rebasing (25 novembre 2025) : le niveau du PIB est relevé de +13,5 %
+      (PIB 2021 = 17 316 Md FCFA, contre 15 261 en base 2014), rétropolation 2014-2020.
+    date_effet: "2025-11-25"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: ANSD — comptes nationaux base 2021
+        url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
+      - titre: APS — rebasing des comptes nationaux (25 nov. 2025)
+        url: https://aps.sn/le-rebasing-des-comptes-nationaux-du-senegal-a-entraine-une-modification-des-agregats-macroeconomiques-selon-lansd/

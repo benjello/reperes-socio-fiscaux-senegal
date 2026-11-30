@@ -52,6 +52,43 @@ entries:
         fédéral et de budgets territoriaux. Le cadre fiscal du Sénégal avant 1960 s'y rattache.
       synonymes: []
 
+  - id: annee-de-base
+    acronyme: null
+    statut: valide
+    references: [ansd2024pharen]
+    voir_aussi: [rebasing, scn]
+    fr:
+      terme: Année de base
+      definition: >
+        Année de référence des comptes nationaux : les prix de cette année servent à mesurer le PIB
+        en volume et la structure de l'économie y est figée. Elle est périodiquement actualisée.
+      synonymes: []
+
+  - id: rebasing
+    acronyme: null
+    statut: valide
+    references: [ansd2018prcn, aps2025rebasing]
+    voir_aussi: [annee-de-base, scn]
+    fr:
+      terme: Changement de base
+      definition: >
+        Rénovation des comptes nationaux qui actualise l'année de base (et parfois le système
+        comptable). Au Sénégal, le passage à la base 2014 a relevé le PIB de +29,4 %, celui à la
+        base 2021 de +13,5 %. Un changement de base crée une rupture dans les séries.
+      synonymes: [rebasing]
+
+  - id: scn
+    acronyme: SCN
+    statut: valide
+    references: []
+    voir_aussi: [annee-de-base]
+    fr:
+      terme: Système de comptabilité nationale
+      definition: >
+        Cadre international normalisant la mesure du PIB et des agrégats. Le Sénégal est passé du
+        SCN 1993 (base 1999) au SCN 2008 (bases 2014 puis 2021).
+      synonymes: []
+
   - id: quotient-familial
     acronyme: null
     statut: valide
