@@ -1,0 +1,81 @@
+# Registre des sources du Sénégal. Source de vérité du dépôt.
+# statut : verifie | annonce | a_verifier | bloque (lecture automatique refusée)
+# pilier : jo | finances | statistiques | securite_sociale
+# Validé par socle.registre.charger().
+
+senegal:
+  - nom: vie-publique.sn — Journal officiel
+    pilier: jo
+    url: https://www.vie-publique.sn/documents/journal-officiel-senegal
+    couverture: 1960-2026
+    format: >
+      un PDF par numéro, sommaire HTML par numéro ; numéros anciens scannés sans couche texte
+      (JO n° 4691 du 10 mars 1979)
+    acces: libre
+    statut: verifie
+    verifie_le: 2026-11-26
+    notes: >
+      4 804 publications, 50 à 140 par an. Filtre par année et pagination, pas de recherche plein
+      texte. URL par année : /documents/journal-officiel-senegal/annee/AAAA. Page d'un numéro ->
+      lien /docs/<uuid>/...pdf (non devinable). À mesurer : année de bascule en texte natif.
+
+  - nom: vie-publique.sn — autres rubriques
+    pilier: finances
+    url: https://www.vie-publique.sn/documents
+    format: rubriques codes, budget, statistiques, rapports-audit (Cour des comptes), parlementaire
+    acces: libre
+    statut: verifie
+    verifie_le: 2026-11-26
+    exemples:
+      - https://www.vie-publique.sn/documents/431/lfi-2024
+
+  - nom: Direction générale du budget
+    pilier: finances
+    url: https://budget.sec.gouv.sn/
+    format: PDF budgétaires
+    statut: annonce
+
+  - nom: DGID
+    pilier: finances
+    statut: a_verifier
+
+  - nom: ANSD
+    pilier: statistiques
+    url: https://www.ansd.sn/
+    couverture: comptes nationaux base 2021 (2014-2020) et provisoires 2025 ; RGPH5 2023
+    format: comptes nationaux, annuaire statistique, démographie des entreprises, prix
+    acces: libre
+    statut: verifie
+    verifie_le: 2026-11-26
+    notes: >
+      Site riche et à jour. Certificat TLS à chaîne incomplète (atteignable avec verify=False,
+      échoue en vérification stricte) ET instable en automatique (timeouts, corps vides). Pour une
+      compta nationale scriptable, passer par BCEAO EDEN. SES aussi copiées sur vie-publique.sn.
+
+  - nom: BCEAO EDEN
+    pilier: statistiques
+    url: https://edenpub.bceao.int/
+    format: >
+      PIB (nominal et prix constant), TOFE, IPC, dette, balance des paiements — 8 pays UEMOA.
+      Sénégal = code EDEN K. Extraction via socle.connecteurs.eden.
+    acces: libre
+    statut: verifie
+    verifie_le: 2026-11-27
+    notes: >
+      Source volatile (mêmes requêtes aux résultats variables ; comptes nationaux segmentés par
+      base). Capturé de façon fiable : PIB nominal et TOFE 2018-2022. Mettre en cache les
+      extractions réussies.
+
+  - nom: IPRES
+    pilier: securite_sociale
+    notes: aucun rapport annuel public trouvé ; chiffres de presse seulement
+    statut: a_verifier
+
+  - nom: Caisse de sécurité sociale (CSS)
+    pilier: securite_sociale
+    statut: a_verifier
+
+  - nom: OCDE, Financement de la protection sociale au Sénégal (2025)
+    pilier: securite_sociale
+    url: https://www.oecd.org/fr/publications/2025/05/financement-de-la-protection-sociale-au-senegal_4b35c3a4.html
+    statut: annonce

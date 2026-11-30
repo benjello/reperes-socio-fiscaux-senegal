@@ -1,0 +1,19 @@
+"""Constantes propres au Sénégal."""
+
+from __future__ import annotations
+
+ISO = "SN"
+CODE_EDEN = "K"  # cf. socle.connecteurs.eden.PAYS["SN"]
+
+# Tableaux EDEN utiles, par identifiant de série du catalogue.
+TABLEAUX_EDEN = {
+    "sn.pib_nominal": "3",
+    "sn.pib_constant": "17",
+    "sn.tofe": "2",
+    "sn.ipc": "5",
+}
+
+# Journal officiel : vie-publique.sn. Pas de schéma d'URL devinable ; on part d'une page de numéro
+# (…/documents/<id>/JO-<n>-du-<date>) d'où l'on extrait le lien /docs/<uuid>/<fichier>.pdf.
+JO_LISTING = "https://www.vie-publique.sn/documents/journal-officiel-senegal"
+JO_BASE = "https://www.vie-publique.sn"

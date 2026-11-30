@@ -1,0 +1,34 @@
+[project]
+name = "reperes-socio-fiscaux-senegal"
+version = "0.1.0"
+description = "Repères socio-fiscaux du Sénégal : sources, séries macro (comptes nationaux, TOFE, prix), Journal officiel. Bâti sur le cœur socle-socio-fiscal."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Mahdi Ben Jelloul" }]
+dependencies = [
+    "socle-socio-fiscal",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+reperes-sn-eden = "reperes_senegal.eden_sn:main"
+reperes-sn-jo = "reperes_senegal.jo_sn:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/reperes_senegal"]
+
+[tool.uv.sources]
+# Le cœur est un dépôt privé : on le tire par git (SSH). Pour un dev hors-ligne, remplacer par
+# { path = "../socle-socio-fiscal", editable = true }.
+socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

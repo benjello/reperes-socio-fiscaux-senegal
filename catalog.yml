@@ -1,0 +1,50 @@
+# Catalogue des séries macro du Sénégal. Validé par socle.serie.charger_catalogue().
+# Chaque série pointe vers sa source (registre) et porte ses réserves.
+
+- id: sn.pib_nominal
+  titre: PIB et ses emplois en valeur nominale
+  unite: milliards FCFA
+  perimetre: Sénégal
+  frequence: A
+  base: SCN (base récente ; segmentation par base dans EDEN)
+  sources:
+    - nom: BCEAO EDEN
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-11-27
+  caveats:
+    - EDEN volatile ; capturé de façon fiable sur 2018-2022.
+    - Comptes nationaux segmentés par base ; une requête large ne rend qu'une base.
+
+- id: sn.pib_constant
+  titre: PIB et ses emplois à prix constant
+  unite: milliards FCFA (prix constants)
+  perimetre: Sénégal
+  frequence: A
+  sources:
+    - nom: BCEAO EDEN
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-11-27
+
+- id: sn.tofe
+  titre: Tableau des opérations financières de l'État
+  unite: milliards FCFA
+  perimetre: Sénégal (administration centrale)
+  frequence: A
+  sources:
+    - nom: BCEAO EDEN
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-11-27
+  caveats:
+    - Recettes, dépenses et soldes ; capturé sur 2018-2022.
+
+- id: sn.ipc
+  titre: Indice des prix à la consommation (IHPC harmonisé UEMOA)
+  unite: indice base 100
+  perimetre: Sénégal
+  frequence: A
+  sources:
+    - nom: BCEAO EDEN
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-11-27
+  caveats:
+    - IHPC harmonisé disponible depuis 1997 seulement.
