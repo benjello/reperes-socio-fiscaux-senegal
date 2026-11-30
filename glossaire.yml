@@ -89,6 +89,55 @@ entries:
         SCN 1993 (base 1999) au SCN 2008 (bases 2014 puis 2021).
       synonymes: []
 
+  - id: tva
+    acronyme: TVA
+    statut: valide
+    references: []
+    voir_aussi: [taux-reduit]
+    fr:
+      terme: Taxe sur la valeur ajoutée
+      definition: >
+        Impôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in
+        fine par le consommateur. Au Sénégal : taux normal de 18 %, taux réduit de 10 %.
+      synonymes: []
+
+  - id: taux-reduit
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [tva]
+    fr:
+      terme: Taux réduit (TVA)
+      definition: >
+        Taux de TVA inférieur au taux normal, appliqué à certains biens ou services ; au Sénégal,
+        10 % pour l'hébergement et la restauration d'un établissement touristique agréé.
+      synonymes: []
+
+  - id: tarif-exterieur-commun
+    acronyme: TEC
+    statut: valide
+    references: []
+    voir_aussi: [prelevements-communautaires]
+    fr:
+      terme: Tarif extérieur commun
+      definition: >
+        Droit de douane uniforme appliqué par les États d'une union douanière aux importations hors
+        zone. Le TEC de la CEDEAO (depuis 2015) comporte cinq bandes : 0 %, 5 %, 10 %, 20 %, 35 %.
+      synonymes: []
+
+  - id: prelevements-communautaires
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [tarif-exterieur-commun]
+    fr:
+      terme: Prélèvements communautaires
+      definition: >
+        Prélèvements additionnels aux droits de douane finançant les institutions régionales :
+        redevance statistique, prélèvement communautaire de solidarité (UEMOA), prélèvement
+        communautaire (CEDEAO).
+      synonymes: []
+
   - id: quotient-familial
     acronyme: null
     statut: valide

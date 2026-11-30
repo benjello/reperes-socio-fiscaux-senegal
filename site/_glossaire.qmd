@@ -32,6 +32,12 @@ Impôt direct forfaitaire par tête, pilier de la fiscalité coloniale français
 
 *Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire).
 
+## Prélèvements communautaires {#g-prelevements-communautaires}
+
+Prélèvements additionnels aux droits de douane finançant les institutions régionales : redevance statistique, prélèvement communautaire de solidarité (UEMOA), prélèvement communautaire (CEDEAO).
+
+*Voir aussi :* [Tarif extérieur commun](#g-tarif-exterieur-commun).
+
 ## Quotient familial {#g-quotient-familial}
 
 Mécanisme de parts qui module l'impôt selon la composition du foyer (conjoint, enfants à charge), traduit au Sénégal par une réduction pour charge de famille.
@@ -51,3 +57,21 @@ Impôt progressif sur le revenu global venant coiffer les impôts cédulaires, a
 Cadre international normalisant la mesure du PIB et des agrégats. Le Sénégal est passé du SCN 1993 (base 1999) au SCN 2008 (bases 2014 puis 2021).
 
 *Voir aussi :* [Année de base](#g-annee-de-base).
+
+## Tarif extérieur commun (TEC) {#g-tarif-exterieur-commun}
+
+Droit de douane uniforme appliqué par les États d'une union douanière aux importations hors zone. Le TEC de la CEDEAO (depuis 2015) comporte cinq bandes : 0 %, 5 %, 10 %, 20 %, 35 %.
+
+*Voir aussi :* [Prélèvements communautaires](#g-prelevements-communautaires).
+
+## Taux réduit (TVA) {#g-taux-reduit}
+
+Taux de TVA inférieur au taux normal, appliqué à certains biens ou services ; au Sénégal, 10 % pour l'hébergement et la restauration d'un établissement touristique agréé.
+
+*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva).
+
+## Taxe sur la valeur ajoutée (TVA) {#g-tva}
+
+Impôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in fine par le consommateur. Au Sénégal : taux normal de 18 %, taux réduit de 10 %.
+
+*Voir aussi :* [Taux réduit (TVA)](#g-taux-reduit).

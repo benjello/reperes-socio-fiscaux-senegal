@@ -1,0 +1,27 @@
+# Dispositif « droits de douane » du Sénégal (tarif extérieur commun). Validé par socle.dispositif.
+id: droits-douane
+titre: Droits de douane (tarif extérieur commun)
+etapes:
+  - periode: depuis 2000
+    nature: >
+      Tarif extérieur commun de l'UEMOA (union douanière) : droit de douane, redevance statistique
+      et prélèvement communautaire de solidarité.
+    date_effet: "2000-01-01"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: Tarif extérieur commun de l'UEMOA
+        url: https://www.uemoa.int/
+
+  - periode: depuis 2015
+    nature: >
+      Tarif extérieur commun de la CEDEAO : cinq bandes de droit de douane
+      (0 %, 5 %, 10 %, 20 %, 35 %), plus les prélèvements communautaires.
+    date_effet: "2015-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Tarif extérieur commun de la CEDEAO
+        url: https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
+      - titre: Prélèvements communautaires (RS, PCS, PCC, PUA)
+        url: https://www.douanes.ci/node/42571

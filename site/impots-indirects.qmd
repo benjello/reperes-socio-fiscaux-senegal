@@ -1,0 +1,90 @@
+# Les impôts indirects {#sec-indirects}
+
+Les principaux impôts indirects du Sénégal sont la **taxe sur la valeur ajoutée** (TVA) et les
+**droits de douane**, ces derniers encadrés par le tarif extérieur commun de la CEDEAO.
+
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, ".")
+from openfisca_senegal import CountryTaxBenefitSystem
+from socle import openfisca_params as ofp
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+
+tbs = CountryTaxBenefitSystem()
+D = "2023-01-01"
+P = "prelevements_obligatoires.impots_indirects"
+tva_normal = ofp.valeur(tbs, f"{P}.tva.taux_normal", D)
+tva_reduit = ofp.valeur(tbs, f"{P}.tva.taux_reduit", D)
+R = racine() / "dispositifs"
+```
+
+## La taxe sur la valeur ajoutée
+
+La [TVA](#g-tva) frappe la consommation. Au Sénégal, elle comporte un taux normal et un taux réduit.
+
+```{python}
+#| output: asis
+Markdown(f"""
+| Taux | Niveau | Champ |
+|---|---|---|
+| Taux normal | **{tva_normal:.0%}** | cas général |
+| [Taux réduit](#g-taux-reduit) | **{tva_reduit:.0%}** | hébergement et restauration touristiques agréés |
+""")
+```
+
+### Continuités et ruptures
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(dispositif.charger(R / "tva.yml")))
+```
+
+::: {.callout-note title="À confirmer"}
+L'article exact du Code général des impôts fixant les taux (art. 369 selon des sources
+secondaires, art. 361 selon une autre) reste à vérifier sur le texte officiel de la DGID ; la
+référence de la loi de 2001 instaurant le taux unique est à reconstituer.
+:::
+
+## Les droits de douane
+
+Les importations hors zone CEDEAO supportent un droit de douane selon le
+[tarif extérieur commun](#g-tarif-exterieur-commun), réparti en cinq bandes, auquel s'ajoutent des
+[prélèvements communautaires](#g-prelevements-communautaires).
+
+```{python}
+#| output: asis
+dd = {k: ofp.valeur(tbs, f"{P}.droits_douane.{k}", D) for k in
+      ["exonere", "equipements", "consommation_intermediaire", "consommation_finale", "biens_specifiques"]}
+libelles = {
+    "exonere": "Biens sociaux essentiels (médicaments, livres)",
+    "equipements": "Matières premières de base, biens d'équipement",
+    "consommation_intermediaire": "Intrants et produits intermédiaires",
+    "consommation_finale": "Biens de consommation finale",
+    "biens_specifiques": "Biens spécifiques (développement économique)",
+}
+lignes = ["| Taux | Catégorie de biens |", "|---|---|"]
+for k, v in dd.items():
+    lignes.append(f"| **{v:.0%}** | {libelles[k]} |")
+Markdown("\n".join(lignes))
+```
+
+S'y ajoutent la redevance statistique (1 %) et les prélèvements communautaires de l'UEMOA et de la
+CEDEAO (dont les taux exacts, 0,8 % à 1 %, sont à confirmer sur les textes douaniers).
+
+### Continuités et ruptures
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(dispositif.charger(R / "droits-douane.yml")))
+```
+
+## Base législative {.unnumbered}
+
+```{python}
+#| output: asis
+tva = dispositif.charger(R / "tva.yml")
+douane = dispositif.charger(R / "droits-douane.yml")
+Markdown(dispositif.base_legislative_md(tva) + "\n" + dispositif.base_legislative_md(douane))
+```

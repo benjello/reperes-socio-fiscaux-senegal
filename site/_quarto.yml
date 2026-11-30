@@ -10,6 +10,7 @@ book:
   chapters:
     - index.qmd
     - impot-revenu.qmd
+    - impots-indirects.qmd
   appendices:
     - annexe-comptes-nation.qmd
     - annexe-pib.qmd

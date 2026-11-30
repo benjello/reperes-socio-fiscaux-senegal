@@ -1,0 +1,33 @@
+# Dispositif « taxe sur la valeur ajoutée » du Sénégal. Validé par socle.dispositif.
+id: tva
+titre: Taxe sur la valeur ajoutée
+etapes:
+  - periode: à partir de 1980
+    nature: >
+      Instauration de la TVA au Sénégal (l'un des premiers pays de l'UEMOA à l'adopter).
+      Taux et textes d'origine à reconstituer sur source primaire.
+    date_effet: "1980"
+    statut: a_reconstituer
+    textes:
+      - titre: Instauration de la TVA (1980) — texte à reconstituer
+
+  - periode: à partir de 2001
+    nature: Passage à un taux unique de TVA de 18 %
+    date_effet: "2001-09-24"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: Loi du 18 septembre 2001 (taux unique de TVA) — référence à reconstituer
+
+  - periode: depuis 2013
+    nature: >
+      Recodification dans le Code général des impôts : taux normal 18 %, taux réduit 10 %
+      (hébergement et restauration d'un établissement touristique agréé).
+    date_effet: "2013-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts
+        article: art. 369 (à confirmer)
+        jo: J.O. n° 6706 du 31-12-2012
+        url: https://www.dgid.sn/loi-reglement
