@@ -7,7 +7,6 @@ ci-dessous est lue dans un **instantané versionné** (le rendu ne dépend pas d
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, ".")
-import matplotlib.pyplot as plt
 from socle import cache, quarto
 from socle.quarto import racine
 from IPython.display import Markdown
@@ -16,11 +15,8 @@ lignes = cache.lire("sn-pib-nominal", racine() / "data" / "seriescache")
 annees = [int(x["periode"]) for x in lignes]
 valeurs = [float(x["valeur"].replace(",", ".")) for x in lignes]
 
-fig, ax = plt.subplots(figsize=(7, 4))
-ax.plot(annees, valeurs, marker="o", lw=2)
-ax.set_xlabel("Année")
-ax.set_ylabel("PIB nominal (milliards FCFA)")
-ax.grid(True, alpha=0.3)
+fig = quarto.figure_serie(annees, valeurs, xlabel="Année",
+                          ylabel="PIB nominal (milliards FCFA)")
 
 table = "| Année | PIB nominal (Md FCFA) |\n|---|---|\n" + "\n".join(
     f"| {a} | {v:,.0f} |".replace(",", " ") for a, v in zip(annees, valeurs))

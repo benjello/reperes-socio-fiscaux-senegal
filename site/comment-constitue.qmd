@@ -1,0 +1,25 @@
+# Comment ces repères sont constitués {.unnumbered}
+
+## Les sources
+
+Les textes de loi sont lus au *Journal officiel de la République du Sénégal* (en ligne depuis 1960)
+et dans les éditions officielles du Code général des impôts. **Chaque affirmation renvoie au texte
+qui la fonde**, pour que le lecteur puisse la vérifier lui-même. Les chiffres viennent de
+publications officielles — l'Agence nationale de la statistique et de la démographie, la banque
+centrale, le ministère chargé des Finances —, citées avec leur source. On distingue toujours ce qui
+est **vérifié** de ce qui reste **à reconstituer**.
+
+## La datation : continuités et ruptures
+
+Chaque dispositif est présenté **dans sa durée**, et non comme un état figé. On y lit les périodes
+où la règle ne change pas (continuités) et les changements (ruptures), datés et rattachés au texte
+qui les introduit — loi, article, numéro et date du *Journal officiel*. On remonte aussi loin que
+les textes le permettent, l'époque coloniale comprise ; ce qui n'a pu être établi est signalé comme
+**à reconstituer**, jamais inventé.
+
+## Les séries chiffrées
+
+Les séries ne sont pas ressaisies dans les pages : elles sont **tenues à part**, figées, et
+rattachées à leur source. Une série n'est jamais prolongée par une autre source sans que la rupture
+soit dite — en particulier, une série de produit intérieur brut n'est pas raccordée à travers un
+changement de base.

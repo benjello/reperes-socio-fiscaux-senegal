@@ -5,13 +5,12 @@ project:
 book:
   title: "Repères socio-fiscaux — Sénégal"
   subtitle: "Sources, comptes nationaux et fiscalité"
-  repo-url: https://github.com/benjello/reperes-socio-fiscaux-senegal
-  repo-branch: main
   chapters:
     - index.qmd
     - impot-revenu.qmd
     - impots-indirects.qmd
   appendices:
+    - comment-constitue.qmd
     - annexe-comptes-nation.qmd
     - annexe-pib.qmd
     - _glossaire.qmd

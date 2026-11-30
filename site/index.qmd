@@ -1,34 +1,25 @@
-# Présentation {.unnumbered}
+# Repères socio-fiscaux du Sénégal {.unnumbered}
 
-Ces **repères socio-fiscaux du Sénégal** rassemblent les sources et les paramètres utiles à
-l'analyse des prélèvements et des politiques publiques : comptes nationaux, tableau des opérations
-financières de l'État (TOFE), indices de prix, et fiscalité.
-
-Le site est produit par le dépôt
-[`reperes-socio-fiscaux-senegal`](https://github.com/benjello/reperes-socio-fiscaux-senegal), bâti
-sur le cœur réutilisable [`socle-socio-fiscal`](https://github.com/benjello/socle-socio-fiscal).
-
-```{python}
-#| output: asis
-from socle.quarto import racine
-from socle.registre import charger, filtrer
-from socle.serie import charger_catalogue
-
-R = racine()
-reg = charger(R / "sources" / "registre.yml")
-series = charger_catalogue(R / "catalog.yml")
-from IPython.display import Markdown
-Markdown(f"""
-| | |
-|---|---|
-| Sources recensées | **{sum(len(v) for v in reg.values())}** |
-| dont vérifiées | **{len(filtrer(reg, statut='verifie'))}** |
-| Séries au catalogue | **{len(series)}** |
-""")
-```
-
-::: {.callout-note title="Comment c'est construit"}
-Le **registre des sources** (`sources/registre.yml`) est la source de vérité. Les **paramètres
-fiscaux** (barème, abattements, parts) sont présentés d'après la **loi** (Code général des impôts),
-avec leur chronologie (continuités et ruptures). Les **données macro** viennent de **BCEAO EDEN**.
+::: {.callout-tip appearance="simple"}
+Ces repères documentent, dispositif par dispositif, la fiscalité et les grandes grandeurs
+économiques du Sénégal : leur **histoire**, les **textes** qui les régissent — chacun rattaché à sa
+source au *Journal officiel* —, et les **chiffres** quand des séries existent.
 :::
+
+Chaque affirmation renvoie au texte ou à la source qui la fonde, pour que le lecteur puisse la
+vérifier. Les dispositifs sont présentés dans leur durée, depuis leurs origines : les périodes de
+stabilité (continuités) et les changements (ruptures), datés et rattachés à leur texte.
+
+## Ce que couvrent ces repères
+
+- **[L'impôt sur le revenu](impot-revenu.html)** — le barème progressif, les abattements et le
+  quotient familial ; son héritage colonial et sa lignée, de 1860 à aujourd'hui.
+- **[Les impôts indirects](impots-indirects.html)** — la taxe sur la valeur ajoutée et les droits de
+  douane (tarif extérieur commun de la CEDEAO).
+- **Annexes** — les [comptes nationaux](annexe-comptes-nation.html) et le
+  [produit intérieur brut](annexe-pib.html) et leurs bases successives.
+
+## En savoir plus {.unnumbered}
+
+- [Comment ces repères sont constitués](comment-constitue.html)
+- [Glossaire](_glossaire.html)
