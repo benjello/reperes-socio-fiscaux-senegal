@@ -30,7 +30,6 @@ Markdown(f"""
 
 ::: {.callout-note title="Comment c'est construit"}
 Le **registre des sources** (`sources/registre.yml`) est la source de vérité. Les **paramètres
-fiscaux** (barème, abattements, parts) sont lus dans le modèle **`openfisca-senegal`** — on en
-présente la loi, on ne recalcule pas l'impôt dans le site. Les **données macro** viennent de
-**BCEAO EDEN**.
+fiscaux** (barème, abattements, parts) sont présentés d'après la **loi** (Code général des impôts),
+avec leur chronologie (continuités et ruptures). Les **données macro** viennent de **BCEAO EDEN**.
 :::

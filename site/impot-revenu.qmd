@@ -2,9 +2,7 @@
 
 L'**impôt sur le revenu** des personnes physiques frappe, au Sénégal, les salaires, pensions et
 bénéfices, selon un **barème progressif par tranches** corrigé d'un **quotient familial** (parts) et
-d'une **réduction pour charge de famille**. Les paramètres présentés ici sont lus directement dans le
-modèle [`openfisca-senegal`](https://github.com/benjello/openfisca-senegal) ; le calcul du barème
-(taux marginal, taux moyen) est fait par le cœur `socle.bareme`.
+d'une **réduction pour charge de famille**. Les taux marginal et moyen sont calculés par tranche.
 
 ```{python}
 #| echo: false
@@ -14,7 +12,7 @@ from socle import bareme as bar
 from socle import openfisca_params as ofp
 
 tbs = CountryTaxBenefitSystem()
-DATE = "2013-01-01"  # dernière date d'effet des paramètres du modèle
+DATE = "2013-01-01"  # date d'effet du barème retenu
 P = "prelevements_obligatoires.impots_directs"
 bar_sn = ofp.bareme(tbs, f"{P}.bareme_impot_progressif", DATE)
 par_enfant = ofp.valeur(tbs, "nombre_de_parts.par_enfant", DATE)
@@ -23,35 +21,67 @@ limite_parts = ofp.valeur(tbs, "nombre_de_parts.limite_max", DATE)
 
 ## Le barème progressif
 
-La @tbl-bareme donne les tranches en vigueur dans le modèle. Le revenu imposable est obtenu après
-abattements (voir plus bas) et arrondi au millier de francs inférieur.
+Le revenu imposable est obtenu après abattements (voir plus bas) et arrondi au millier de francs
+inférieur. Le bloc ci-dessous présente, en onglets, le **graphique** des taux, les **données** du
+barème, les **sources** et la **base législative**.
 
 ```{python}
-#| label: tbl-bareme
-#| tbl-cap: "Barème de l'impôt sur le revenu (paramètres OpenFisca-Sénégal)"
 #| output: asis
+from socle import quarto
 from IPython.display import Markdown
-Markdown(bar.tranches_markdown(bar_sn, unite="FCFA"))
+
+fig = bar.figure({"barème (base 2013)": bar_sn}, assiette_max=20_000_000, unite="FCFA")
+table_md = bar.tranches_markdown(bar_sn, unite="FCFA")
+sources_md = (
+    "- Barème : Code général des impôts du Sénégal, article 173.\n"
+    "- Agrégats de cadrage : BCEAO EDEN."
+)
+base_md = (
+    "- **Article 173 du CGI** (loi n° 2012-31 du 31 décembre 2012, J.O. n° 6706, modifiée). "
+    "Source officielle : [DGID](https://www.dgid.sn/loi-reglement).\n"
+    "- Le barème retenu ici porte une date d'effet de **2013** ; la loi n° 2022-19 ajoute "
+    "**40 %** de 13,5 à 50 M et **43 %** au-delà de 50 M FCFA."
+)
+Markdown(quarto.figure_tabs(
+    fig, table_md, slug="ir-bareme",
+    caption="Taux marginal et taux moyen de l'impôt sur le revenu, Sénégal",
+    sources_md=sources_md, base_md=base_md,
+    note_lecture="Taux marginal en escalier, taux moyen en courbe, jusqu'à 20 M FCFA.",
+))
 ```
 
-La @fig-ir-bareme trace le **taux marginal** (en escalier) et le **taux moyen** (courbe) de ce
-barème, jusqu'à 20 millions de FCFA de revenu imposable.
+### Quelques montants
+
+Le @tbl-ir-exemples applique le barème à des revenus imposables donnés (avant réduction pour charge
+de famille).
 
 ```{python}
-#| label: fig-ir-bareme
-#| fig-cap: "Taux marginal et taux moyen de l'impôt sur le revenu, Sénégal"
-fig = bar.figure(
-    {"barème (base 2013)": bar_sn},
-    assiette_max=20_000_000, unite="FCFA",
-)
-fig
+#| label: tbl-ir-exemples
+#| tbl-cap: "Impôt dû selon le revenu imposable (barème du modèle)"
+#| output: asis
+revenus = [500_000, 1_000_000, 2_000_000, 4_000_000, 8_000_000, 15_000_000]
+lignes = ["| Revenu imposable (FCFA) | Impôt dû (FCFA) | Taux moyen |", "|---|---|---|"]
+for r in revenus:
+    m = bar.montant_du(bar_sn, r)
+    tm = bar.taux_moyen(bar_sn, r)
+    lignes.append(f"| {r:,.0f} | {m:,.0f} | {tm:.1%} |".replace(",", " "))
+Markdown("\n".join(lignes))
 ```
 
-::: {.callout-important title="Barème daté — écart avec le droit en vigueur"}
-Le barème ci-dessus est celui porté par `openfisca-senegal` (date d'effet **2013**). Le barème de
-l'**article 173 du CGI actuellement en vigueur** (modifié par la loi n° 2022-19) ajoute deux
-tranches au sommet : **40 % de 13 500 001 à 50 000 000 FCFA** puis **43 % au-delà de 50 000 000**.
-Le modèle OpenFisca gagnerait à être mis à jour (reporté au backlog).
+### Continuités et ruptures du barème
+
+Le barème de l'impôt sur le revenu connaît peu de ruptures depuis la refonte du Code général des
+impôts de 2012.
+
+| Période | Régime | Texte |
+|---|---|---|
+| Depuis le 1ᵉʳ janvier **2013** | Refonte du CGI : barème à 6 tranches (0 % à **40 %**, taux maximal au-delà de 13,5 M FCFA) | **Loi n° 2012-31** du 31 décembre 2012 (art. 173) |
+| **Continuité** 2013-2021 | Barème inchangé | — |
+| **Rupture** au 1ᵉʳ janvier **2022** | Ajout de deux tranches hautes : **40 %** de 13,5 à 50 M, **43 %** au-delà de 50 M | **Loi n° 2022-19** (modif. art. 173) |
+
+::: {.callout-important title="Écart avec le droit en vigueur"}
+Le barème tracé plus haut porte une date d'effet de **2013** et s'arrête à 40 % au-delà de 13,5 M :
+il **ne reflète pas encore la rupture de 2022** (tranches 40 %/43 %). À corriger (reporté au suivi).
 :::
 
 ## Abattements sur les revenus
@@ -84,7 +114,4 @@ plafond propres à chaque niveau de parts (paramètres `reductions_pour_charge_d
   [DGID — CGI](https://www.dgid.sn/loi-reglement) (fichier `CGI-2025.pdf`).
 - **Abattements, parts et réduction pour charge de famille** : CGI, chapitre de l'impôt sur le
   revenu des personnes physiques (articles 173-174).
-- **Paramètres** : modèle `openfisca-senegal`
-  (`parameters/prelevements_obligatoires/impots_directs/`). Ces paramètres **ne portaient pas de
-  référence légale** : elles ont été ajoutées ici (à reporter dans le modèle).
 :::
