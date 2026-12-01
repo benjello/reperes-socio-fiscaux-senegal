@@ -12,12 +12,17 @@ build/
 *.egg-info/
 .DS_Store
 
-# Quarto
+# Quarto — site assemblé + sorties/inter des volumes (books) et des pages générales
 site/_site/
 .quarto/
 **/.quarto/
+site/fr/**/_site/
+site/fr/*.html
+site/fr/*_files/
 
-# figures générées au rendu
+# figures générées au rendu (les _freeze/ sont versionnés)
 site/figures/
 site/_fig/
 site/.figcache/
+site/fr/**/_fig/
+site/fr/**/.figcache/

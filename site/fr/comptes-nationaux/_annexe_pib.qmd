@@ -21,7 +21,7 @@ fig = quarto.figure_serie(annees, valeurs, xlabel="Année",
 table = "| Année | PIB nominal (Md FCFA) |\n|---|---|\n" + "\n".join(
     f"| {a} | {v:,.0f} |".replace(",", " ") for a, v in zip(annees, valeurs))
 sources = ("- BCEAO EDEN, comptes nationaux (base 2014).\n"
-           "- Changements de base : voir l'[annexe comptes nationaux](annexe-comptes-nation.html).")
+           "- Changements de base : voir l'[annexe comptes nationaux](_annexe_comptes_nation.html).")
 Markdown(quarto.figure_tabs(
     fig, table, slug="pib-nominal",
     caption="PIB nominal du Sénégal (base 2014), en milliards de FCFA",
@@ -31,7 +31,7 @@ Markdown(quarto.figure_tabs(
 ```
 
 ::: {.callout-note title="Série exprimée en base 2014"}
-Cette série est en **base 2014**. Les [changements de base](#g-rebasing) (rebasing) et leurs effets
+Cette série est en **base 2014**. Les [changements de base](../fiscalite/_glossaire.html#g-rebasing) (rebasing) et leurs effets
 sont documentés dans l'annexe comptes nationaux. Une série de PIB ne doit pas être raccordée à
 travers un changement de base : la base pertinente accompagne la série au catalogue.
 :::

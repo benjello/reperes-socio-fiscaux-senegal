@@ -2,14 +2,14 @@
 
 ::: {.callout-tip appearance="simple"}
 Cette page offre la **seconde perspective** sur les mêmes instruments : non plus dispositif par
-dispositif (voir l'[entrée par thème](index.html)), mais **replacés dans le cadre
-macro-économique** — recettes de l'État dans le [TOFE](#g-tofe) et grandeurs rapportées au
-[PIB](annexe-pib.html).
+dispositif (voir le volume [Fiscalité](../fiscalite/)), mais **replacés dans le cadre
+macro-économique** — recettes de l'État dans le [TOFE](../fiscalite/_glossaire.html#g-tofe) et
+grandeurs rapportées au [PIB](_annexe_pib.html).
 :::
 
 Les dispositifs documentés dans ces repères sont ici reliés au cadre de la **comptabilité
 nationale** : à quelle catégorie de recette ils appartiennent, et sur quelle ligne du
-[Tableau des opérations financières de l'État (TOFE)](#g-tofe) ils s'imputent. Les chiffres ne
+[Tableau des opérations financières de l'État (TOFE)](../fiscalite/_glossaire.html#g-tofe) ils s'imputent. Les chiffres ne
 sont lus que dans les **instantanés versionnés** du cache (le rendu ne dépend pas d'une source
 vive), et aucun ratio n'est calculé pour une année où l'une des deux séries manque.
 
@@ -27,13 +27,13 @@ p = socle_plan.charger(racine() / "plan-macro.yml")
 
 lignes = ["| Dispositif | Catégorie | Ligne du TOFE |", "|---|---|---|"]
 for r in p.rattachements:
-    lignes.append(f"| [{r.nom()}](index.html) | {r.categorie} | {r.ligne_tofe or '—'} |")
+    lignes.append(f"| [{r.nom()}](../fiscalite/) | {r.categorie} | {r.ligne_tofe or '—'} |")
 table = "\n".join(lignes) + "\n\n: Rattachement des dispositifs au cadre macro {#tbl-rattachements}\n"
 Markdown(table)
 ```
 
 Les deux catégories *recette fiscale* et *cotisation* forment les
-[**prélèvements obligatoires**](#g-prelevements-obligatoires). Pour l'instant, seuls des
+[**prélèvements obligatoires**](../fiscalite/_glossaire.html#g-prelevements-obligatoires). Pour l'instant, seuls des
 dispositifs de **recette fiscale** (impôt sur le revenu, TVA, droits de douane) sont rattachés ;
 les cotisations sociales et les prestations seront ajoutées à mesure que leurs dispositifs et
 leurs séries de rendement entreront au catalogue.
@@ -41,11 +41,11 @@ leurs séries de rendement entreront au catalogue.
 ## Rendement par catégorie d'impôt
 
 Le **rendement** d'une catégorie est le montant qu'elle rapporte à l'État. À partir du
-[TOFE détaillé du Sénégal](#g-tofe) (BCEAO EDEN), seule la ligne **« Recettes fiscales »**
+[TOFE détaillé du Sénégal](../fiscalite/_glossaire.html#g-tofe) (BCEAO EDEN), seule la ligne **« Recettes fiscales »**
 (`sn-recettes-fiscales`) est aujourd'hui chiffrée dans l'instantané ; on la rattache à la **TVA**
 comme meilleure approximation disponible du bloc des impôts indirects. Les lignes fines
-**« Impôts directs »** (rattachée à l'[impôt sur le revenu](index.html)) et **« Impôts sur le
-commerce extérieur »** (rattachée aux [droits de douane](index.html)) sont **vides** (« - ») dans
+**« Impôts directs »** (rattachée à l'[impôt sur le revenu](../fiscalite/_impot_revenu.html)) et
+**« Impôts sur le commerce extérieur »** (rattachée aux [droits de douane](../fiscalite/_impots_indirects.html)) sont **vides** (« - ») dans
 ce snapshot du TOFE : leur rendement reste **à reconstituer** et aucun instantané n'est créé tant
 qu'aucune valeur n'est sourcée. On présente le rendement des recettes fiscales et sa part dans les
 **recettes totales** et dans le **PIB**, pour les seules années où **les deux séries existent**.
@@ -100,7 +100,7 @@ Markdown(quarto.figure_tabs(
 
 ## Recettes totales de l'État rapportées au PIB
 
-La [pression fiscale](#g-pression-fiscale) rapporte les recettes de l'État au PIB. En complément du
+La [pression fiscale](../fiscalite/_glossaire.html#g-pression-fiscale) rapporte les recettes de l'État au PIB. En complément du
 rendement fiscal ci-dessus, on présente l'agrégat le plus large : la ligne
 **« Recettes totales et dons »** du TOFE (`sn-tofe-recettes`) rapportée au **PIB nominal**
 (`sn-pib-nominal`), pour les seules années où **les deux séries existent**. Ce ratio inclut les
@@ -151,9 +151,10 @@ Markdown(quarto.figure_tabs(
 ```
 
 ::: {.callout-important title="Deux séries, une seule base de PIB"}
-Le PIB utilisé ici est en [base 2014](#g-annee-de-base). Un ratio ne vaut qu'**à l'intérieur
-d'une base** : le [changement de base](#g-rebasing) de novembre 2025 (base 2021) déplacera le
-dénominateur et donc le niveau du ratio. Voir l'[annexe comptes nationaux](annexe-comptes-nation.html).
+Le PIB utilisé ici est en [base 2014](../fiscalite/_glossaire.html#g-annee-de-base). Un ratio ne
+vaut qu'**à l'intérieur d'une base** : le [changement de base](../fiscalite/_glossaire.html#g-rebasing)
+de novembre 2025 (base 2021) déplacera le dénominateur et donc le niveau du ratio. Voir l'[annexe
+comptes nationaux](_annexe_comptes_nation.html).
 :::
 
 ## Ce qui manque {.unnumbered}

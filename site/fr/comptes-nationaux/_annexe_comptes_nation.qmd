@@ -2,8 +2,8 @@
 
 Le produit intérieur brut (PIB) du Sénégal est mesuré par l'Agence nationale de la statistique et de
 la démographie (ANSD) et diffusé, pour les pays de l'UEMOA, par la BCEAO [@bceaoeden]. Comme toute
-grandeur de comptabilité nationale, il dépend d'une [année de base](#g-annee-de-base) et d'un
-[système de comptabilité nationale](#g-scn) : **un [changement de base](#g-rebasing) crée une
+grandeur de comptabilité nationale, il dépend d'une [année de base](../fiscalite/_glossaire.html#g-annee-de-base) et d'un
+[système de comptabilité nationale](../fiscalite/_glossaire.html#g-scn) : **un [changement de base](../fiscalite/_glossaire.html#g-rebasing) crée une
 rupture dans les séries**, et deux PIB exprimés dans des bases différentes ne sont pas comparables.
 
 ## Les bases successives
@@ -26,7 +26,7 @@ Avant la base 1999, les comptes étaient tenus en **base 1987 selon le SCN 1968*
 la prévision et de la statistique (DPS, avant l'ANSD) [@afristat2000] ; des estimations plus
 anciennes remontent aux années 1970 [@wb1973senegal].
 
-Le premier [rebasing](#g-rebasing) (base 2014, système SCN 2008) a relevé le PIB de **+29,4 %**
+Le premier [rebasing](../fiscalite/_glossaire.html#g-rebasing) (base 2014, système SCN 2008) a relevé le PIB de **+29,4 %**
 [@ansd2018prcn ; @africacheck2018pib] ; le second (base 2021, novembre 2025) de **+13,5 %**
 [@aps2025rebasing]. À chaque fois, les séries antérieures sont **rétropolées** pour prolonger la
 nouvelle base vers le passé [@ansd2018retro], mais un niveau de PIB ne vaut que **dans sa base**.
