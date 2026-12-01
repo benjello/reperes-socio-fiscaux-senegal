@@ -7,14 +7,22 @@ d'une **réduction pour charge de famille**. Les taux marginal et moyen sont cal
 ```{python}
 #| echo: false
 import sys; sys.path.insert(0, ".")
+import pandas as pd
+from IPython.display import Markdown
 from openfisca_senegal import CountryTaxBenefitSystem
 from socle import bareme as bar
 from socle import openfisca_params as ofp
+from socle import figtools_riche as fr
 
+fr.set_cache_dir(".figcache")  # cache local des vues riches (liens de base législative, etc.)
 tbs = CountryTaxBenefitSystem()
 DATE = "2013-01-01"  # date d'effet du barème retenu
 P = "prelevements_obligatoires.impots_directs"
 bar_sn = ofp.bareme(tbs, f"{P}.bareme_impot_progressif", DATE)
+# Deux états datés du même barème (revenus 2013 et 2022), pour la figure superposée.
+baremes_ir = ofp.baremes(
+    tbs, f"{P}.bareme_impot_progressif",
+    {"revenus 2013": "2013-01-01", "revenus 2022": "2022-01-01"})
 par_enfant = ofp.valeur(tbs, "nombre_de_parts.par_enfant", DATE)
 limite_parts = ofp.valeur(tbs, "nombre_de_parts.limite_max", DATE)
 ```
@@ -53,28 +61,98 @@ inférieur. Le bloc ci-dessous présente, en onglets, le **graphique** des taux,
 barème, les **sources** et la **base législative**.
 
 ```{python}
+#| label: fig-ir-bareme
+#| echo: false
 #| output: asis
-from socle import quarto
-from IPython.display import Markdown
+# Figure superposant les deux états datés du barème (revenus 2013 et 2022). L'assiette va
+# jusqu'à 60 M FCFA pour rendre visible la tranche à 43 % au-delà de 50 M, propre à 2022 ;
+# en deçà, les deux courbes se confondent.
+fig = bar.figure(baremes_ir, assiette_max=60_000_000, unite="FCFA")
 
-fig = bar.figure({"barème (base 2013)": bar_sn}, assiette_max=20_000_000, unite="FCFA")
-table_md = bar.tranches_markdown(bar_sn, unite="FCFA")
-sources_md = (
-    "- Barème : Code général des impôts du Sénégal, article 173.\n"
-    "- Agrégats de cadrage : BCEAO EDEN."
-)
-base_md = (
-    "- **Article 173 du CGI** (loi n° 2012-31 du 31 décembre 2012, J.O. n° 6706, modifiée). "
-    "Source officielle : [DGID](https://www.dgid.sn/loi-reglement).\n"
-    "- Le barème retenu ici porte une date d'effet de **2013** ; la loi n° 2022-19 ajoute "
-    "**40 %** de 13,5 à 50 M et **43 %** au-delà de 50 M FCFA."
-)
-Markdown(quarto.figure_tabs(
-    fig, table_md, slug="ir-bareme",
-    caption="Taux marginal et taux moyen de l'impôt sur le revenu, Sénégal",
-    sources_md=sources_md, base_md=base_md,
-    note_lecture="Taux marginal en escalier, taux moyen en courbe, jusqu'à 20 M FCFA.",
-))
+# Tranches des deux barèmes, pour l'onglet « Données » (table interactive, triable/filtrable).
+lignes_df = []
+for libelle, bareme in baremes_ir.items():
+    for i, (seuil, taux) in enumerate(bareme):
+        fin = bareme[i + 1][0] if i + 1 < len(bareme) else None
+        borne = (f"au-delà de {seuil:,.0f}".replace(",", " ") if fin is None
+                 else f"de {seuil:,.0f} à {fin:,.0f}".replace(",", " "))
+        lignes_df.append({
+            "Barème": libelle,
+            "Tranche (FCFA)": f"{borne} FCFA",
+            "Seuil (FCFA)": seuil,
+            "Taux (%)": round(taux * 100, 1),
+        })
+df_bareme = pd.DataFrame(lignes_df)
+
+fr.register_provenance(
+    "ir-bareme-evolution",
+    titre="Barème de l'impôt sur le revenu (art. 173 du CGI)",
+    source_ligne=("Barème : CGI du Sénégal, art. 173 — loi n° 2012-31 (revenus 2013) et "
+                  "loi n° 2022-19 (revenus 2022). Agrégats de cadrage : BCEAO EDEN."),
+    unite="FCFA",
+    perimetre="Barème progressif par tranches, par part de quotient familial.")
+
+fr.figure_tabs(
+    fig, df_bareme, "ir-bareme-evolution",
+    slug="ir-bareme-evolution", nominal=False,
+    caption=("Évolution du barème de l'impôt sur le revenu : taux marginal et taux moyen, "
+             "états des revenus 2013 et 2022, Sénégal"),
+    note_lecture=(
+        "Taux marginal en escalier, taux moyen en courbe, pour chaque état daté. Les deux "
+        "barèmes sont **identiques jusqu'à 50 M FCFA** et ne diffèrent qu'au sommet : la loi "
+        "n° 2022-19 ajoute une tranche à **43 %** au-delà de 50 M FCFA, propre aux revenus "
+        "2022, alors que l'état des revenus 2013 plafonne à 40 % au-delà de 13,5 M. L'assiette "
+        "est poussée à 60 M FCFA pour que cette tranche haute soit visible ; en deçà, les deux "
+        "courbes se confondent."),
+    generated="{{< meta date >}}")
+```
+
+::: {.callout-note appearance="simple" title="Base législative du barème"}
+- **Article 173 du CGI** (loi n° 2012-31 du 31 décembre 2012, J.O. n° 6706, modifiée). Source officielle : [DGID](https://www.dgid.sn/loi-reglement).
+- La loi n° 2022-19 du 27 mai 2022 (J.O. n° 7533) ajoute **40 %** de 13,5 à 50 M et **43 %** au-delà de 50 M FCFA.
+:::
+
+### Le taux marginal supérieur dans le temps
+
+La trajectoire du **taux marginal supérieur** de l'impôt sur le revenu résume la rupture de 2022 :
+stable à **40 %** pour les revenus de 2013 à 2021, il passe à **43 %** à compter des revenus 2022.
+
+```{python}
+#| label: fig-ir-tms
+#| echo: false
+#| output: asis
+from socle import frise
+
+_enr_tms = [
+    {"parametre": "tms", "date_effet": "2013-01-01", "valeur": 0.40,
+     "texte": "Loi n° 2012-31, art. 173"},
+    {"parametre": "tms", "date_effet": "2022-01-01", "valeur": 0.43,
+     "texte": "Loi n° 2022-19, art. 173"},
+]
+_serie_tms = frise.serie_escalier(_enr_tms, ["tms"], echelle=100)
+fig_tms = frise.fig_escalier(
+    _serie_tms, {"tms": ("Taux marginal supérieur de l'IR", "#1f77b4")},
+    fin=2026, ylabel="Taux marginal supérieur (%)",
+    format_valeur=lambda v: f"{v:g} %".replace(".", ","), figsize=(7, 3.6))
+
+df_tms = pd.DataFrame([
+    {"Période (année de revenu)": "revenus 2013 à 2021", "Taux marginal supérieur": "40 %",
+     "Texte": "Loi n° 2012-31 du 31 déc. 2012, art. 173 (J.O. n° 6706)"},
+    {"Période (année de revenu)": "à compter des revenus 2022", "Taux marginal supérieur": "43 %",
+     "Texte": "Loi n° 2022-19 du 27 mai 2022, art. 173 (J.O. n° 7533)"},
+])
+fr.register_provenance(
+    "ir-tms",
+    titre="Taux marginal supérieur de l'impôt sur le revenu",
+    source_ligne=("Art. 173 du CGI — loi n° 2012-31 du 31 déc. 2012 (J.O. n° 6706) ; "
+                  "loi n° 2022-19 du 27 mai 2022 (J.O. n° 7533)."))
+fr.figure_tabs(
+    fig_tms, df_tms, "ir-tms", slug="ir-tms", nominal=False,
+    caption=("Taux marginal supérieur de l'impôt sur le revenu dans le temps, Sénégal "
+             "(revenus 2013-2026)"),
+    note_lecture=("Figure en escalier : chaque marche vaut jusqu'au texte suivant. 40 % des "
+                  "revenus 2013 à 2021, 43 % à compter des revenus 2022 (loi n° 2022-19)."),
+    generated="{{< meta date >}}")
 ```
 
 ### Quelques montants
@@ -114,10 +192,10 @@ De 1998 à 2012, le barème progressif par part comportait **dix tranches**, de 
 2013 a supprimé le droit proportionnel au profit d'un barème progressif unique.
 
 ::: {.callout-important title="Écart avec le droit en vigueur"}
-Le barème tracé plus haut porte une date d'effet de **2013** et s'arrête à 40 % au-delà de 13,5 M :
-il **ne reflète pas encore la rupture de 2022** (tranches 40 %/43 %). Les barèmes antérieurs à 2013
-(lois 92-40 et 2004-12) et la période **1960-1992** restent **à reconstituer à partir des Journaux
-officiels**.
+Le barème tracé plus haut **superpose désormais les états des revenus 2013 et 2022** et rend
+visible la **rupture de 2022** (tranche à 43 % au-delà de 50 M FCFA). En revanche, les barèmes
+antérieurs à 2013 (lois 92-40 et 2004-12) et la période **1960-1992** restent **à reconstituer à
+partir des Journaux officiels**.
 :::
 
 ## Abattements sur les revenus
