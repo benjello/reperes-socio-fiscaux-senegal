@@ -1,0 +1,224 @@
+{
+ "n_pages": 16,
+ "pages": {
+  "fr/comment-constitue.html": {
+   "empreinte": "7a6ad05f2c297b51b10c022c5f434f2a4fbac557",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Comment ces repères sont constitués",
+    "Les sources",
+    "La datation : continuités et ruptures",
+    "Les séries chiffrées"
+   ]
+  },
+  "fr/comptes-nationaux/_annexe_comptes_nation.html": {
+   "empreinte": "2b81499195e08e0668a146815ebcacbda7fd9317",
+   "figures": 0,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "Annexe A — Annexe — Les comptes nationaux",
+    "A.1 Les bases successives",
+    "Base législative"
+   ]
+  },
+  "fr/comptes-nationaux/_annexe_pib.html": {
+   "empreinte": "872e5f754df96fd11a91774dc152beedfdeddfb6",
+   "figures": 1,
+   "n_cellules": 12,
+   "titres": [
+    "Annexe B — Annexe — Le produit intérieur brut"
+   ]
+  },
+  "fr/comptes-nationaux/_plan.html": {
+   "empreinte": "d479fac7e897f80a4382a395b55ba5bafe331903",
+   "figures": 2,
+   "n_cellules": 60,
+   "titres": [
+    "Table des matières",
+    "1 Par les comptes nationaux",
+    "1.1 Les dispositifs replacés par catégorie",
+    "1.2 Rendement par catégorie d’impôt",
+    "1.3 Recettes totales de l’État rapportées au PIB",
+    "Ce qui manque"
+   ]
+  },
+  "fr/comptes-nationaux/index.html": {
+   "empreinte": "11fa190b2c249d569b5969ef59edb4afafcbd7e3",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Les comptes nationaux",
+    "Présentation"
+   ]
+  },
+  "fr/cotisations-sociales/_css.html": {
+   "empreinte": "5052d0aa1f3972fdb485445345e22da3dd653c22",
+   "figures": 0,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "2 La CSS — prestations familiales et accidents du travail",
+    "2.1 Les prestations familiales",
+    "2.2 Les accidents du travail et maladies professionnelles",
+    "2.3 L’assiette minimale",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/_glossaire.html": {
+   "empreinte": "bb8753e0bda15739bfa24ecc03d3eaa4d0b35065",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Glossaire",
+    "Afrique occidentale française (AOF)",
+    "Année de base",
+    "Caisse de sécurité sociale (CSS)",
+    "Changement de base",
+    "Charge de famille",
+    "Impôt cédulaire",
+    "Impôt de capitation",
+    "Institution de prévoyance retraite du Sénégal (IPRES)",
+    "Pression fiscale",
+    "Prélèvements communautaires",
+    "Prélèvements obligatoires",
+    "Quotient familial",
+    "Régime complémentaire des cadres (IPRES)",
+    "Salaire minimum interprofessionnel garanti (SMIG)",
+    "Surtaxe progressive (IGR)",
+    "Système de comptabilité nationale (SCN)",
+    "Tableau des opérations financières de l’État (TOFE)",
+    "Tarif extérieur commun (TEC)",
+    "Taux réduit (TVA)",
+    "Taxe sur la valeur ajoutée (TVA)"
+   ]
+  },
+  "fr/cotisations-sociales/_ipres.html": {
+   "empreinte": "b23b1fe67ddb93302bb69cd48fc16ffc9611b1a7",
+   "figures": 1,
+   "n_cellules": 12,
+   "titres": [
+    "Table des matières",
+    "1 L’IPRES — la retraite",
+    "1.1 Les taux de cotisation",
+    "1.2 Les assiettes et plafonds",
+    "1.3 Combien de cotisants ?",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/index.html": {
+   "empreinte": "9e3e55439d359eaa47b0a47253e04c915994716a",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Les cotisations sociales",
+    "Présentation"
+   ]
+  },
+  "fr/fiscalite/_glossaire.html": {
+   "empreinte": "bb8753e0bda15739bfa24ecc03d3eaa4d0b35065",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Glossaire",
+    "Afrique occidentale française (AOF)",
+    "Année de base",
+    "Caisse de sécurité sociale (CSS)",
+    "Changement de base",
+    "Charge de famille",
+    "Impôt cédulaire",
+    "Impôt de capitation",
+    "Institution de prévoyance retraite du Sénégal (IPRES)",
+    "Pression fiscale",
+    "Prélèvements communautaires",
+    "Prélèvements obligatoires",
+    "Quotient familial",
+    "Régime complémentaire des cadres (IPRES)",
+    "Salaire minimum interprofessionnel garanti (SMIG)",
+    "Surtaxe progressive (IGR)",
+    "Système de comptabilité nationale (SCN)",
+    "Tableau des opérations financières de l’État (TOFE)",
+    "Tarif extérieur commun (TEC)",
+    "Taux réduit (TVA)",
+    "Taxe sur la valeur ajoutée (TVA)"
+   ]
+  },
+  "fr/fiscalite/_impot_revenu.html": {
+   "empreinte": "ad96e710cf2dcf4db58bfb66f51f863a443e6e99",
+   "figures": 2,
+   "n_cellules": 113,
+   "titres": [
+    "Table des matières",
+    "1 L’impôt sur le revenu",
+    "1.1 Avant l’indépendance : l’héritage colonial (AOF)",
+    "1.2 Le barème progressif",
+    "1.2.1 Le taux marginal supérieur dans le temps",
+    "1.2.2 Quelques montants",
+    "1.2.3 Continuités et ruptures du barème",
+    "1.3 Abattements sur les revenus",
+    "1.4 Quotient familial et réduction pour charge de famille",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_impots_indirects.html": {
+   "empreinte": "ddf4deccd9ea2b33ebc1722865c145cf2592a98b",
+   "figures": 0,
+   "n_cellules": 42,
+   "titres": [
+    "Table des matières",
+    "3 Les impôts indirects",
+    "3.1 La taxe sur la valeur ajoutée",
+    "3.1.1 Continuités et ruptures",
+    "3.2 Les droits de douane",
+    "3.2.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_quotient_familial.html": {
+   "empreinte": "05a21152270dc0867cf96cecd73210e23d8d05a6",
+   "figures": 0,
+   "n_cellules": 48,
+   "titres": [
+    "Table des matières",
+    "2 Quotient familial et charges de famille",
+    "2.1 Le nombre de parts",
+    "2.2 La réduction d’impôt pour charge de famille",
+    "2.3 Le plafonnement global de l’impôt",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/index.html": {
+   "empreinte": "8021f05de021cf36d4b713a332d9b377d5f3c4ab",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Fiscalité",
+    "Présentation"
+   ]
+  },
+  "fr/index.html": {
+   "empreinte": "ea6e15a785f04bf81aa2a9aa1f0c27c456d5d26b",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Repères socio-fiscaux — Sénégal",
+    "Les parties",
+    "I. Les prélèvements",
+    "II. Les comptes nationaux",
+    "III. La protection sociale"
+   ]
+  },
+  "index.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": []
+  }
+ }
+}
