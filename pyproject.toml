@@ -17,8 +17,12 @@ site = [
     "pandas>=2.0",
     "tabulate>=0.9",
     "matplotlib>=3.7",
-    "openfisca-senegal",
     "itables>=2.9.2",
+]
+# Rafraîchissement local des figures issues du modèle (authoring). Hors build CI :
+# les sorties concernées sont figées via le cache _freeze de Quarto et versionnées.
+modele = [
+    "openfisca-senegal",
 ]
 
 [project.scripts]

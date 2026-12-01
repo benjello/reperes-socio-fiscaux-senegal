@@ -38,4 +38,6 @@ crossref:
 execute:
   echo: false
   warning: false
-  freeze: false
+  # Les sorties de code sont figées et versionnées (_freeze/) : la CI réassemble sans
+  # exécuter (ni modèle ni calcul lourd). Rafraîchir en local avec --extra modele.
+  freeze: auto

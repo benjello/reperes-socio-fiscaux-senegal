@@ -1,0 +1,12 @@
+{
+  "hash": "052064f4a849c061138a2fb820318dff",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "# Annexe — Le produit intérieur brut {#sec-pib}\n\nLe PIB nominal du Sénégal, tel que diffusé par la base EDEN de la BCEAO [@bceaoeden]. La série\nci-dessous est lue dans un **instantané versionné** (le rendu ne dépend pas de la source vive).\n\n::: {.panel-tabset}\n\n## 📈 Graphique\n\n![PIB nominal du Sénégal (base 2014), en milliards de FCFA](figures/pib-nominal.png){#fig-pib-nominal}\n\n*Note de lecture.* Série EDEN capturée puis mise en cache ; exprimée en base 2014.\n\n## 📊 Données\n\n| Année | PIB nominal (Md FCFA) |\n|---|---|\n| 2018 | 12 840 |\n| 2019 | 13 713 |\n| 2020 | 14 119 |\n| 2021 | 15 261 |\n| 2022 | 17 330 |\n\n## 🔗 Sources\n\n- BCEAO EDEN, comptes nationaux (base 2014).\n- Changements de base : voir l'[annexe comptes nationaux](annexe-comptes-nation.html).\n\n:::\n\n\n\n::: {.callout-note title=\"Série exprimée en base 2014\"}\nCette série est en **base 2014**. Les [changements de base](#g-rebasing) (rebasing) et leurs effets\nsont documentés dans l'annexe comptes nationaux. Une série de PIB ne doit pas être raccordée à\ntravers un changement de base : la base pertinente accompagne la série au catalogue.\n:::\n\n",
+    "supporting": [
+      "annexe-pib_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

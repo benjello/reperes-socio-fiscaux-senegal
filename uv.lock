@@ -2779,11 +2779,13 @@ dev = [
     { name = "pytest" },
     { name = "ruff" },
 ]
+modele = [
+    { name = "openfisca-senegal" },
+]
 site = [
     { name = "itables" },
     { name = "jupyter" },
     { name = "matplotlib" },
-    { name = "openfisca-senegal" },
     { name = "pandas" },
     { name = "tabulate" },
 ]
@@ -2793,14 +2795,14 @@ requires-dist = [
     { name = "itables", marker = "extra == 'site'", specifier = ">=2.9.2" },
     { name = "jupyter", marker = "extra == 'site'", specifier = ">=1.0" },
     { name = "matplotlib", marker = "extra == 'site'", specifier = ">=3.7" },
-    { name = "openfisca-senegal", marker = "extra == 'site'", editable = "../openfisca-senegal" },
+    { name = "openfisca-senegal", marker = "extra == 'modele'", editable = "../openfisca-senegal" },
     { name = "pandas", marker = "extra == 'site'", specifier = ">=2.0" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.5" },
     { name = "socle-socio-fiscal", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
     { name = "tabulate", marker = "extra == 'site'", specifier = ">=0.9" },
 ]
-provides-extras = ["dev", "site"]
+provides-extras = ["dev", "site", "modele"]
 
 [[package]]
 name = "requests"
