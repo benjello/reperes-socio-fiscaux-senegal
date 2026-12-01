@@ -1,3 +1,4 @@
+# Généré par socle-deployer (socle.deploiement). Idempotent : réexécuter la commande pour régénérer.
 name: Déployer le site (GitHub Pages)
 
 on:
@@ -37,13 +38,18 @@ jobs:
       - name: Synchroniser l'environnement
         run: uv sync --extra site
 
-      - name: Rendre le site
+      - name: Rendre le site (site)
         run: uv run socle-rendre --racine . --site site
+
+      - name: Assembler le site public
+        run: |
+          rm -rf _public && mkdir -p _public
+          cp -a site/_site/. _public/
 
       - name: Préparer l'artefact Pages
         uses: actions/upload-pages-artifact@v3
         with:
-          path: site/_site
+          path: _public
 
   deploy:
     needs: build
