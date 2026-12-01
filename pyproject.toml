@@ -19,11 +19,6 @@ site = [
     "matplotlib>=3.7",
     "itables>=2.9.2",
 ]
-# Rafraîchissement local des figures issues du modèle (authoring). Hors build CI :
-# les sorties concernées sont figées via le cache _freeze de Quarto et versionnées.
-modele = [
-    "openfisca-senegal",
-]
 
 [project.scripts]
 reperes-sn-eden = "reperes_senegal.eden_sn:main"
@@ -40,8 +35,9 @@ packages = ["src/reperes_senegal"]
 # Le cœur est un dépôt privé : on le tire par git (SSH). Pour un dev hors-ligne, remplacer par
 # { path = "../socle-socio-fiscal", editable = true }.
 socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
-# Modèle OpenFisca du Sénégal (dépôt local) — pour la page IR du site.
-openfisca-senegal = { path = "../openfisca-senegal", editable = true }
+# Le modèle OpenFisca du Sénégal n'est PAS une dépendance du site : les figures qui en
+# dérivent sont figées dans le cache _freeze (versionné). Pour les rafraîchir en local :
+#   uv run --with-editable ../openfisca-senegal socle-rendre --racine . --site site
 
 [tool.ruff]
 line-length = 100
