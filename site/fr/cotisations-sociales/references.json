@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "codesecu1973",
+      "type": "legislation",
+      "title": "Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale",
+      "issued": {
+        "date-parts": [
+          [
+            1973,
+            7,
+            31
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "Dans la lignée de la loi n° 66-27 du 18 février 1966 ; IPRES réorganisée par la loi n° 91-33 du 26 juin 1991."
+    },
+    {
+      "id": "cleiss2026",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "CLEISS"
+        }
+      ],
+      "title": "Le régime de sécurité sociale sénégalais (cotisations, plafonds et prestations)",
+      "container-title": "Centre des liaisons européennes et internationales de sécurité sociale",
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "URL": "https://www.cleiss.fr/docs/regimes/regime_senegal.html"
+    }
+  ]
+}

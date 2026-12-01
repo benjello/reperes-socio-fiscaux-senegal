@@ -142,13 +142,78 @@ entries:
     acronyme: null
     statut: valide
     references: []
-    voir_aussi: []
+    voir_aussi: [charge-de-famille]
     fr:
       terme: Quotient familial
       definition: >
         Mécanisme de parts qui module l'impôt selon la composition du foyer (conjoint, enfants à
         charge), traduit au Sénégal par une réduction pour charge de famille.
       synonymes: [parts]
+
+  - id: charge-de-famille
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [quotient-familial]
+    fr:
+      terme: Charge de famille
+      definition: >
+        Enfant ou personne à charge pris en compte pour le nombre de parts du foyer. Au Sénégal,
+        chaque charge ouvre droit à une majoration du nombre de parts et à une réduction d'impôt
+        pour charge de famille (art. 174 à 178 du Code général des impôts).
+      synonymes: []
+
+  - id: ipres
+    acronyme: IPRES
+    statut: valide
+    references: []
+    voir_aussi: [regime-cadres, css]
+    fr:
+      terme: Institution de prévoyance retraite du Sénégal
+      definition: >
+        Organisme gérant la retraite des salariés du secteur privé au Sénégal, dans le cadre du
+        Code de la sécurité sociale (loi n° 73-37 de 1973, IPRES réorganisée par la loi n° 91-33
+        de 1991). Elle sert un régime général (vieillesse, décès) et un régime complémentaire des
+        cadres.
+      synonymes: []
+
+  - id: regime-cadres
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [ipres]
+    fr:
+      terme: Régime complémentaire des cadres (IPRES)
+      definition: >
+        Régime de retraite complémentaire géré par l'IPRES pour les salariés cadres, s'ajoutant au
+        régime général. Sa cotisation porte sur la tranche de salaire supérieure au plafond du
+        régime général.
+      synonymes: []
+
+  - id: css
+    acronyme: CSS
+    statut: valide
+    references: []
+    voir_aussi: [ipres, smig]
+    fr:
+      terme: Caisse de sécurité sociale
+      definition: >
+        Organisme sénégalais servant les prestations familiales et réparant les accidents du
+        travail et maladies professionnelles, financé par des cotisations patronales assises sur
+        les salaires, dans le cadre du Code de la sécurité sociale (loi n° 73-37 de 1973).
+      synonymes: []
+
+  - id: smig
+    acronyme: SMIG
+    statut: valide
+    references: []
+    voir_aussi: [css]
+    fr:
+      terme: Salaire minimum interprofessionnel garanti
+      definition: >
+        Salaire minimum légal au Sénégal. Il sert notamment de plancher à l'assiette des
+        cotisations de sécurité sociale, qui ne peut lui être inférieure.
+      synonymes: []
 
   - id: tofe
     acronyme: TOFE

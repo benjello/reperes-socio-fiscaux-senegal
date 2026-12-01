@@ -10,6 +10,12 @@ Année de référence des comptes nationaux : les prix de cette année servent �
 
 *Voir aussi :* [Changement de base](#g-rebasing), [Système de comptabilité nationale](#g-scn).
 
+## Caisse de sécurité sociale (CSS) {#g-css}
+
+Organisme sénégalais servant les prestations familiales et réparant les accidents du travail et maladies professionnelles, financé par des cotisations patronales assises sur les salaires, dans le cadre du Code de la sécurité sociale (loi n° 73-37 de 1973).
+
+*Voir aussi :* [Institution de prévoyance retraite du Sénégal](#g-ipres), [Salaire minimum interprofessionnel garanti](#g-smig).
+
 ## Changement de base {#g-rebasing}
 
 Rénovation des comptes nationaux qui actualise l'année de base (et parfois le système comptable). Au Sénégal, le passage à la base 2014 a relevé le PIB de +29,4 %, celui à la base 2021 de +13,5 %. Un changement de base crée une rupture dans les séries.
@@ -17,6 +23,12 @@ Rénovation des comptes nationaux qui actualise l'année de base (et parfois le 
 *Synonymes :* rebasing.
 
 *Voir aussi :* [Année de base](#g-annee-de-base), [Système de comptabilité nationale](#g-scn).
+
+## Charge de famille {#g-charge-de-famille}
+
+Enfant ou personne à charge pris en compte pour le nombre de parts du foyer. Au Sénégal, chaque charge ouvre droit à une majoration du nombre de parts et à une réduction d'impôt pour charge de famille (art. 174 à 178 du Code général des impôts).
+
+*Voir aussi :* [Quotient familial](#g-quotient-familial).
 
 ## Impôt cédulaire {#g-impot-cedulaire}
 
@@ -31,6 +43,12 @@ Impôt direct forfaitaire par tête, pilier de la fiscalité coloniale français
 *Synonymes :* impôt personnel.
 
 *Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire).
+
+## Institution de prévoyance retraite du Sénégal (IPRES) {#g-ipres}
+
+Organisme gérant la retraite des salariés du secteur privé au Sénégal, dans le cadre du Code de la sécurité sociale (loi n° 73-37 de 1973, IPRES réorganisée par la loi n° 91-33 de 1991). Elle sert un régime général (vieillesse, décès) et un régime complémentaire des cadres.
+
+*Voir aussi :* [Régime complémentaire des cadres (IPRES)](#g-regime-cadres), [Caisse de sécurité sociale](#g-css).
 
 ## Pression fiscale {#g-pression-fiscale}
 
@@ -57,6 +75,20 @@ Ensemble des impôts, taxes et cotisations sociales effectivement versés aux ad
 Mécanisme de parts qui module l'impôt selon la composition du foyer (conjoint, enfants à charge), traduit au Sénégal par une réduction pour charge de famille.
 
 *Synonymes :* parts.
+
+*Voir aussi :* [Charge de famille](#g-charge-de-famille).
+
+## Régime complémentaire des cadres (IPRES) {#g-regime-cadres}
+
+Régime de retraite complémentaire géré par l'IPRES pour les salariés cadres, s'ajoutant au régime général. Sa cotisation porte sur la tranche de salaire supérieure au plafond du régime général.
+
+*Voir aussi :* [Institution de prévoyance retraite du Sénégal](#g-ipres).
+
+## Salaire minimum interprofessionnel garanti (SMIG) {#g-smig}
+
+Salaire minimum légal au Sénégal. Il sert notamment de plancher à l'assiette des cotisations de sécurité sociale, qui ne peut lui être inférieure.
+
+*Voir aussi :* [Caisse de sécurité sociale](#g-css).
 
 ## Surtaxe progressive (IGR) {#g-surtaxe-progressive}
 

@@ -1,0 +1,24 @@
+# Présentation {.unnumbered}
+
+Ce volume présente les **cotisations sociales** assises sur les salaires au Sénégal : la retraite
+gérée par l'[Institution de prévoyance retraite du Sénégal](_ipres.html) (IPRES) et les prestations
+servies par la [Caisse de sécurité sociale](_css.html) (CSS) — prestations familiales et réparation
+des accidents du travail et maladies professionnelles.
+
+Le cadre juridique commun est le **Code de la sécurité sociale**, institué par la **loi n° 73-37 du
+31 juillet 1973**. Il prolonge un édifice plus ancien : un premier régime de prestations familiales
+et d'accidents du travail est organisé dès 1956, puis par la **loi n° 66-27 du 18 février 1966**
+portant Code de la sécurité sociale ; l'IPRES est réorganisée par la **loi n° 91-33 du 26 juin
+1991**.
+
+::: {.callout-important title="Taux et plafonds : état des sources"}
+Les **taux et plafonds** présentés dans ce volume sont ceux **vérifiés via le Centre des liaisons
+européennes et internationales de sécurité sociale (CLEISS), état 2026**. Les **décrets et
+décisions** qui les fixent (barèmes de cotisation, relèvements de plafond) **n'ont pas été
+consultés en source primaire : ils restent à reconstituer**. Chaque chiffre porte la mention de son
+statut.
+:::
+
+Un [glossaire](_glossaire.html) réunit les notions employées (IPRES, CSS, régime complémentaire des
+cadres, SMIG). Les notions fiscales partagées (quotient familial, charge de famille) sont définies
+dans le [glossaire du volume Fiscalité](../fiscalite/_glossaire.html).

@@ -12,6 +12,7 @@ book:
   chapters:
   - index.qmd
   - _impot_revenu.qmd
+  - _quotient_familial.qmd
   - _impots_indirects.qmd
   appendices:
   - _glossaire.qmd

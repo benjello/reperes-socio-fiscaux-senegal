@@ -1,0 +1,94 @@
+# L'IPRES — la retraite {#sec-ipres}
+
+L'**Institution de prévoyance retraite du Sénégal** ([IPRES](#g-ipres)) gère la retraite des
+salariés du secteur privé. Elle sert deux régimes : le **régime général** (vieillesse et décès),
+obligatoire pour tous les salariés, et un **régime complémentaire des [cadres](#g-regime-cadres)**.
+
+```{python}
+#| echo: false
+import matplotlib.pyplot as plt
+from socle import quarto
+from IPython.display import Markdown
+```
+
+## Les taux de cotisation
+
+La cotisation de retraite est partagée entre l'employeur (part patronale) et le salarié (part
+salariale). Les taux ci-dessous sont ceux publiés par le **CLEISS (état 2026)**.
+
+```{python}
+#| label: fig-ipres-taux
+#| echo: false
+#| output: asis
+regimes = ["Régime général\n(vieillesse / décès)", "Régime complémentaire\ndes cadres"]
+patronal = [8.4, 3.6]
+salarial = [5.6, 2.4]
+
+fig, ax = plt.subplots(figsize=(7, 4))
+b1 = ax.bar(regimes, patronal, label="Part patronale", color="#1f77b4")
+b2 = ax.bar(regimes, salarial, bottom=patronal, label="Part salariale", color="#ff7f0e")
+for i, (p, s) in enumerate(zip(patronal, salarial)):
+    ax.text(i, p / 2, f"{p:g} %".replace(".", ","), ha="center", va="center", color="white")
+    ax.text(i, p + s / 2, f"{s:g} %".replace(".", ","), ha="center", va="center", color="white")
+    ax.text(i, p + s + 0.3, f"{p + s:g} %".replace(".", ","), ha="center", va="bottom",
+            fontweight="bold")
+ax.set_ylabel("Taux de cotisation (%)")
+ax.set_ylim(0, 16)
+ax.legend(loc="upper right")
+ax.grid(True, axis="y", alpha=0.3)
+fig.tight_layout()
+
+table = (
+    "| Régime | Part patronale | Part salariale | Total |\n"
+    "|---|---|---|---|\n"
+    "| Régime général (vieillesse / décès) | 8,4 % | 5,6 % | **14 %** |\n"
+    "| Régime complémentaire des cadres | 3,6 % | 2,4 % | **6 %** |\n")
+sources = (
+    "- Taux : **CLEISS, état 2026** (statut *vérifié via CLEISS*).\n"
+    "- Les **décrets** fixant ces taux n'ont pas été consultés : *à reconstituer*.")
+Markdown(quarto.figure_tabs(
+    fig, table, slug="ipres-taux",
+    caption="Cotisations de retraite IPRES : parts patronale et salariale, régime général et régime des cadres, Sénégal (état 2026)",
+    sources_md=sources,
+    note_lecture=("Barres empilées : la hauteur totale est le taux global (14 % au régime général, "
+                  "6 % au régime complémentaire des cadres), partagé entre part patronale (bas) et "
+                  "part salariale (haut)."),
+))
+```
+
+## Les assiettes et plafonds
+
+- **Régime général** : la cotisation s'applique au salaire dans la limite d'un **plafond mensuel de
+  432 000 FCFA**.
+- **Régime complémentaire des cadres** : la cotisation porte sur la **tranche de salaire comprise
+  entre 432 000 et 1 296 000 FCFA** par mois (soit entre une et trois fois le plafond du régime
+  général).
+
+::: {.callout-note appearance="simple" title="Relèvement du plafond : annoncé, texte non consulté"}
+Le plafond de 432 000 FCFA résulterait d'un **relèvement décidé par le conseil d'administration de
+l'IPRES le 25 février 2022**, avec effet au **1^er^ juin 2022**. Cette information est **annoncée** ;
+la **décision elle-même n'a pas été consultée** (*à reconstituer*).
+:::
+
+## Combien de cotisants ?
+
+::: {.callout-warning title="Chiffres de presse, non vérifiés sur source primaire"}
+Selon des articles de presse citant le rapport de la Direction des statistiques du travail (DST) et
+l'ANSD, l'IPRES compterait de l'ordre de **567 000 cotisants** et **111 000 pensionnés** en 2023.
+Ces chiffres sont de **statut annoncé** : ce sont des **chiffres de presse, non vérifiés sur source
+primaire** ; **l'ANSD refuse la lecture automatique** de ses publications. Ils sont cités à titre
+indicatif et ne doivent pas être repris sans vérification.
+:::
+
+::: {.callout-note appearance="simple" title="Cotisations sociales en % du PIB : à reconstituer"}
+Le poids des cotisations sociales dans le PIB du Sénégal n'a **pas été trouvé** en source exploitable
+(*à reconstituer*). Aucune série n'est présentée ici.
+:::
+
+## Base législative {.unnumbered}
+
+- **Loi n° 73-37 du 31 juillet 1973** portant Code de la sécurité sociale (cadre général), dans la
+  lignée de la **loi n° 66-27 du 18 février 1966** et de la **loi n° 91-33 du 26 juin 1991**
+  réorganisant l'IPRES.
+- Taux et plafonds : **vérifiés via le CLEISS (état 2026)** ; **décrets d'application non
+  consultés** (*à reconstituer*).

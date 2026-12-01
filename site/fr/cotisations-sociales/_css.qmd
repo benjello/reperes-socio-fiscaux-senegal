@@ -1,0 +1,62 @@
+# La CSS — prestations familiales et accidents du travail {#sec-css}
+
+La **Caisse de sécurité sociale** ([CSS](#g-css)) sert les **prestations familiales** et répare les
+**accidents du travail et maladies professionnelles**. Ces branches sont financées par des
+cotisations **exclusivement patronales**. Les taux ci-dessous sont publiés par le **CLEISS (état
+2026)**.
+
+```{python}
+#| echo: false
+from socle import quarto
+from IPython.display import Markdown
+```
+
+## Les prestations familiales
+
+```{python}
+#| output: asis
+Markdown("""
+| Paramètre | Valeur |
+|---|---|
+| Taux de cotisation (patronal) | **7 %** |
+| Plafond mensuel de l'assiette | **63 000 FCFA/mois** |
+| Allocation familiale | **2 600 FCFA/mois par enfant** |
+| Nombre maximal d'enfants ouvrant droit | **6** |
+""")
+```
+
+La cotisation de prestations familiales est **à la charge de l'employeur** et s'applique au salaire
+dans la limite de **63 000 FCFA par mois**. L'allocation familiale est servie à raison de **2 600
+FCFA par mois et par enfant**, dans la limite de **six enfants**.
+
+## Les accidents du travail et maladies professionnelles
+
+La cotisation « accidents du travail / maladies professionnelles » est **patronale** et son taux
+varie selon la **classe de risque** de l'activité :
+
+| Classe de risque | Taux |
+|---|---|
+| Risque faible | **1 %** |
+| Risque moyen | **3 %** |
+| Risque élevé | **5 %** |
+
+: Taux de cotisation accidents du travail / maladies professionnelles selon la classe de risque {#tbl-css-at}
+
+## L'assiette minimale
+
+L'assiette des cotisations CSS ne peut être inférieure au **salaire minimum interprofessionnel
+garanti** ([SMIG](#g-smig)) : l'assiette CSS est **au moins égale au SMIG**.
+
+::: {.callout-important title="Taux et plafonds : vérifiés via CLEISS, décrets non consultés"}
+L'ensemble des taux (7 %, 1 %/3 %/5 %), le plafond (63 000 FCFA) et l'allocation (2 600 FCFA) sont
+**vérifiés via le CLEISS, état 2026**. Les **décrets** qui les fixent **n'ont pas été consultés** en
+source primaire (*à reconstituer*).
+:::
+
+## Base législative {.unnumbered}
+
+- **Loi n° 73-37 du 31 juillet 1973** portant Code de la sécurité sociale (prestations familiales,
+  accidents du travail et maladies professionnelles), dans la lignée de la **loi n° 66-27 du 18
+  février 1966**.
+- Taux, plafonds et montants : **vérifiés via le CLEISS (état 2026)** ; **décrets d'application non
+  consultés** (*à reconstituer*).
