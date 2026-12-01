@@ -1,7 +1,9 @@
 # Plan « comptabilité nationale » du Sénégal — seconde perspective (macro), générique.
 # Validé et exploité par socle.plan (modèle Plan/Rattachement + vues macro sur snapshots cache).
 # Chaque rattachement relie un dispositif (même id que dispositifs/<id>.yml) au cadre macro.
-# serie_rendement : laissée vide tant qu'aucune série de rendement par impôt n'est en cache.
+# serie_rendement : id de la série de rendement par catégorie dans data/seriescache/.
+# Ligne « Impôts directs » et « Impôts sur le commerce extérieur » : non isolées dans le snapshot
+# TOFE BCEAO EDEN 2018-2022 (valeurs « - ») -> serie_rendement laissée vide (a_reconstituer).
 
 titre: Plan comptes nationaux — Sénégal
 pays: SN
@@ -13,16 +15,16 @@ rattachements:
     categorie: recette_fiscale
     libelle: Impôt sur le revenu
     ligne_tofe: Impôts directs
-    serie_rendement:
+    serie_rendement:  # a_reconstituer : ligne « Impôts directs » vide (« - ») dans le TOFE EDEN
 
   - ref: tva
     categorie: recette_fiscale
     libelle: Taxe sur la valeur ajoutée
     ligne_tofe: Recettes fiscales
-    serie_rendement:
+    serie_rendement: sn-recettes-fiscales
 
   - ref: droits-douane
     categorie: recette_fiscale
     libelle: Droits de douane (tarif extérieur commun)
     ligne_tofe: Impôts sur le commerce extérieur
-    serie_rendement:
+    serie_rendement:  # a_reconstituer : ligne « commerce extérieur » vide (« - ») dans le TOFE EDEN

@@ -38,11 +38,71 @@ dispositifs de **recette fiscale** (impôt sur le revenu, TVA, droits de douane)
 les cotisations sociales et les prestations seront ajoutées à mesure que leurs dispositifs et
 leurs séries de rendement entreront au catalogue.
 
+## Rendement par catégorie d'impôt
+
+Le **rendement** d'une catégorie est le montant qu'elle rapporte à l'État. À partir du
+[TOFE détaillé du Sénégal](#g-tofe) (BCEAO EDEN), seule la ligne **« Recettes fiscales »**
+(`sn-recettes-fiscales`) est aujourd'hui chiffrée dans l'instantané ; on la rattache à la **TVA**
+comme meilleure approximation disponible du bloc des impôts indirects. Les lignes fines
+**« Impôts directs »** (rattachée à l'[impôt sur le revenu](index.html)) et **« Impôts sur le
+commerce extérieur »** (rattachée aux [droits de douane](index.html)) sont **vides** (« - ») dans
+ce snapshot du TOFE : leur rendement reste **à reconstituer** et aucun instantané n'est créé tant
+qu'aucune valeur n'est sourcée. On présente le rendement des recettes fiscales et sa part dans les
+**recettes totales** et dans le **PIB**, pour les seules années où **les deux séries existent**.
+
+```{python}
+#| echo: false
+#| output: asis
+from socle import cache, quarto
+
+def _n(cell):
+    c = str(cell or "").strip().replace(" ", "").replace("\u202f", "").replace(",", ".")
+    if c in ("", "-"):
+        return None
+    try:
+        return float(c)
+    except ValueError:
+        return None
+
+base = racine() / "data" / "seriescache"
+rf = {l["periode"]: _n(l["valeur"]) for l in cache.lire("sn-recettes-fiscales", base)}
+pibn = {l["periode"]: _n(l["valeur"]) for l in cache.lire("sn-pib-nominal", base)}
+rec = {l["periode"]: _n(l["valeur"]) for l in cache.lire("sn-tofe-recettes", base)}
+
+ans, parts_pib = [], []
+corps = ["| Année | Recettes fiscales (Md FCFA) | En % des recettes totales et dons | En % du PIB |",
+         "|---|---:|---:|---:|"]
+for a in sorted(set(rf) & set(pibn)):
+    v, p = rf[a], pibn[a]
+    if v is None or p in (None, 0):
+        continue
+    part_pib = 100.0 * v / p
+    r = rec.get(a)
+    part_rec = f"{100.0 * v / r:.1f} %" if r not in (None, 0) else "—"
+    ans.append(int(a)); parts_pib.append(part_pib)
+    corps.append(f"| {a} | {v:,.1f} | {part_rec} | {part_pib:.1f} % |".replace(",", " "))
+table = "\n".join(corps) + "\n\n: Rendement des recettes fiscales, part dans les recettes et le PIB {#tbl-rendement-fiscal}\n"
+
+fig = quarto.figure_serie(ans, parts_pib, xlabel="Année",
+                          ylabel="Recettes fiscales (% du PIB)") if ans else None
+sources = ("- Recettes fiscales : BCEAO EDEN, TOFE du Sénégal, ligne « Recettes fiscales » [@bceaoeden].\n"
+           "- Recettes totales et dons : BCEAO EDEN, TOFE du Sénégal [@bceaoeden].\n"
+           "- PIB nominal : BCEAO EDEN / ANSD, comptes nationaux base 2014 [@bceaoeden ; @ansd2018prcn].")
+Markdown(quarto.figure_tabs(
+    fig, table, slug="rendement-fiscal",
+    caption="Rendement des recettes fiscales du Sénégal (% du PIB, base 2014)",
+    sources_md=sources,
+    note_lecture=("Ratios calculés pour les seules années présentes dans les deux instantanés "
+                  "(2018-2022). « Impôts directs » et « commerce extérieur » restent à reconstituer "
+                  "(lignes vides dans le TOFE EDEN)."),
+))
+```
+
 ## Recettes totales de l'État rapportées au PIB
 
-La [pression fiscale](#g-pression-fiscale) rapporte les recettes de l'État au PIB. Faute, à ce
-stade, de séries de **rendement par impôt** dans le cache, on présente l'agrégat disponible : la
-ligne **« Recettes totales et dons »** du TOFE (`sn-tofe-recettes`) rapportée au **PIB nominal**
+La [pression fiscale](#g-pression-fiscale) rapporte les recettes de l'État au PIB. En complément du
+rendement fiscal ci-dessus, on présente l'agrégat le plus large : la ligne
+**« Recettes totales et dons »** du TOFE (`sn-tofe-recettes`) rapportée au **PIB nominal**
 (`sn-pib-nominal`), pour les seules années où **les deux séries existent**. Ce ratio inclut les
 dons et constitue donc un **majorant** du taux de pression fiscale stricto sensu (recettes
 fiscales seules).
@@ -100,9 +160,11 @@ dénominateur et donc le niveau du ratio. Voir l'[annexe comptes nationaux](anne
 
 Deux briques complèteront cette vue macro, et sont portées au backlog du dépôt :
 
-- **Séries de rendement par impôt** (`serie_rendement` des rattachements) : le rendement de l'impôt
-  sur le revenu, de la TVA et des droits de douane. Elles permettront les vues
-  `ratios_prelevements_md` (prélèvements obligatoires stricto sensu en % du PIB) et
-  `structure_recettes_md` (structure des recettes par catégorie) de `socle.plan`.
-- **Ligne du TOFE par dispositif** confirmée source à l'appui, et extraction des lignes fines du
-  TOFE (impôts directs, impôts sur le commerce extérieur) aujourd'hui vides dans l'instantané.
+- **Rendement des impôts directs et du commerce extérieur** : les lignes fines « Impôts directs »
+  (impôt sur le revenu) et « Impôts sur le commerce extérieur » (droits de douane) sont **vides**
+  dans le snapshot du TOFE EDEN 2018-2022 — leur `serie_rendement` reste **à reconstituer** à
+  partir d'une source qui les isole (annexes budgétaires, DGID/DGD). Seules les **recettes
+  fiscales** agrégées (rattachées à la TVA) sont aujourd'hui chiffrées.
+- **Structure complète des recettes** : dès que les catégories ci-dessus seront isolées, les vues
+  `structure_recettes_md` (structure des recettes par catégorie) et `ratios_prelevements_md`
+  (prélèvements obligatoires stricto sensu) de `socle.plan` pourront être affichées.
