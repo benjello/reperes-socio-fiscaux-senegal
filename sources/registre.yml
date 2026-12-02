@@ -18,6 +18,9 @@ senegal:
       4 804 publications, 50 à 140 par an. Filtre par année et pagination, pas de recherche plein
       texte. URL par année : /documents/journal-officiel-senegal/annee/AAAA. Page d'un numéro ->
       lien /docs/<uuid>/...pdf (non devinable). À mesurer : année de bascule en texte natif.
+      Corpus JO ciblé (2026-11-28) : numéros cités inventoriés dans sources/citations-jo.yml
+      (n° 5476, 6706, 7533) ; aucun présent en local, tous a_telecharger — voir
+      docs/notes/corpus-jo.md. Seul fascicule local : n° 7932 (non cité, texte natif).
 
   - nom: vie-publique.sn — autres rubriques
     pilier: finances

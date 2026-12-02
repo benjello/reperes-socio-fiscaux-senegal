@@ -1,0 +1,52 @@
+# Inventaire des numéros du Journal officiel du Sénégal CITÉS par le dépôt.
+# Constitué le 2026-11-28 par balayage de site/fr/*/*.qmd, site/fr/*/references.json
+# et dispositifs/*.yml (motifs : J.O., JO, Journal officiel, n° 2-5 chiffres, dates).
+# statut_corpus : verifie (texte cité trouvé dans le PDF local, page notée)
+#              | scan_sans_texte (PDF image, vérification manuelle requise)
+#              | non_trouve (ALERTE : texte cité absent du fascicule)
+#              | a_telecharger (aucun fascicule local ; téléchargement non effectué sur consigne)
+#              | bloque (introuvable en ligne)
+# Recherche locale effectuée le 2026-11-28 (~/projets, ~, motifs *jo*.pdf, JO-*, corpus/,
+# PDFs-*, vie-publique*) : seul fascicule sénégalais présent = JO n° 7932 du 18-09-2026
+# (corpus/senegal/jo/), non cité. Les Jo05476/Ja06706/Ja07533 de PDFs-legislation-tunisie
+# sont des JORT tunisiens homonymes, écartés.
+
+citations:
+  - jo_numero: 5476
+    jo_date: 1992-07-11
+    texte_cite: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts
+    cite_par:
+      - dispositifs/impot-revenu.yml:28
+    fichier_local: null
+    statut_corpus: a_telecharger
+
+  - jo_numero: 6706
+    jo_date: 2012-12-31
+    texte_cite: >
+      Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts
+      (art. 173, 174-178, 369)
+    cite_par:
+      - dispositifs/impot-revenu.yml:49
+      - dispositifs/tva.yml:32
+      - site/fr/fiscalite/_impot_revenu.qmd:111,140,147
+      - site/fr/fiscalite/_quotient_familial.qmd:7,65
+      - site/fr/fiscalite/references.json:17
+    fichier_local: null
+    statut_corpus: a_telecharger
+
+  - jo_numero: 7533
+    jo_date: 2022-05-27
+    texte_cite: >
+      Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022),
+      art. 173 — tranches 40 %/43 %, plafonnement à 43 %
+    cite_par:
+      - dispositifs/impot-revenu.yml:60
+      - site/fr/fiscalite/_impot_revenu.qmd:112,142,148
+      - site/fr/fiscalite/_quotient_familial.qmd:68
+    fichier_local: null
+    statut_corpus: a_telecharger
+
+# Mentions hors champ (pas des citations de chapitre) :
+# - JO n° 4691 du 10 mars 1979 : exemple de scan sans couche texte dans sources/registre.yml.
+# - JO n° 7932 du 18-09-2026 : exemple du connecteur jo_sn.py ; fascicule présent en local
+#   (corpus/senegal/jo/JO-7932-du-18-septembre-2026.pdf) mais non cité par les chapitres.
