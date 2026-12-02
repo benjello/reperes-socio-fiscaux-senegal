@@ -1,0 +1,15 @@
+# Manifeste du corpus JO Sénégal pour `socle-corpus` (socle.corpus).
+# Pas de schéma d'URL devinable sur vie-publique.sn : le connecteur balaye le listing paginé
+# de l'année puis extrait le lien PDF (/docs/<uuid>/…pdf) de la page de chaque numéro.
+# Un numéro en plusieurs parties (scans anciens) n'est inventorié que par sa première partie.
+pays: senegal
+source:
+  nom: vie-publique.sn (Secrétariat général du Gouvernement du Sénégal)
+  url: https://www.vie-publique.sn
+connecteur: "reperes_senegal.jo_corpus:candidats"
+couverture:
+  annee_debut: 1960
+  annee_fin: 2026
+cadence_max_par_an: 60
+delai_s: 3
+destination: ~/projets/jo-senegal
