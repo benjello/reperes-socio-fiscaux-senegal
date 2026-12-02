@@ -22,7 +22,5 @@ site/fr/*_files/
 
 # figures générées au rendu (les _freeze/ sont versionnés)
 site/figures/
-site/_fig/
 site/.figcache/
-site/fr/**/_fig/
 site/fr/**/.figcache/
