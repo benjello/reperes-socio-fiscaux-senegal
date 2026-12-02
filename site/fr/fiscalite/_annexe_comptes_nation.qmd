@@ -73,8 +73,7 @@ présenté dans son chapitre : [impôt sur le revenu](_impot_revenu.html#sec-ir-
 La [pression fiscale](_glossaire.html#g-pression-fiscale) rapporte les recettes de l'État au PIB. En complément du
 rendement des recettes fiscales présenté au chapitre des [impôts indirects](_impots_indirects.html#sec-tva-rendement),
 on présente l'agrégat le plus large : la ligne
-**« Recettes totales et dons »** du TOFE (`sn-tofe-recettes`) rapportée au **PIB nominal**
-(`sn-pib-nominal`), pour les seules années où **les deux séries existent**. Ce ratio inclut les
+**« Recettes totales et dons »** du TOFE rapportée au **PIB nominal**, pour les seules années où **les deux séries existent**. Ce ratio inclut les
 dons et constitue donc un **majorant** du taux de pression fiscale stricto sensu (recettes
 fiscales seules).
 
@@ -133,7 +132,7 @@ Deux briques complèteront cette vue macro, et sont portées au backlog du dép�
 
 - **Rendement des impôts directs et du commerce extérieur** : les lignes fines « Impôts directs »
   (impôt sur le revenu) et « Impôts sur le commerce extérieur » (droits de douane) sont **vides**
-  dans le snapshot du TOFE EDEN 2018-2022 — leur `serie_rendement` reste **à reconstituer** à
+  dans le snapshot du TOFE EDEN 2018-2022 — leur série de rendement reste **à reconstituer** à
   partir d'une source qui les isole (annexes budgétaires, DGID/DGD). Seules les **recettes
   fiscales** agrégées (rattachées à la TVA) sont aujourd'hui chiffrées.
 - **Structure complète des recettes** : dès que les catégories ci-dessus seront isolées, les vues
