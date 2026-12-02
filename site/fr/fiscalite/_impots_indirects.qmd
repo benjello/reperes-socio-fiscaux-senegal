@@ -47,6 +47,72 @@ secondaires, art. 361 selon une autre) reste à vérifier sur le texte officiel 
 référence de la loi de 2001 instaurant le taux unique est à reconstituer.
 :::
 
+### Le rendement {#sec-tva-rendement}
+
+Le **rendement** d'une catégorie est le montant qu'elle rapporte à l'État. Dans le cadre
+macro-économique, la TVA est une **recette fiscale**. À partir du
+[TOFE détaillé du Sénégal](_glossaire.html#g-tofe) (BCEAO EDEN), seule la ligne **« Recettes fiscales »**
+(`sn-recettes-fiscales`) est aujourd'hui chiffrée dans l'instantané ; on la rattache à la **TVA**
+comme meilleure approximation disponible du bloc des impôts indirects. Les lignes fines
+**« Impôts directs »** (rattachée à l'[impôt sur le revenu](_impot_revenu.html#sec-ir-rendement)) et
+**« Impôts sur le commerce extérieur »** (rattachée aux [droits de douane](#sec-douane-rendement)) sont **vides** (« - ») dans
+ce snapshot du TOFE : leur rendement reste **à reconstituer** et aucun instantané n'est créé tant
+qu'aucune valeur n'est sourcée. On présente le rendement des recettes fiscales et sa part dans les
+**recettes totales** et dans le **PIB**, pour les seules années où **les deux séries existent**.
+Les chiffres ne sont lus que dans les **instantanés versionnés** du cache (le rendu ne dépend pas
+d'une source vive).
+
+```{python}
+#| echo: false
+#| output: asis
+from socle import cache, quarto
+
+def _n(cell):
+    c = str(cell or "").strip().replace(" ", "").replace("\u202f", "").replace(",", ".")
+    if c in ("", "-"):
+        return None
+    try:
+        return float(c)
+    except ValueError:
+        return None
+
+base = racine() / "data" / "seriescache"
+rf = {l["periode"]: _n(l["valeur"]) for l in cache.lire("sn-recettes-fiscales", base)}
+pibn = {l["periode"]: _n(l["valeur"]) for l in cache.lire("sn-pib-nominal", base)}
+rec = {l["periode"]: _n(l["valeur"]) for l in cache.lire("sn-tofe-recettes", base)}
+
+ans, parts_pib = [], []
+corps = ["| Année | Recettes fiscales (Md FCFA) | En % des recettes totales et dons | En % du PIB |",
+         "|---|---:|---:|---:|"]
+for a in sorted(set(rf) & set(pibn)):
+    v, p = rf[a], pibn[a]
+    if v is None or p in (None, 0):
+        continue
+    part_pib = 100.0 * v / p
+    r = rec.get(a)
+    part_rec = f"{100.0 * v / r:.1f} %" if r not in (None, 0) else "—"
+    ans.append(int(a)); parts_pib.append(part_pib)
+    corps.append(f"| {a} | {v:,.1f} | {part_rec} | {part_pib:.1f} % |".replace(",", " "))
+table = "\n".join(corps) + "\n\n: Rendement des recettes fiscales, part dans les recettes et le PIB {#tbl-rendement-fiscal}\n"
+
+fig = quarto.figure_serie(ans, parts_pib, xlabel="Année",
+                          ylabel="Recettes fiscales (% du PIB)") if ans else None
+sources = ("- Recettes fiscales : BCEAO EDEN, TOFE du Sénégal, ligne « Recettes fiscales » [@bceaoeden].\n"
+           "- Recettes totales et dons : BCEAO EDEN, TOFE du Sénégal [@bceaoeden].\n"
+           "- PIB nominal : BCEAO EDEN / ANSD, comptes nationaux base 2014 [@bceaoeden ; @ansd2018prcn].")
+Markdown(quarto.figure_tabs(
+    fig, table, slug="rendement-fiscal",
+    caption="Rendement des recettes fiscales du Sénégal (% du PIB, base 2014)",
+    sources_md=sources,
+    note_lecture=("Ratios calculés pour les seules années présentes dans les deux instantanés "
+                  "(2018-2022). « Impôts directs » et « commerce extérieur » restent à reconstituer "
+                  "(lignes vides dans le TOFE EDEN)."),
+))
+```
+
+La pression fiscale au sens large (recettes totales et dons rapportées au PIB) est présentée dans
+l'[annexe comptes nationaux](_annexe_comptes_nation.html).
+
 ## Les droits de douane
 
 Les importations hors zone CEDEAO supportent un droit de douane selon le
@@ -72,6 +138,16 @@ Markdown("\n".join(lignes))
 
 S'y ajoutent la redevance statistique (1 %) et les prélèvements communautaires de l'UEMOA et de la
 CEDEAO (dont les taux exacts, 0,8 % à 1 %, sont à confirmer sur les textes douaniers).
+
+### Le rendement {#sec-douane-rendement}
+
+Dans le cadre macro-économique, les droits de douane sont une **recette fiscale**, imputée sur la
+ligne **« Impôts sur le commerce extérieur »** du [TOFE](_glossaire.html#g-tofe) du Sénégal. Cette
+ligne fine est **vide** (« - ») dans l'instantané du TOFE détaillé BCEAO EDEN 2018-2022
+[@bceaoeden] : le rendement propre des droits de douane reste **à reconstituer** à partir d'une
+source qui l'isole (annexes budgétaires, DGD), et aucun instantané n'est créé tant qu'aucune
+valeur n'est sourcée. Seul l'agrégat des recettes fiscales est aujourd'hui chiffré (voir [le
+rendement de la TVA](#sec-tva-rendement)).
 
 ### Continuités et ruptures
 

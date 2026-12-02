@@ -31,7 +31,7 @@ Markdown(quarto.figure_tabs(
 ```
 
 ::: {.callout-note title="Série exprimée en base 2014"}
-Cette série est en **base 2014**. Les [changements de base](../fiscalite/_glossaire.html#g-rebasing) (rebasing) et leurs effets
+Cette série est en **base 2014**. Les [changements de base](_glossaire.html#g-rebasing) (rebasing) et leurs effets
 sont documentés dans l'annexe comptes nationaux. Une série de PIB ne doit pas être raccordée à
 travers un changement de base : la base pertinente accompagne la série au catalogue.
 :::

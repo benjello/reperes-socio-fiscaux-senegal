@@ -1,5 +1,5 @@
 {
- "n_pages": 16,
+ "n_pages": 14,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "7a6ad05f2c297b51b10c022c5f434f2a4fbac557",
@@ -10,48 +10,6 @@
     "Les sources",
     "La datation : continuités et ruptures",
     "Les séries chiffrées"
-   ]
-  },
-  "fr/comptes-nationaux/_annexe_comptes_nation.html": {
-   "empreinte": "2b81499195e08e0668a146815ebcacbda7fd9317",
-   "figures": 0,
-   "n_cellules": 18,
-   "titres": [
-    "Table des matières",
-    "Annexe A — Annexe — Les comptes nationaux",
-    "A.1 Les bases successives",
-    "Base législative"
-   ]
-  },
-  "fr/comptes-nationaux/_annexe_pib.html": {
-   "empreinte": "872e5f754df96fd11a91774dc152beedfdeddfb6",
-   "figures": 1,
-   "n_cellules": 12,
-   "titres": [
-    "Annexe B — Annexe — Le produit intérieur brut"
-   ]
-  },
-  "fr/comptes-nationaux/_plan.html": {
-   "empreinte": "d479fac7e897f80a4382a395b55ba5bafe331903",
-   "figures": 2,
-   "n_cellules": 60,
-   "titres": [
-    "Table des matières",
-    "1 Par les comptes nationaux",
-    "1.1 Les dispositifs replacés par catégorie",
-    "1.2 Rendement par catégorie d’impôt",
-    "1.3 Recettes totales de l’État rapportées au PIB",
-    "Ce qui manque"
-   ]
-  },
-  "fr/comptes-nationaux/index.html": {
-   "empreinte": "11fa190b2c249d569b5969ef59edb4afafcbd7e3",
-   "figures": 0,
-   "n_cellules": 0,
-   "titres": [
-    "Table des matières",
-    "Les comptes nationaux",
-    "Présentation"
    ]
   },
   "fr/cotisations-sociales/_css.html": {
@@ -119,6 +77,28 @@
     "Présentation"
    ]
   },
+  "fr/fiscalite/_annexe_comptes_nation.html": {
+   "empreinte": "700a76ce952065baf76a86c10aa09ce3a21f5f62",
+   "figures": 1,
+   "n_cellules": 54,
+   "titres": [
+    "Table des matières",
+    "Annexe A — Annexe — Les comptes nationaux",
+    "A.1 Les bases successives",
+    "A.2 Les dispositifs replacés par catégorie",
+    "A.3 Recettes totales de l’État rapportées au PIB",
+    "Ce qui manque",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_annexe_pib.html": {
+   "empreinte": "872e5f754df96fd11a91774dc152beedfdeddfb6",
+   "figures": 1,
+   "n_cellules": 12,
+   "titres": [
+    "Annexe B — Annexe — Le produit intérieur brut"
+   ]
+  },
   "fr/fiscalite/_glossaire.html": {
    "empreinte": "bb8753e0bda15739bfa24ecc03d3eaa4d0b35065",
    "figures": 0,
@@ -149,7 +129,7 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "74897a12738321cfd93a9d86030b58b33f9f8c18",
+   "empreinte": "e72a32cc63d1df2369a006856d016c3fbddfdf18",
    "figures": 2,
    "n_cellules": 106,
    "titres": [
@@ -162,20 +142,23 @@
     "1.2.3 Continuités et ruptures du barème",
     "1.3 Abattements sur les revenus",
     "1.4 Quotient familial et réduction pour charge de famille",
+    "1.5 Le rendement",
     "Base législative"
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "ddf4deccd9ea2b33ebc1722865c145cf2592a98b",
-   "figures": 0,
-   "n_cellules": 42,
+   "empreinte": "af4a535fb41831e81a78751d9af4bcbc1157390b",
+   "figures": 1,
+   "n_cellules": 66,
    "titres": [
     "Table des matières",
     "3 Les impôts indirects",
     "3.1 La taxe sur la valeur ajoutée",
     "3.1.1 Continuités et ruptures",
+    "3.1.2 Le rendement",
     "3.2 Les droits de douane",
-    "3.2.1 Continuités et ruptures",
+    "3.2.1 Le rendement",
+    "3.2.2 Continuités et ruptures",
     "Base législative"
    ]
   },
@@ -203,15 +186,14 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "ea6e15a785f04bf81aa2a9aa1f0c27c456d5d26b",
+   "empreinte": "4dcae8a9267b8dba5a3e7422f9a241655c819542",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
     "Repères socio-fiscaux — Sénégal",
     "Les parties",
     "I. Les prélèvements",
-    "II. Les comptes nationaux",
-    "III. La protection sociale"
+    "II. La protection sociale"
    ]
   },
   "index.html": {

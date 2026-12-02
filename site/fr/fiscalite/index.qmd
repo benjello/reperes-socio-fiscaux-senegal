@@ -8,4 +8,8 @@ régissent et les chiffres quand des séries existent.
 L'[impôt sur le revenu](_impot_revenu.html) ouvre le volume : son barème progressif, son quotient
 familial et sa lignée, de l'héritage colonial à aujourd'hui. Les [impôts indirects](_impots_indirects.html)
 suivent, avec la taxe sur la valeur ajoutée et les droits de douane encadrés par le tarif extérieur
-commun de la CEDEAO. Un [glossaire](_glossaire.html) réunit les notions employées.
+commun de la CEDEAO. Chaque dispositif est replacé dans le cadre macro-économique — catégorie de
+recette, ligne du TOFE, rendement rapporté au PIB — dans une section « Le rendement ». Deux annexes
+complètent cette perspective : les [comptes nationaux](_annexe_comptes_nation.html) et leurs bases
+successives, et le [produit intérieur brut](_annexe_pib.html) du Sénégal. Un
+[glossaire](_glossaire.html) réunit les notions employées.

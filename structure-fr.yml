@@ -34,36 +34,25 @@ site:
 parties:
 - titre: I. Les prélèvements
   resume: 'Ce que l''État prélève : l''impôt sur le revenu des personnes physiques et les impôts
-    indirects (taxe sur la valeur ajoutée, droits de douane), leur héritage colonial et leurs réformes.'
+    indirects (taxe sur la valeur ajoutée, droits de douane), leur héritage colonial, leurs réformes
+    et leur rendement dans le cadre des comptes nationaux.'
   volumes:
   - slug: fiscalite
     titre: Fiscalité
     resume: 'L''impôt sur le revenu — barème progressif, quotient familial et sa lignée de 1860 à
       aujourd''hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le
-      tarif extérieur commun de la CEDEAO.'
+      tarif extérieur commun de la CEDEAO —, avec le rendement de chaque dispositif et, en annexe,
+      les comptes nationaux et le produit intérieur brut du Sénégal avec leurs bases successives.'
     chapitres:
     - index.qmd
     - _impot_revenu.qmd
     - _quotient_familial.qmd
     - _impots_indirects.qmd
     annexes:
-    - _glossaire.qmd
-- titre: II. Les comptes nationaux
-  resume: 'Le cadre macro-économique : les dispositifs replacés dans les comptes nationaux et le TOFE,
-    les recettes rapportées au produit intérieur brut, et les bases successives du PIB.'
-  volumes:
-  - slug: comptes-nationaux
-    titre: Les comptes nationaux
-    resume: 'Les dispositifs replacés dans le cadre macro-économique — catégorie de recette, ligne du
-      TOFE, part dans le PIB — et, en annexe, les comptes nationaux et le produit intérieur brut du
-      Sénégal avec leurs bases successives.'
-    chapitres:
-    - index.qmd
-    - _plan.qmd
-    annexes:
     - _annexe_comptes_nation.qmd
     - _annexe_pib.qmd
-- titre: III. La protection sociale
+    - _glossaire.qmd
+- titre: II. La protection sociale
   resume: 'Les cotisations sociales assises sur les salaires : la retraite gérée par l''IPRES et les
     prestations de la Caisse de sécurité sociale (prestations familiales, accidents du travail),
     dans le cadre du Code de la sécurité sociale de 1973.'
