@@ -1,7 +1,6 @@
 # Annexe — Le produit intérieur brut {#sec-pib}
 
-Le PIB nominal du Sénégal, tel que diffusé par la base EDEN de la BCEAO [@bceaoeden]. La série
-ci-dessous est lue dans un **instantané versionné** (le rendu ne dépend pas de la source vive).
+Le PIB nominal du Sénégal, tel que diffusé par la base EDEN de la BCEAO [@bceaoeden]. La série ci-dessous est celle publiée à la date de consultation indiquée en source.
 
 ```{python}
 #| echo: false

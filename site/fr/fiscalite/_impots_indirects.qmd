@@ -54,15 +54,13 @@ reconstituer.
 Le **rendement** d'une catégorie est le montant qu'elle rapporte à l'État. Dans le cadre
 macro-économique, la TVA est une **recette fiscale**. À partir du
 [TOFE détaillé du Sénégal](_glossaire.html#g-tofe) (BCEAO EDEN), seule la ligne **« Recettes fiscales »**
-(`sn-recettes-fiscales`) est aujourd'hui chiffrée dans l'instantané ; on la rattache à la **TVA**
+est aujourd'hui chiffrée ; on la rattache à la **TVA**
 comme meilleure approximation disponible du bloc des impôts indirects. Les lignes fines
 **« Impôts directs »** (rattachée à l'[impôt sur le revenu](_impot_revenu.html#sec-ir-rendement)) et
 **« Impôts sur le commerce extérieur »** (rattachée aux [droits de douane](#sec-douane-rendement)) sont **vides** (« - ») dans
-ce snapshot du TOFE : leur rendement reste **à reconstituer** et aucun instantané n'est créé tant
-qu'aucune valeur n'est sourcée. On présente le rendement des recettes fiscales et sa part dans les
+ce TOFE : leur rendement reste **à reconstituer** et aucune série n'est publiée ici tant qu'aucune valeur n'est sourcée. On présente le rendement des recettes fiscales et sa part dans les
 **recettes totales** et dans le **PIB**, pour les seules années où **les deux séries existent**.
-Les chiffres ne sont lus que dans les **instantanés versionnés** du cache (le rendu ne dépend pas
-d'une source vive).
+Les chiffres sont ceux des séries publiées par la BCEAO à la date de consultation indiquée en source.
 
 ```{python}
 #| echo: false
@@ -106,7 +104,7 @@ Markdown(quarto.figure_tabs(
     fig, table, slug="rendement-fiscal",
     caption="Rendement des recettes fiscales du Sénégal (% du PIB, base 2014)",
     sources_md=sources,
-    note_lecture=("Ratios calculés pour les seules années présentes dans les deux instantanés "
+    note_lecture=("Ratios calculés pour les seules années couvertes par les deux séries "
                   "(2018-2022). « Impôts directs » et « commerce extérieur » restent à reconstituer "
                   "(lignes vides dans le TOFE EDEN)."),
 ))
@@ -145,9 +143,9 @@ CEDEAO (dont les taux exacts, 0,8 % à 1 %, sont à confirmer sur les textes dou
 
 Dans le cadre macro-économique, les droits de douane sont une **recette fiscale**, imputée sur la
 ligne **« Impôts sur le commerce extérieur »** du [TOFE](_glossaire.html#g-tofe) du Sénégal. Cette
-ligne fine est **vide** (« - ») dans l'instantané du TOFE détaillé BCEAO EDEN 2018-2022
+ligne fine est **vide** (« - ») dans le TOFE détaillé BCEAO EDEN 2018-2022
 [@bceaoeden] : le rendement propre des droits de douane reste **à reconstituer** à partir d'une
-source qui l'isole (annexes budgétaires, DGD), et aucun instantané n'est créé tant qu'aucune
+source qui l'isole (annexes budgétaires, DGD), et aucune série n'est publiée ici tant qu'aucune
 valeur n'est sourcée. Seul l'agrégat des recettes fiscales est aujourd'hui chiffré (voir [le
 rendement de la TVA](#sec-tva-rendement)).
 

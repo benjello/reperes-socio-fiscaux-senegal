@@ -224,9 +224,9 @@ plafond propres à chaque niveau de parts.
 
 Dans le cadre macro-économique, l'impôt sur le revenu est une **recette fiscale**, imputée sur la
 ligne **« Impôts directs »** du [TOFE](_glossaire.html#g-tofe) du Sénégal. Cette ligne fine est
-**vide** (« - ») dans l'instantané du TOFE détaillé BCEAO EDEN 2018-2022 [@bceaoeden] : le
+**vide** (« - ») dans le TOFE détaillé BCEAO EDEN 2018-2022 [@bceaoeden] : le
 rendement propre de l'impôt sur le revenu reste **à reconstituer** à partir d'une source qui
-l'isole (annexes budgétaires, DGID), et aucun instantané n'est créé tant qu'aucune valeur n'est
+l'isole (annexes budgétaires, DGID), et aucune série n'est publiée ici tant qu'aucune valeur n'est
 sourcée. Seul l'agrégat des recettes fiscales est aujourd'hui chiffré : voir le rendement présenté
 au chapitre des [impôts indirects](_impots_indirects.html#sec-tva-rendement) et l'[annexe comptes
 nationaux](_annexe_comptes_nation.html).
