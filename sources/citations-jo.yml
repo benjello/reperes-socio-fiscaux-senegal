@@ -227,4 +227,10 @@ citations:
   page_constatee: 1525
   statut: verifie
   note: scan lu par OCR ; article vérifié visuellement sur l'image de la page
+- jo: Journal officiel de la République du Sénégal, n° 7800 du 13 janvier 2025
+  texte: Loi n° 2025-02 portant loi de finances pour 2025, art. 29-30 (art. 212 ter CGI, retenue à la source libératoire de 10 % sur les honoraires médicaux et paramédicaux)
+  fascicule: senegal-2025-7800
+  page_constatee: 37
+  statut: verifie
+  note: texte complet lu par OCR (repérage par sommaire puis OCR ciblé) ; taux vérifié visuellement sur l'image
 

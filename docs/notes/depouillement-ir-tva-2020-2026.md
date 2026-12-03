@@ -105,3 +105,10 @@ hors corpus local (le corpus saute de 2015 à 2020).
 Le listing de vie-publique.sn ne publie pour 2025 que les n°7797-7856 et, pour 2026, 51 des
 68 numéros de la plage 7872-7939. Les n°7857-7871 (oct.-déc. 2025) et les trous de 2026 sont
 **absents de la source en ligne**, pas du moissonnage (sondage rafraîchi : 0 nouveau fascicule).
+
+## Complément — relecture sur textes complets (OCR ciblé, 2026-12-03)
+Repérage par sommaires des 115 scans 2020-2026 (`socle-corpus ocr --sommaires 2`), puis OCR
+complet de 14 fascicules fiscaux. Confirmations : aucun changement du barème (art. 173) ni des
+taux de TVA (art. 369) dans les fascicules 2023-2024 ; la LF 2025 (JO 7800) institue l'art.
+212 ter (retenue libératoire de 10 % sur les honoraires médicaux, p. 37 — taux vérifié à l'œil).
+Art. 369 du CGI 2012 (JO 6706, p. 1525) désormais lu sur le texte : 18 %, réduit 10 %.
