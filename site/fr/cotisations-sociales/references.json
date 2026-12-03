@@ -1,39 +1,91 @@
 {
   "items": [
     {
-      "id": "codesecu1973",
+      "id": "codesecu2026",
       "type": "legislation",
-      "title": "Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale",
+      "title": "Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale",
+      "container-title": "Journal officiel de la République du Sénégal",
+      "number": "7932 (numéro spécial)",
+      "page": "1675-1719",
       "issued": {
         "date-parts": [
           [
-            1973,
-            7,
-            31
+            2026,
+            9,
+            18
           ]
         ]
       },
       "jurisdiction": "Sénégal",
-      "note": "Dans la lignée de la loi n° 66-27 du 18 février 1966 ; IPRES réorganisée par la loi n° 91-33 du 26 juin 1991."
+      "URL": "https://www.vie-publique.sn/docs/77af7ad4-6657-4d50-a5c0-b93db479c9af/JO-7932-du-18-septembre-2026.pdf",
+      "note": "Abroge et remplace la loi n° 73-37 du 31 juillet 1973 et la loi n° 75-50 du 3 avril 1975 (art. 326)."
     },
     {
-      "id": "cleiss2026",
+      "id": "codesecu1973",
+      "type": "legislation",
+      "title": "Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale",
+      "container-title": "Journal officiel de la République du Sénégal",
+      "number": "4308 (numéro spécial)",
+      "page": "1565-1578",
+      "issued": {
+        "date-parts": [
+          [
+            1973,
+            8,
+            4
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "URL": "https://www.vie-publique.sn/documents/6391/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391",
+      "note": "Dans la lignée de la loi n° 66-27 du 18 février 1966 ; IPRES réorganisée par la loi n° 91-33 du 26 juin 1991. Abrogée par la loi n° 2026-19."
+    },
+    {
+      "id": "ccnenseignementprive2018",
+      "type": "legislation",
+      "title": "Convention collective nationale du secteur de l'enseignement privé du 4 janvier 2018 (art. 32 à 34 et notes)",
+      "container-title": "Journal officiel de la République du Sénégal",
+      "number": "7279",
+      "page": "459-490",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            3,
+            7
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "URL": "https://www.vie-publique.sn/docs/a3bee1a2-b2c8-41e0-bcec-3d133f3b1f5f/JO-7279-du-07-mars-2020.pdf"
+    },
+    {
+      "id": "ndamli2026",
       "type": "webpage",
       "author": [
         {
-          "literal": "CLEISS"
+          "literal": "Institution de prévoyance retraite du Sénégal et Caisse de sécurité sociale"
         }
       ],
-      "title": "Le régime de sécurité sociale sénégalais (cotisations, plafonds et prestations)",
-      "container-title": "Centre des liaisons européennes et internationales de sécurité sociale",
+      "title": "Ndamli, portail CSS-IPRES : plafond et taux de cotisations, allocations familiales",
+      "container-title": "Portail officiel de la sécurité sociale du Sénégal",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      },
+      "URL": "https://online.secusociale.sn/",
       "issued": {
         "date-parts": [
           [
             2026
           ]
         ]
-      },
-      "URL": "https://www.cleiss.fr/docs/regimes/regime_senegal.html"
+      }
     }
   ]
 }

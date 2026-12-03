@@ -5,18 +5,22 @@ gérée par l'[Institution de prévoyance retraite du Sénégal](_ipres.html) (I
 servies par la [Caisse de sécurité sociale](_css.html) (CSS) — prestations familiales et réparation
 des accidents du travail et maladies professionnelles.
 
-Le cadre juridique commun est le **Code de la sécurité sociale**, institué par la **loi n° 73-37 du
-31 juillet 1973**. Il prolonge un édifice plus ancien : un premier régime de prestations familiales
+Le cadre juridique commun est le **Code de la sécurité sociale**. Depuis la **loi n° 2026-19 du
+3 septembre 2026** (Journal officiel n° 7932 du 18 septembre 2026), un nouveau Code régit l'ensemble
+des régimes, y compris la retraite ; il abroge et remplace le Code institué par la **loi n° 73-37 du
+31 juillet 1973** ainsi que la loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance
+sociale. Le Code de 1973 prolongeait un édifice plus ancien : un premier régime de prestations familiales
 et d'accidents du travail est organisé dès 1956, puis par la **loi n° 66-27 du 18 février 1966**
 portant Code de la sécurité sociale ; l'IPRES est réorganisée par la **loi n° 91-33 du 26 juin
 1991**.
 
 ::: {.callout-important title="Taux et plafonds : état des sources"}
-Les **taux et plafonds** présentés dans ce volume sont ceux **vérifiés via le Centre des liaisons
-européennes et internationales de sécurité sociale (CLEISS), état 2026**. Les **décrets et
-décisions** qui les fixent (barèmes de cotisation, relèvements de plafond) **n'ont pas été
-consultés en source primaire : ils restent à reconstituer**. Chaque chiffre porte la mention de son
-statut.
+Les **taux et plafonds** présentés dans ce volume sont ceux **affichés par le portail officiel
+commun de l'IPRES et de la CSS** (consulté le 3 décembre 2026), recoupés, chaque fois que possible,
+par des textes publiés au **Journal officiel** (Code de la sécurité sociale de 1973 et de 2026,
+convention collective publiée en 2020). Les **décrets, arrêtés et délibérations** qui fixent les
+valeurs actuelles (barèmes de cotisation, relèvements de plafond) **n'ont pas été consultés : ils
+restent à reconstituer**. Chaque chiffre porte la mention de sa source et de son statut.
 :::
 
 Un [glossaire](_glossaire.html) réunit les notions employées (IPRES, CSS, régime complémentaire des

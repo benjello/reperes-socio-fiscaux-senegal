@@ -21,10 +21,10 @@ Ce que l'État prélève : l'impôt sur le revenu des personnes physiques et les
 
 ### II. La protection sociale
 
-Les cotisations sociales assises sur les salaires : la retraite gérée par l'IPRES et les prestations de la Caisse de sécurité sociale (prestations familiales, accidents du travail), dans le cadre du Code de la sécurité sociale de 1973.
+Les cotisations sociales assises sur les salaires : la retraite gérée par l'IPRES et les prestations de la Caisse de sécurité sociale (prestations familiales, accidents du travail), dans le cadre du Code de la sécurité sociale (1973, refondu en 2026).
 
 - [Les cotisations sociales](./cotisations-sociales/)
 
-  Les cotisations sociales sur salaires au Sénégal : la retraite (IPRES, régime général et régime complémentaire des cadres) et la Caisse de sécurité sociale (prestations familiales, accidents du travail et maladies professionnelles), taux vérifiés via le CLEISS.
+  Les cotisations sociales sur salaires au Sénégal : la retraite (IPRES, régime général et régime complémentaire des cadres) et la Caisse de sécurité sociale (prestations familiales, accidents du travail et maladies professionnelles), taux vérifiés sur le portail officiel IPRES-CSS et au Journal officiel.
 
 :::

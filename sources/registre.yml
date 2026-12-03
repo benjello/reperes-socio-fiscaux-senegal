@@ -78,6 +78,24 @@ senegal:
     pilier: securite_sociale
     statut: a_verifier
 
+  - nom: Ndamli — portail officiel CSS-IPRES (online.secusociale.sn)
+    pilier: securite_sociale
+    url: https://online.secusociale.sn/
+    format: >
+      application web monopage ; le contenu (plafonds, taux, allocations) est dans le bundle
+      JavaScript main.c3a539d9523fb075.js (sha256 b0045a36…ad4c1, copie dans
+      corpus/senegal/textes/)
+    acces: libre
+    statut: verifie
+    verifie_le: 2026-12-03
+    notes: >
+      Plafonds mensuels : régime général 432 000, cadres 1 296 000, PF 63 000, AT/MP 63 000,
+      plancher 57 860 FCFA. Taux : 14 % (8,4 / 5,6), cadres 6 % (3,6 / 2,4), PF 7 %, AT/MP 1, 3,
+      5 %. Allocation familiale 2 600 FCFA par mois et par enfant, six enfants au plus. Une
+      coquille dans un des deux blocs (« 5,4 % » part salarié du régime général, 5,6 % ailleurs
+      sur la même page et dans l'exemple chiffré). Les anciens sites ipres.sn et
+      secusociale.ipres.sn ne résolvent pas (DNS) au 2026-12-03 : bloque.
+
   - nom: OCDE, Financement de la protection sociale au Sénégal (2025)
     pilier: securite_sociale
     url: https://www.oecd.org/fr/publications/2025/05/financement-de-la-protection-sociale-au-senegal_4b35c3a4.html

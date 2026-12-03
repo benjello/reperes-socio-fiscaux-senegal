@@ -219,8 +219,8 @@ citations:
 
 # Mentions hors champ (pas des citations de chapitre) :
 # - JO n° 4691 du 10 mars 1979 : exemple de scan sans couche texte dans sources/registre.yml.
-# - JO n° 7932 du 18-09-2026 : exemple du connecteur jo_sn.py ; fascicule présent en local
-#   (corpus/senegal/jo/JO-7932-du-18-septembre-2026.pdf) mais non cité par les chapitres.
+# - JO n° 7932 du 18-09-2026 : exemple du connecteur jo_sn.py ; désormais CITÉ par le volume
+#   cotisations sociales (Code de la sécurité sociale 2026, entrée en fin de fichier).
 - jo: Journal officiel de la République du Sénégal, n° 6706 du 31 décembre 2012
   texte: Loi n° 2012-31 portant Code général des impôts, art. 369 (TVA 18 %, taux réduit 10 % hébergement et restauration touristiques agréés)
   fascicule: senegal-2012-6706
@@ -234,3 +234,71 @@ citations:
   statut: verifie
   note: texte complet lu par OCR (repérage par sommaire puis OCR ciblé) ; taux vérifié visuellement sur l'image
 
+# --- 2026-12-03 : sources nationales des taux de cotisations sociales (remplacement du CLEISS),
+#     voir docs/notes/sources-nationales-cotisations.md. Statuts posés à la main après lecture.
+#     ATTENTION : `socle-corpus verifier` réécrit tout ce fichier (commentaires perdus,
+#     page_constatee ramenée à 1, n° 6706 passé à tort de scan_sans_texte à verifie) ; il
+#     classerait aussi le n° 7279 en absent_corpus (texte sans n° « AA-NN ») et le n° 4308 en
+#     a_telecharger (hors corpus moissonné). Ne pas le lancer sans relecture du diff.
+- jo_numero: 7932
+  jo_date: 2026-09-18
+  url: https://www.vie-publique.sn/docs/77af7ad4-6657-4d50-a5c0-b93db479c9af/JO-7932-du-18-septembre-2026.pdf
+  texte_cite: 'Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale : art. 73
+    (assiette, plafonds réglementaires, SMIG), 74 (fixation des taux : maxima par arrêté
+    ministériel, taux par le conseil d''administration ; taux AT/MP par le ministre selon le
+    risque), 75 (PF et AT/MP à la charge exclusive de l''employeur), 91 (plafonds fixés par arrêté),
+    198 (taux de base PF par décret), 212 et 245 (répartition 60 % employeur / 40 % assuré, régime
+    général et complémentaire), 326 (abrogation des lois 73-37 et 75-50)'
+  cite_par:
+  - site/fr/cotisations-sociales/index.qmd:9
+  - site/fr/cotisations-sociales/_ipres.qmd:17-22,58,83,113
+  - site/fr/cotisations-sociales/_css.qmd:6,95
+  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7932-du-18-septembre-2026.pdf
+  sha256: 089cb37449e47dbee2464a05d82e3e3ba47390dae0183a9eb015344acd560e0f
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 14
+  page_jo: 1688 (art. 73-75), 1691 (art. 91), 1704 (art. 198), 1706 (art. 212), 1710 (art. 245),
+    1719 (art. 326)
+  verifie_le: '2026-12-03'
+  note: 'Couche texte native (polices incorporées, pas d''OCR). Pages pdf 1, 14, 17, 30, 32, 36,
+    45 lues. Le Code ne fixe aucun taux chiffré : il renvoie à des arrêtés, décrets et délibérations
+    non consultés.'
+- jo_numero: 7279
+  jo_date: 2020-03-07
+  url: https://www.vie-publique.sn/docs/a3bee1a2-b2c8-41e0-bcec-3d133f3b1f5f/JO-7279-du-07-mars-2020.pdf
+  texte_cite: 'Convention collective nationale du secteur de l''enseignement privé du 4 janvier
+    2018, notes sous art. 32 et 33 : IPRES 14 % (8,4 % employeur / 5,6 % salarié), plafond 300 000
+    FCFA depuis le 1er janvier 2016 ; cadres 6 % (3,6 % / 2,4 %), plafond 900 000 FCFA ; CSS
+    plafond 63 000 FCFA et plancher SMIG, PF 7 %, AT/MP 1 % (enseignement), six enfants au plus'
+  cite_par:
+  - site/fr/cotisations-sociales/_ipres.qmd:55,86,121
+  - site/fr/cotisations-sociales/_css.qmd:41,70,102
+  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7279-du-07-mars-2020.pdf
+  sha256: a47ae2da099989a9831f7e95f3fe8af28449552865e2f66e46c087b544624d4b
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 15
+  page_jo: 473-474
+  verifie_le: '2026-12-03'
+  note: 'Couche texte native. Texte conventionnel (et non réglementaire) qui rappelle les taux
+    « actuellement » en vigueur : preuve nationale de l''état 2018-2020, pas l''acte qui les fixe.'
+- jo_numero: 4308
+  jo_date: 1973-08-04
+  url: https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf
+  texte_cite: 'Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale : art. 137
+    (assiette au moins égale au SMIG ; plafond 720 000 F par an, soit 60 000 F par mois), art. 142
+    (PF 6 %), art. 143 (AT/MP 1, 3 et 5 % selon le barème annexé)'
+  cite_par:
+  - site/fr/cotisations-sociales/_css.qmd:45,66,79,99
+  fichier_local: /home/benjello/projets/reperes-socio-fiscaux-senegal/corpus/senegal/textes/loi-73-37-du-31-juillet-1973-code-securite-sociale.pdf
+  sha256: 491501ba45a87aceb62232be010df9ab297b333ab8f4cccc88cffa6f25b5145c
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 22
+  page_jo: 1575 (art. 137), 1576 (art. 142-143) ; loi p. 1565-1578
+  verifie_le: '2026-12-03'
+  note: 'Dossier vie-publique.sn (exposé, rapport de l''intercommission, puis JO n° 4308 numéro
+    spécial, pdf p. 12-25), téléchargé le 2026-12-03 (un seul PDF, hors corpus moissonné). Couche
+    texte d''OCR bruitée : numéro du JO (pdf p. 12), art. 137 (pdf p. 22) et art. 142-143 (pdf
+    p. 23) vérifiés visuellement sur l''image.'

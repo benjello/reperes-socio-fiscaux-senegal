@@ -2,8 +2,11 @@
 
 La **Caisse de sécurité sociale** ([CSS](#g-css)) sert les **prestations familiales** et répare les
 **accidents du travail et maladies professionnelles**. Ces branches sont financées par des
-cotisations **exclusivement patronales**. Les taux ci-dessous sont publiés par le **CLEISS (état
-2026)**.
+cotisations **à la charge exclusive de l'employeur**, toute convention contraire étant nulle
+(article 75 du Code de la sécurité sociale de 2026, Journal officiel n° 7932, p. 1688
+[@codesecu2026]). Les taux et montants ci-dessous sont ceux affichés par le **portail officiel
+commun de l'IPRES et de la CSS** [@ndamli2026], recoupés par les textes publiés au Journal officiel
+indiqués pour chaque chiffre.
 
 ```{python}
 #| echo: false
@@ -29,6 +32,21 @@ La cotisation de prestations familiales est **à la charge de l'employeur** et s
 dans la limite de **63 000 FCFA par mois**. L'allocation familiale est servie à raison de **2 600
 FCFA par mois et par enfant**, dans la limite de **six enfants**.
 
+Sources :
+
+- **Taux de 7 %, plafond de 63 000 FCFA, allocation de 2 600 FCFA dans la limite de six enfants** :
+  portail officiel IPRES-CSS, rubriques « Le taux de cotisations », « Le plafond de cotisations »
+  et « Les allocations familiales », consulté le 3 décembre 2026 [@ndamli2026] (statut *vérifié*).
+- **Taux de 7 % et plafond de 63 000 FCFA** également indiqués (« actuellement ») par la
+  Convention collective nationale de l'enseignement privé, **Journal officiel n° 7279 du 7 mars
+  2020, p. 474**, qui rappelle aussi la limite de six enfants [@ccnenseignementprive2018] (statut
+  *vérifié*).
+- Pour mémoire, le Code de 1973 fixait le taux à **6 %** (article 142) et le plafond à **60 000
+  FCFA par mois** (article 137) : Journal officiel n° 4308 du 4 août 1973, p. 1575-1576
+  [@codesecu1973] (statut *vérifié*). Le Code de 2026 renvoie la fixation du taux de base des
+  prestations à un **décret** (article 198, p. 1704). Les textes portant le taux à 7 %, le plafond
+  à 63 000 FCFA et l'allocation à 2 600 FCFA **n'ont pas été consultés** (*à reconstituer*).
+
 ## Les accidents du travail et maladies professionnelles
 
 La cotisation « accidents du travail / maladies professionnelles » est **patronale** et son taux
@@ -42,21 +60,44 @@ varie selon la **classe de risque** de l'activité :
 
 : Taux de cotisation accidents du travail / maladies professionnelles selon la classe de risque {#tbl-css-at}
 
+Le barème à trois taux (**1, 3 et 5 %**) remonte au Code de 1973 : « Les taux des cotisations de la
+branche des accidents du travail et maladies professionnelles sont fixés à 1, 3 et 5 pour cent des
+rémunérations […], selon le barème joint à la présente loi » (article 143, Journal officiel
+n° 4308 du 4 août 1973, p. 1576 [@codesecu1973], statut *vérifié*). Il est toujours celui affiché
+par le portail officiel IPRES-CSS (1 %, 3 % et 5 % « suivant l'activité principale et par
+établissement », avec un plafond de 63 000 FCFA ; l'exemple donné applique 5 % au bâtiment et aux
+travaux publics) [@ndamli2026]. La convention collective de l'enseignement privé indique 1 % pour
+ce secteur (Journal officiel n° 7279, p. 474). Depuis 2026, ce taux est fixé par le ministre
+chargé de la Sécurité sociale « en fonction du niveau de risque du secteur d'activité » (article
+74 du Code de 2026, p. 1688) ; l'arrêté correspondant n'a pas été consulté (*à reconstituer*).
+
 ## L'assiette minimale
 
 L'assiette des cotisations CSS ne peut être inférieure au **salaire minimum interprofessionnel
-garanti** ([SMIG](#g-smig)) : l'assiette CSS est **au moins égale au SMIG**.
+garanti** ([SMIG](#g-smig)) : l'assiette CSS est **au moins égale au SMIG**. La règle figurait à
+l'article 137 du Code de 1973 (« ne peut, en aucun cas, être inférieur au salaire minimum
+interprofessionnel garanti », Journal officiel n° 4308, p. 1575) ; le Code de 2026 la reprend en
+calculant la cotisation sur le SMIG pour les personnes non rémunérées ou sans rémunération normale
+(article 73, p. 1688). Le portail officiel IPRES-CSS affiche un plancher de **57 860 FCFA** par
+mois [@ndamli2026].
 
-::: {.callout-important title="Taux et plafonds : vérifiés via CLEISS, décrets non consultés"}
-L'ensemble des taux (7 %, 1 %/3 %/5 %), le plafond (63 000 FCFA) et l'allocation (2 600 FCFA) sont
-**vérifiés via le CLEISS, état 2026**. Les **décrets** qui les fixent **n'ont pas été consultés** en
-source primaire (*à reconstituer*).
+::: {.callout-important title="Taux et plafonds : état des sources"}
+Tous les taux (7 % ; 1 %, 3 %, 5 %), le plafond (63 000 FCFA) et l'allocation (2 600 FCFA) sont
+**vérifiés sur le portail officiel de l'IPRES et de la CSS** (3 décembre 2026) et, pour le taux de
+7 %, le plafond et le barème à trois taux, **recoupés au Journal officiel** (1973 et 2020). Les
+**décrets et arrêtés** qui fixent les valeurs actuelles **n'ont pas été consultés** (*à
+reconstituer*).
 :::
 
 ## Base législative {.unnumbered}
 
-- **Loi n° 73-37 du 31 juillet 1973** portant Code de la sécurité sociale (prestations familiales,
-  accidents du travail et maladies professionnelles), dans la lignée de la **loi n° 66-27 du 18
-  février 1966**.
-- Taux, plafonds et montants : **vérifiés via le CLEISS (état 2026)** ; **décrets d'application non
-  consultés** (*à reconstituer*).
+- **Loi n° 2026-19 du 3 septembre 2026** portant Code de la sécurité sociale, Journal officiel
+  n° 7932 (numéro spécial) du 18 septembre 2026, p. 1675-1719 : financement
+  (articles 72 à 75), accidents du travail et maladies professionnelles, prestations familiales
+  (articles 193 et suivants). Elle **abroge et remplace** la loi n° 73-37 (article 326, p. 1719).
+- Antérieurement : **loi n° 73-37 du 31 juillet 1973** portant Code de la sécurité sociale,
+  Journal officiel n° 4308 du 4 août 1973, p. 1565-1578, dans la lignée de la
+  **loi n° 66-27 du 18 février 1966**.
+- Taux, plafonds et montants en vigueur : **portail officiel IPRES-CSS** [@ndamli2026] et Journal
+  officiel n° 7279 du 7 mars 2020 [@ccnenseignementprive2018] ; **décrets et arrêtés d'application
+  non consultés** (*à reconstituer*).

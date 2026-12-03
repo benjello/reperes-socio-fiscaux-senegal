@@ -7,14 +7,21 @@ Ajouts (non committés, git laissé prêt pour relecture humaine) :
 - Nouvelle partie « III. La protection sociale » / volume `cotisations-sociales`
   (`index.qmd`, `_ipres.qmd`, `_css.qmd`, `_glossaire.qmd`). Cadre : Code sécu loi 73-37.
 - Glossaire : ajout `charge-de-famille`, `ipres`, `regime-cadres`, `css`, `smig`.
-- `references.json` : `cgi2012` (fiscalite) ; `codesecu1973`, `cleiss2026` (cotisations-sociales).
+- `references.json` : `cgi2012` (fiscalite) ; `codesecu1973`, `cleiss2026` (cotisations-sociales) ; le 2026-12-03, `cleiss2026` retiré,
+  ajout de `codesecu2026`, `ccnenseignementprive2018`, `ndamli2026`.
 
 ## Trous / reports à traiter
 
-- **Décrets sécu non consultés (`à reconstituer`).** Les taux/plafonds IPRES et CSS viennent du
-  CLEISS (état 2026). Les **décrets/décisions** qui les fixent n'ont pas été ouverts : à reconstituer
-  (dont le relèvement du plafond IPRES à 432 000 FCFA, décision CA du 25/02/2022 — *annoncée*,
-  texte non vu).
+- **CLEISS remplacé (2026-12-03).** Tous les taux/plafonds reposent désormais sur des sources
+  nationales (portail officiel CSS-IPRES, JO n° 7279, loi 73-37 au JO n° 4308, Code 2026 au JO
+  n° 7932) : voir `sources-nationales-cotisations.md`. Restent à reconstituer : délibérations du CA
+  de l'IPRES (dont relèvement à 432 000 FCFA, 25/02/2022 *annoncé*), arrêté des maxima (art. 74
+  Code 2026), décrets PF 7 % / plafond 63 000 / allocation 2 600, barème AT/MP par activité.
+- **Code de la sécurité sociale 2026 (loi n° 2026-19).** Abroge la loi 73-37 : pages du volume
+  corrigées ; **glossaire** (`glossaire.yml` : entrées CSS, IPRES) cite encore la loi 73-37 comme
+  cadre — à mettre à jour (glossaire partagé, non touché ici).
+- **`socle-corpus verifier` destructif** sur `sources/citations-jo.yml` (réécrit tout, perd
+  commentaires et pages constatées) : à corriger dans le socle ; ne pas lancer sans relire le diff.
 - **Effectifs IPRES (`annonce`).** ≈567 000 cotisants, ≈111 000 pensionnés (2023) : chiffres de
   presse citant DST/ANSD, non vérifiés sur source primaire (l'ANSD refuse la lecture automatique).
   Cités une seule fois avec caveat explicite dans `_ipres.qmd`.
