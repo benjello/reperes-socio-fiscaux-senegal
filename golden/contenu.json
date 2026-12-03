@@ -1,5 +1,5 @@
 {
- "n_pages": 14,
+ "n_pages": 17,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "7a6ad05f2c297b51b10c022c5f434f2a4fbac557",
@@ -146,6 +146,17 @@
     "Base législative"
    ]
   },
+  "fr/fiscalite/_impot_societes.html": {
+   "empreinte": "d5a73707b2f8fe49fd61b1502aa1c6a5e35cc101",
+   "figures": 0,
+   "n_cellules": 21,
+   "titres": [
+    "Table des matières",
+    "4 L’impôt sur les sociétés",
+    "4.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
   "fr/fiscalite/_impots_indirects.html": {
    "empreinte": "0bbbc3fb78135c7ce9c3001f1e8068debadf82df",
    "figures": 1,
@@ -186,14 +197,37 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "4dcae8a9267b8dba5a3e7422f9a241655c819542",
+   "empreinte": "821292c76421af86a95b4ec0b2813c566ba4c305",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
     "Repères socio-fiscaux — Sénégal",
     "Les parties",
     "I. Les prélèvements",
-    "II. La protection sociale"
+    "II. La protection sociale",
+    "III. Le marché du travail"
+   ]
+  },
+  "fr/marche-travail/_salaire_minimum.html": {
+   "empreinte": "1e87b1c25e1a5d8124a83b9d74594668d357f7b1",
+   "figures": 1,
+   "n_cellules": 21,
+   "titres": [
+    "Table des matières",
+    "1 Le salaire minimum",
+    "1.1 Le montant dans le temps",
+    "1.2 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/marche-travail/index.html": {
+   "empreinte": "0dc73cc0e0954f85126bfd05fc3ff5f83186d564",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Le marché du travail",
+    "Présentation"
    ]
   },
   "index.html": {
