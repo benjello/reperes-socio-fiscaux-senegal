@@ -48,7 +48,7 @@ citations:
 
     '
   cite_par:
-  - dispositifs/impot-revenu.yml:60
+  - dispositifs/impot-revenu.yml:82
   - site/fr/fiscalite/_impot_revenu.qmd:112,142,148
   - site/fr/fiscalite/_quotient_familial.qmd:68
   fichier_local: /home/benjello/projets/jo-senegal/2022/JO-7533-du-27-mai-2022.pdf
@@ -56,6 +56,166 @@ citations:
   statut: verifie
   page_constatee: 1
   verifie_le: '2026-12-02'
+  page_jo: 597-599
+  note: 'Dépouillement 2026-12-03 : loi p. 591 (pdf 1) ; art. 42 (CGI art. 174-1, plafond 43 %)
+    p. 597 (pdf 7) ; art. 52 (CGI art. 173) p. 598 (pdf 8), barème p. 599 (pdf 9) ; art. 63
+    (TVA, art. 361) p. 601 (pdf 11). Voir docs/notes/depouillement-ir-tva-2020-2026.md.'
+# --- Ajouts du dépouillement IR/TVA 2020-2026 (2026-12-03, hors ligne : PDF locaux + FTS ;
+# fascicules scannés lus par OCR tesseract hors index, chiffres vérifiés visuellement).
+# page_constatee = page du PDF ; page_jo = pagination du Journal officiel.
+- jo_numero: 7305
+  jo_date: 2020-04-25
+  url: https://www.vie-publique.sn/docs/b41a7dc2-6736-4b6c-8d09-b70ea1751b2f/JO-7305-du-25-avril-2020.pdf
+  texte_cite: Ordonnance n° 002-2020 du 23 avril 2020 relative aux mesures fiscales en soutien aux
+    entreprises dans le cadre de la pandémie du COVID-19 (CGI art. 185 bis, 634 bis, 634 ter, 706 bis)
+  cite_par:
+  - dispositifs/impot-revenu.yml:65
+  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7305-du-25-avril-2020.pdf
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 19
+  page_jo: 891-892
+  verifie_le: '2026-12-03'
+- jo_numero: 7383
+  jo_date: 2020-12-24
+  url: https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf
+  texte_cite: Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour l'année 2021, art. 24-25
+    (TVA non recherchée, hébergement touristique et presse) et art. 37 (CGI art. 171)
+  cite_par:
+  - dispositifs/tva.yml:46
+  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7383-du-24-decembre-2020.pdf
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 7
+  page_jo: 2171 (art. 24-25), 2173 (art. 37)
+  verifie_le: '2026-12-03'
+- jo_numero: 7437
+  jo_date: 2021-07-09
+  url: https://www.vie-publique.sn/docs/95431a9f-9d54-4950-8d99-3528589654e4/JO-7437-du-09-juillet-2021.pdf
+  texte_cite: Loi n° 2021-29 du 05 juillet 2021 portant loi de finances rectificative pour 2021, art. 25
+    modifié (abrogation de l'art. 25 de la loi n° 2020-33)
+  cite_par:
+  - dispositifs/tva.yml:49
+  fichier_local: /home/benjello/projets/jo-senegal/2021/JO-7437-du-09-juillet-2021.pdf
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 5
+  page_jo: '855'
+  verifie_le: '2026-12-03'
+- jo_numero: 7497
+  jo_date: 2022-02-12
+  url: https://www.vie-publique.sn/docs/f0d01db5-553d-48e9-a149-ac9c9a787e38/JO-7497-du-12-fevrier-2022.pdf
+  texte_cite: Décret n° 2022-86 du 17 janvier 2022 (biocarburants), art. 42-43 « TVA de 18 % »
+  cite_par:
+  - dispositifs/tva.yml:81
+  fichier_local: /home/benjello/projets/jo-senegal/2022/JO-7497-du-12-fevrier-2022.pdf
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 13
+  page_jo: '115'
+  verifie_le: '2026-12-03'
+- jo_numero: 7585
+  jo_date: 2022-12-31
+  url: https://www.vie-publique.sn/docs/885f9b56-d4a2-46ce-a715-f598c17e0b29/JO-7585-du-31-decembre-2022.pdf
+  texte_cite: Loi n° 2022-22 du 19 décembre 2022 portant loi de finances pour l'année 2023, art. 19
+    à 41 (CGI ; TVA art. 355 bis, 361, 363) — sans modification des art. 173-174
+  cite_par:
+  - dispositifs/impot-revenu.yml:98
+  - dispositifs/tva.yml:61
+  fichier_local: /home/benjello/projets/jo-senegal/2022/JO-7585-du-31-decembre-2022.pdf
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 6
+  page_jo: 1478-1482
+  verifie_le: '2026-12-03'
+- jo_numero: 7626
+  jo_date: 2023-05-12
+  url: https://www.vie-publique.sn/docs/4cb41e04-4d7d-408b-83a1-c721023563d6/JO-7626-du-12-mai-2023.pdf
+  texte_cite: Décret n° 2022-720 du 24 mars 2022 fixant les modalités de détermination du prix du
+    gaz naturel importé, art. 22 « taux de TVA de 18 % »
+  cite_par:
+  - dispositifs/tva.yml:84
+  fichier_local: /home/benjello/projets/jo-senegal/2023/JO-7626-du-12-mai-2023.pdf
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 3
+  page_jo: '601'
+  verifie_le: '2026-12-03'
+- jo_numero: 7687
+  jo_date: 2023-12-26
+  url: https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
+  texte_cite: Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour l'année 2024, art. 19
+    à 46 (CGI), dont art. 34-35 (TVA, art. 355 et 355 bis) et art. 39 (art. 258, 43 %)
+  cite_par:
+  - dispositifs/impot-revenu.yml:101
+  - dispositifs/tva.yml:64
+  fichier_local: /home/benjello/projets/jo-senegal/2023/JO-7687-du-26-decembre-2023.pdf
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 6
+  page_jo: 1504-1510 (art. 34-35 p. 1508 ; art. 39 p. 1509)
+  verifie_le: '2026-12-03'
+- jo_numero: 7800
+  jo_date: 2025-01-13
+  url: https://www.vie-publique.sn/docs/798a2d73-b3f3-4fd6-8967-8eb2e1a6262c/JO-7800-du-13-janvier-2025.pdf
+  texte_cite: Loi n° 2025-02 du 06 janvier 2025 portant loi de finances pour l'année 2025, art. 18 à
+    38 (CGI), dont art. 18 (abrogation art. 185 bis) et art. 30 (art. 212 ter)
+  cite_par:
+  - dispositifs/impot-revenu.yml:68,104
+  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7800-du-13-janvier-2025.pdf
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 5
+  page_jo: 35-38
+  verifie_le: '2026-12-03'
+  note: Scan sans couche texte ; lu par OCR tesseract (hors index), pages pdf 5 et 7 vérifiées
+    visuellement. Le sommaire date la loi du « 05 janvier », le titre et la signature du 06 janvier 2025.
+- jo_numero: 7835
+  jo_date: 2025-07-10
+  url: https://www.vie-publique.sn/docs/692b00a7-9843-4f81-9985-429c9002de2d/JO-7835-du-10-juillet-2025.pdf
+  texte_cite: Loi n° 2025-10 du 08 juillet 2025 portant loi de finances rectificative pour 2025 (titre
+    II, art. 41-43 ; aucune disposition fiscale)
+  cite_par:
+  - dispositifs/impot-revenu.yml:107
+  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7835-du-10-juillet-2025.pdf
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 6
+  page_jo: '796'
+  verifie_le: '2026-12-03'
+  note: Scan sans couche texte ; lu par OCR tesseract (hors index), page pdf 6 vérifiée visuellement.
+- jo_numero: 7853
+  jo_date: 2025-10-02
+  url: https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
+  texte_cite: Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant Code général
+    des Impôts (art. 1er à 9) ; loi n° 2025-18 du 27 septembre 2025 (RUTEL, téléphones et TVA)
+  cite_par:
+  - dispositifs/impot-revenu.yml:110
+  - dispositifs/tva.yml:87
+  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7853-du-02-octobre-2025.pdf
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 14
+  page_jo: 1272-1274
+  verifie_le: '2026-12-03'
+  note: Scan sans couche texte ; lu par OCR tesseract (hors index), pages pdf 14 et 16 vérifiées
+    visuellement.
+- jo_numero: 7873
+  jo_date: 2026-01-08
+  url: https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
+  texte_cite: Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour l'année 2026 (titre II,
+    art. 19 à 26 ; aucune modification du CGI)
+  cite_par:
+  - dispositifs/impot-revenu.yml:113
+  - dispositifs/tva.yml:90
+  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7873-du-08-janvier-2026-numero-special.pdf
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 1
+  page_jo: 15-20 (titre II p. 19-20)
+  verifie_le: '2026-12-03'
+  note: Couche texte d'OCR de mauvaise qualité (numéro de loi illisible dans l'index) ; pages pdf
+    1, 5 et 6 vérifiées visuellement.
 
 # Mentions hors champ (pas des citations de chapitre) :
 # - JO n° 4691 du 10 mars 1979 : exemple de scan sans couche texte dans sources/registre.yml.

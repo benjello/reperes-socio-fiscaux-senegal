@@ -31,3 +31,60 @@ etapes:
         article: art. 369 (à confirmer)
         jo: J.O. n° 6706 du 31-12-2012
         url: https://www.dgid.sn/loi-reglement
+
+  - periode: octobre 2020 - juillet 2021 (mesure temporaire COVID-19)
+    nature: >
+      Régime dérogatoire des établissements d'hébergement touristique agréés et des
+      entreprises de presse (1er octobre 2020 - 31 décembre 2021) : leurs prestations « ne sont
+      pas recherchées en paiement » de la TVA (LF 2021, art. 25). Cet article 25 est abrogé par
+      la LFR 2021 du 5 juillet 2021. Taux inchangés.
+    date_effet: "2020-10-01"
+    statut: verifie
+    textes:
+      - titre: Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour l'année 2021
+        article: art. 24-25
+        jo: J.O. n° 7383 du 24-12-2020, p. 2171
+      - titre: Loi n° 2021-29 du 05 juillet 2021 portant loi de finances rectificative pour 2021
+        article: art. 25 modifié (abrogation de l'art. 25 de la loi n° 2020-33)
+        jo: J.O. n° 7437 du 09-07-2021, p. 855
+
+  - periode: depuis 2023
+    nature: >
+      Extension du champ : TVA sur les prestations de services numériques fournies à des
+      particuliers par des fournisseurs étrangers, collectée par l'intermédiaire ou par le
+      fournisseur (art. 355 bis, créé par la LF 2023, réécrit par la LF 2024). Taux inchangés.
+    date_effet: "2023-01-01"
+    statut: verifie
+    textes:
+      - titre: Loi n° 2022-22 du 19 décembre 2022 portant loi de finances pour l'année 2023
+        article: art. 24 et 31 (CGI art. 363-4 et 355 bis)
+        jo: J.O. n° 7585 du 31-12-2022, p. 1479-1480
+      - titre: Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour l'année 2024
+        article: art. 34-35 (CGI art. 355 et 355 bis)
+        jo: J.O. n° 7687 du 26-12-2023, p. 1508
+
+  - periode: 2020-2026
+    nature: >
+      Continuité du taux normal de 18 %, cité expressément par des textes réglementaires de
+      2022 (structures de prix des biocarburants ; prix du gaz naturel importé, « en application
+      de la directive n° 02/98/CM/UEMOA »). Aucune loi de finances 2020-2026 (LFI, LFR,
+      ordonnance 07-2020) ni la loi n° 2025-17 ne modifie le taux normal ou le taux réduit ;
+      les retouches portent sur les exonérations de l'art. 361, l'ajout d'un point f
+      (livraisons de lait pasteurisé) à l'art. 380 (LF 2022), le recouvrement et
+      l'assiette (téléphones recherchés en TVA à l'importation, loi n° 2025-18). Le taux
+      réduit de 10 % n'est cité par aucun fascicule 2020-2026 du corpus.
+    date_effet: "2020-01-01"
+    statut: verifie
+    textes:
+      - titre: Décret n° 2022-86 du 17 janvier 2022 (biocarburants, structure des prix)
+        article: art. 42-43 (« TVA de 18 % »)
+        jo: J.O. n° 7497 du 12-02-2022, p. 115
+      - titre: Décret n° 2022-720 du 24 mars 2022 fixant les modalités de détermination du prix du gaz naturel importé
+        article: art. 22 (« taux de TVA de 18 % »)
+        jo: J.O. n° 7626 du 12-05-2023, p. 601
+      - titre: Loi n° 2025-18 du 27 septembre 2025 modifiant la loi n° 2008-46 (RUTEL)
+        article: "article unique (art. 7 : téléphones recherchés en paiement de la TVA)"
+        jo: J.O. n° 7853 du 02-10-2025, p. 1274 (scan, lu par OCR et vérifié visuellement)
+      - titre: Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour l'année 2026
+        article: titre II, art. 19 à 26 (aucune modification du CGI)
+        jo: J.O. n° 7873 du 08-01-2026, p. 19-20

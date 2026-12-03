@@ -49,12 +49,65 @@ etapes:
         jo: J.O. n° 6706 du 31-12-2012
         url: https://www.dgid.sn/loi-reglement
 
+  - periode: revenus 2020 (mesure temporaire COVID-19)
+    nature: >
+      Subvention directe égale aux retenues d'impôts et taxes sur traitements et salaires dues
+      à compter de mars 2020, au profit des employeurs directement touchés par la pandémie
+      (art. 185 bis inséré au CGI, sous engagement de maintien de l'emploi, art. 634 ter),
+      jusqu'à la fin de validité de la loi d'habilitation n° 2020-13 du 2 avril 2020.
+      Barème inchangé ; les LF 2021, LFR 2021 (n° 2021-29 et 2021-37) et LF 2022 ne touchent
+      pas non plus les art. 173-174. Article 185 bis abrogé par la loi de finances pour 2025 (art. 18).
+    date_effet: "2020-04-23"
+    statut: verifie
+    textes:
+      - titre: Ordonnance n° 002-2020 du 23 avril 2020 relative aux mesures fiscales en soutien aux entreprises (COVID-19)
+        article: art. 1er (CGI art. 185 bis, 634 bis, 634 ter, 706 bis)
+        jo: J.O. n° 7305 du 25-04-2020, p. 891-892
+      - titre: Loi n° 2025-02 du 06 janvier 2025 portant loi de finances pour l'année 2025
+        article: art. 18 (abrogation de l'art. 185 bis) et 21 (abrogation de l'art. 634 ter)
+        jo: J.O. n° 7800 du 13-01-2025, p. 35 (scan, lu par OCR et vérifié visuellement)
+
   - periode: revenus 2022
-    nature: "Tranches hautes : 40 % de 13,5 à 50 M FCFA, 43 % au-delà de 50 M"
+    nature: >
+      Tranches hautes : 40 % de 13,5 à 50 M FCFA, 43 % au-delà de 50 M (barème de l'art. 173 :
+      0 % jusqu'à 630 000, puis 20, 30, 35, 37, 40 et 43 %) ; plafonnement de l'impôt porté à
+      43 % du revenu imposable (art. 174-1). La loi (adoptée le 20 mai, promulguée le
+      27 mai 2022) ne fixe pas de date d'effet propre pour ces articles.
     date_effet: "2022-01-01"
     rupture: true
     statut: verifie
     textes:
       - loi: Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)
-        article: art. 173
-        jo: J.O. n° 7533 du 27-05-2022
+        article: art. 52 (CGI art. 173, barème) et art. 42 (CGI art. 174-1, plafond 43 %)
+        jo: J.O. n° 7533 du 27-05-2022, p. 597 (art. 42), 598-599 (art. 52 et barème)
+
+  - periode: revenus 2023-2026
+    nature: >
+      Continuité : barème de l'art. 173 et réductions pour charges de famille / plafond de
+      l'art. 174 inchangés. Aucune des lois de finances 2023 à 2026, de la LFR 2025 ni de la
+      loi n° 2025-17 modifiant le CGI ne touche les art. 173 ou 174. Seules retouches de l'IR :
+      rémunérations occultes imposées au taux de 43 % (art. 258, LF 2024) ; retenue à la
+      source libératoire de 10 % sur les prestations médicales et paramédicales versées par
+      les établissements de soins privés (art. 212 ter, LF 2025). Un comité de coordination
+      de la réforme du CGI est créé en juin 2025 (arrêté n° 021868, J.O. n° 7849, p. 1188).
+    date_effet: "2023-01-01"
+    statut: verifie
+    textes:
+      - titre: Loi n° 2022-22 du 19 décembre 2022 portant loi de finances pour l'année 2023
+        article: art. 19 à 41 (CGI), sans art. 173-174
+        jo: J.O. n° 7585 du 31-12-2022, p. 1478-1482
+      - titre: Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour l'année 2024
+        article: art. 19 à 46 (CGI), dont art. 39 (art. 258, taux de 43 %)
+        jo: J.O. n° 7687 du 26-12-2023, p. 1504-1510 (art. 39 p. 1509)
+      - titre: Loi n° 2025-02 du 06 janvier 2025 portant loi de finances pour l'année 2025
+        article: art. 18 à 38 (CGI), dont art. 30 (art. 212 ter)
+        jo: J.O. n° 7800 du 13-01-2025, p. 35-38 (scan, lu par OCR et vérifié visuellement)
+      - titre: Loi n° 2025-10 du 08 juillet 2025 portant loi de finances rectificative pour 2025
+        article: titre II, art. 41-43 (aucune disposition fiscale)
+        jo: J.O. n° 7835 du 10-07-2025, p. 796 (scan, lu par OCR et vérifié visuellement)
+      - titre: Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI
+        article: art. 1er à 9 (jeux de hasard, transferts d'argent, alcools, tabacs, timbre)
+        jo: J.O. n° 7853 du 02-10-2025, p. 1272-1274 (scan, lu par OCR et vérifié visuellement)
+      - titre: Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour l'année 2026
+        article: titre II, art. 19 à 26 (aucune modification du CGI)
+        jo: J.O. n° 7873 du 08-01-2026, p. 19-20
