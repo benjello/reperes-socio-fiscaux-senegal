@@ -100,3 +100,8 @@ hors corpus local (le corpus saute de 2015 à 2020).
 - Non traités au-delà de ce qui est cité : les retenues sur revenus de capitaux mobiliers (taux
   réécrits dans le même art. 173 par la LFR 2022, p. 599) et le détail des exonérations de TVA
   (art. 361).
+
+## Complément — fascicules absents (vérifié le 2026-12-03)
+Le listing de vie-publique.sn ne publie pour 2025 que les n°7797-7856 et, pour 2026, 51 des
+68 numéros de la plage 7872-7939. Les n°7857-7871 (oct.-déc. 2025) et les trous de 2026 sont
+**absents de la source en ligne**, pas du moissonnage (sondage rafraîchi : 0 nouveau fascicule).
