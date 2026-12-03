@@ -49,6 +49,8 @@ parties:
     - _quotient_familial.qmd
     - _impots_indirects.qmd
     - _impot_societes.qmd
+    - _droits_enregistrement.qmd
+    - _taxe_fonciere.qmd
     annexes:
     - _annexe_comptes_nation.qmd
     - _annexe_pib.qmd
@@ -68,6 +70,7 @@ parties:
     - index.qmd
     - _ipres.qmd
     - _css.qmd
+    - _prestations_familiales.qmd
     annexes:
     - _glossaire.qmd
 - titre: III. Le marché du travail

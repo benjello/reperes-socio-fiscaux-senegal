@@ -1,5 +1,5 @@
 {
- "n_pages": 17,
+ "n_pages": 20,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "7a6ad05f2c297b51b10c022c5f434f2a4fbac557",
@@ -67,6 +67,17 @@
     "Base législative"
    ]
   },
+  "fr/cotisations-sociales/_prestations_familiales.html": {
+   "empreinte": "7f416e03d8692edbe93b7ebfcfd75d22ef58b543",
+   "figures": 0,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "3 Les prestations familiales",
+    "3.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
   "fr/cotisations-sociales/index.html": {
    "empreinte": "9e3e55439d359eaa47b0a47253e04c915994716a",
    "figures": 0,
@@ -97,6 +108,17 @@
    "n_cellules": 12,
    "titres": [
     "Annexe B — Annexe — Le produit intérieur brut"
+   ]
+  },
+  "fr/fiscalite/_droits_enregistrement.html": {
+   "empreinte": "f602a5b3d97e0f112a82749b7bcab876b1b5291a",
+   "figures": 0,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "5 Les droits d’enregistrement",
+    "5.1 Continuités et ruptures",
+    "Base législative"
    ]
   },
   "fr/fiscalite/_glossaire.html": {
@@ -183,6 +205,17 @@
     "2.1 Le nombre de parts",
     "2.2 La réduction d’impôt pour charge de famille",
     "2.3 Le plafonnement global de l’impôt",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_taxe_fonciere.html": {
+   "empreinte": "6ed347919087cfe0e12888c0c01315b4b93ff32e",
+   "figures": 0,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "6 La taxe foncière",
+    "6.1 Continuités et ruptures",
     "Base législative"
    ]
   },

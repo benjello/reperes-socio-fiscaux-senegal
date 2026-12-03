@@ -15,6 +15,8 @@ book:
   - _quotient_familial.qmd
   - _impots_indirects.qmd
   - _impot_societes.qmd
+  - _droits_enregistrement.qmd
+  - _taxe_fonciere.qmd
   appendices:
   - _annexe_comptes_nation.qmd
   - _annexe_pib.qmd

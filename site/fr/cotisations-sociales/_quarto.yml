@@ -13,6 +13,7 @@ book:
   - index.qmd
   - _ipres.qmd
   - _css.qmd
+  - _prestations_familiales.qmd
   appendices:
   - _glossaire.qmd
 bibliography:
