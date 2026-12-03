@@ -79,7 +79,8 @@ parties:
     resume: 'Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.'
     chapitres:
     - index.qmd
-    - _retraites.qmd
+    - _retraites_salaries_du_secteur_prive.qmd
+    - _retraites_agents_publics.qmd
 - titre: III. Le marché du travail
   resume: 'Le salaire minimum : montants successifs et textes qui les fixent.'
   volumes:
