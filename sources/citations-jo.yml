@@ -438,3 +438,185 @@ citations:
   page_constatee: 6
   page_jo: '2028'
   verifie_le: '2026-12-03'
+
+# --- 2026-12-03 : dépouillement prestations familiales, droits d'enregistrement, contributions
+#     foncières (docs/notes/depouillement-pf-enregistrement-foncier.md). Statuts posés à la main
+#     après lecture ; scans lus par OCR (tesseract) et chiffres vérifiés visuellement sur l'image
+#     (pdftoppm 150 dpi). Ne pas lancer `socle-corpus verifier` sans relecture du diff.
+- jo_numero: 4308
+  jo_date: 1973-08-04
+  url: https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf
+  texte_cite: 'Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale, titre I
+    (prestations familiales) : art. 8 (stage), 12 (taux de base par décret), 14-20 (allocations
+    prénatales et de maternité, mensualités), 21-23 (allocations familiales, âges), 24-27
+    (indemnités journalières de maternité, demi-salaire) ; rapport de l''intercommission (plafond
+    45 000 -> 60 000 F, taux 5,2 % -> 6 %, suppression de l''allocation de 7 800 F)'
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+  fichier_local: /home/benjello/projets/reperes-socio-fiscaux-senegal/corpus/senegal/textes/loi-73-37-du-31-juillet-1973-code-securite-sociale.pdf
+  sha256: 491501ba45a87aceb62232be010df9ab297b333ab8f4cccc88cffa6f25b5145c
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 13
+  page_jo: 1566-1567 (pdf 13-14) ; rapport de l'intercommission pdf 4
+  verifie_le: '2026-12-03'
+  note: 'Dossier législatif hors corpus moissonné. OCR tesseract 200 dpi ; art. 21 et chiffres du
+    rapport (45 000, 60 000, 5,2 %, 6 %, 7 800 F) vérifiés visuellement. Coquille au JO : art. 21
+    imprimé « âgé de plus de douze ans » (image vérifiée) ; lire « deux ans » (art. 23 ; version
+    consolidée vie-publique.sn, doc. 9404d49a, sha256 adba88db…58b9).'
+- jo_numero: 7279
+  jo_date: 2020-03-07
+  url: https://www.vie-publique.sn/docs/a3bee1a2-b2c8-41e0-bcec-3d133f3b1f5f/JO-7279-du-07-mars-2020.pdf
+  texte_cite: 'Convention collective nationale de l''enseignement privé du 4 janvier 2018, notes sous
+    l''art. 33 : prestations familiales (prénatales, maternité jusqu''à 2 ans, allocations familiales
+    2-15 ans, 18 en apprentissage, 21 en études ; nombre d''enfants limité à six ; congé de maternité
+    14 semaines)'
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7279-du-07-mars-2020.pdf
+  sha256: a47ae2da099989a9831f7e95f3fe8af28449552865e2f66e46c087b544624d4b
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 15
+  page_jo: 473-474
+  verifie_le: '2026-12-03'
+  note: Deuxième entrée pour ce numéro (la première porte sur les taux de cotisation). Texte natif.
+- jo_numero: 7932
+  jo_date: 2026-09-18
+  url: https://www.vie-publique.sn/docs/77af7ad4-6657-4d50-a5c0-b93db479c9af/JO-7932-du-18-septembre-2026.pdf
+  texte_cite: 'Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale, chapitre IV
+    (prestations familiales) : art. 193-198 (champ, stage, maintien, non-cumul, taux de base par
+    décret), 199-202 (prestations, prénatales, maternité, IJ), 203-204 (allocations familiales :
+    2-18 ans, 21 en apprentissage, 25 en études), 205-206 (prestations en nature, fonds d''action
+    sanitaire et sociale)'
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7932-du-18-septembre-2026.pdf
+  sha256: 089cb37449e47dbee2464a05d82e3e3ba47390dae0183a9eb015344acd560e0f
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 29
+  page_jo: 1703-1705
+  verifie_le: '2026-12-03'
+  note: Deuxième entrée pour ce numéro. Texte natif. Aucun montant ni limite du nombre d'enfants.
+- jo_numero: 6706
+  jo_date: 2012-12-31
+  url: https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  texte_cite: 'Loi n° 2012-31 portant Code général des impôts : droits d''enregistrement art. 468
+    (abattements 200 millions F et 50 %), 471 (droits fixes 5 000 / 25 000 / 50 000 F), 472 (taux
+    10 / 5 / 3 / 2 / 1 %), 537 (publicité foncière 1 % et 0,80 %), 720 (abrogation du CGI 1992) ;
+    contributions foncières art. 283-291 et 305-307 (surtaxe 1/2/3 %) ; exposé des motifs p. 1448
+    (baisse du droit de mutation immobilière)'
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+  - dispositifs/taxe-fonciere.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2012/JO-6706-du-31-decembre-2012.pdf
+  sha256: 8b4ea566730c59ef2abd3baacc8d33c954253c8b32c2ba56d25cd43de51eacb6
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 108
+  page_jo: 1448 (pdf 4), 1507-1509 (pdf 65-67), 1512 (pdf 68), 1550-1552 (pdf 107-109), 1562-1563
+    (pdf 119-120), 1603 (pdf 158)
+  verifie_le: '2026-12-03'
+  note: 'Lu par OCR (ocr/senegal-2012-6706.txt) ; taux et montants des art. 285, 307, 468, 471, 472
+    et 537 vérifiés visuellement (l''OCR lisait 1 600 000 au lieu de 1 000 000 à l''art. 307).
+    ALERTE : la copie vie-publique.sn (163 p.) saute de la p. 1509 à la p. 1512 — les p. 1510-1511
+    (art. 292 fin à 305 début, dont les taux art. 294 et 302) manquent ; autre saut
+    probable p. 1571 -> 1574 (pdf 128 -> 129, en-têtes lus par OCR, non vérifié à l''œil).
+    Troisième entrée pour ce numéro.'
+- jo_numero: 7082
+  jo_date: 2018-03-30
+  url: https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+  texte_cite: 'Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI : exposé des
+    motifs (taux de la CFPB uniformisé à 5 %), art. 59 (art. 294 : CFPB 5 % de la valeur
+    locative), art. 61 (impôts directs applicables au 1er janvier 2018)'
+  cite_par:
+  - dispositifs/taxe-fonciere.yml
+  fichier_local: /home/benjello/projets/reperes-socio-fiscaux-senegal/corpus/senegal/textes/vp-loi-2018-10-11018.pdf
+  sha256: 31f3aaa4499741272e34eba48b2a04f53cddea46df42d2b5761bedb2be27e2e0
+  statut_corpus: a_telecharger
+  statut: verifie
+  page_constatee: 13
+  page_jo: 340 (pdf 2), 350-351 (pdf 12-13), 359 (pdf 21)
+  verifie_le: '2026-12-03'
+  note: 'Fascicule hors corpus moissonné (2018), téléchargé le 2026-12-03 depuis vie-publique.sn
+    (doc. 11018, 21 p., texte natif) dans corpus/senegal/textes/. Le doc. 6142 (dossier
+    parlementaire scanné, 114 p., sha256 b1d3483a…46df) n''a pas été lu.'
+- jo_numero: 7280
+  jo_date: 2020-03-10
+  url: https://www.vie-publique.sn/docs/a6458add-c2ea-4802-829f-6755fcfcb2a0/JO-7280-du-10-mars-2020.pdf
+  texte_cite: Décret n° 2020-765 du 9 mars 2020 fixant le mode de calcul de la valeur locative des
+    locaux à usage d'habitation imposables à la CFPB (méthode cadastrale simplifiée, SU = SB × 0,78)
+  cite_par:
+  - dispositifs/taxe-fonciere.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7280-du-10-mars-2020.pdf
+  sha256: 9ec567a2bdcd47c504ff35e73f30dcf064e4be07510c9a3c09104fa7b658aa62
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 1
+  page_jo: 495-496
+  verifie_le: '2026-12-03'
+- jo_numero: 7533
+  jo_date: 2022-05-27
+  url: https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
+  texte_cite: 'Loi n° 2022-19 (LFR 2022) : art. 38 (art. 511, paiement fractionné du droit de 1 % sur
+    actes de sociétés) ; art. 54-59 et 73-75 (art. 284, 285-11°, 286, 298, 306, 314, 287, 303, 316 :
+    contributions foncières et surtaxe)'
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+  - dispositifs/taxe-fonciere.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2022/JO-7533-du-27-mai-2022.pdf
+  sha256: ae874df6f0b1e7216fd9aa730b8d8f290db8478da26bf8cc09fc42608bac36a8
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 6
+  page_jo: 596, 599-603
+  verifie_le: '2026-12-03'
+  note: Deuxième entrée pour ce numéro (la première porte sur l'IR). Texte natif.
+- jo_numero: 7687
+  jo_date: 2023-12-26
+  url: https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
+  texte_cite: 'Loi n° 2023-18 portant loi de finances pour 2024 : art. 26 (art. 471-II-3°, droit fixe
+    sur transmissions de créances publiques), 41 (art. 464, mutations directes ou indirectes),
+    42 (art. 472-V-9°)'
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2023/JO-7687-du-26-decembre-2023.pdf
+  sha256: 44810df87baccdf99f3d4e7fc9905d165b66c613e5e29a0655eeb44743ba9609
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 9
+  page_jo: 1507, 1509-1510
+  verifie_le: '2026-12-03'
+  note: Deuxième entrée pour ce numéro. Texte natif.
+- jo_numero: 7800
+  jo_date: 2025-01-13
+  texte_cite: Loi n° 2025-02 portant loi de finances pour 2025, art. 37 (art. 464-I-B du CGI, délai
+    d'enregistrement de trente jours)
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7800-du-13-janvier-2025.pdf
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 7
+  page_jo: 37-38
+  verifie_le: '2026-12-03'
+  note: Lu par OCR (ocr/senegal-2025-7800.txt) ; pas de chiffre de taux en jeu.
+- jo_numero: null
+  jo_date: null
+  url: https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+  texte_cite: 'Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du CGI : art. 59
+    (nouvel art. 472 : mutations immobilières 10 % -> 5 %, baux 2 %, apports 2 %, 1 % inchangé) ;
+    exposé des motifs ; rapport de commission (« passés de 15 % à 10 % » en 2012)'
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/reperes-socio-fiscaux-senegal/corpus/senegal/textes/vp-loi-2015-06.pdf
+  sha256: 7eda721a8c75eacd4e2420088e4ae63abf87579a2f1b322294e28e6d502ba2b6
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 28
+  page_jo: null
+  verifie_le: '2026-12-03'
+  note: 'Dossier législatif (vie-publique.sn, doc. 7024, 42 p. scannées) : texte adopté par
+    l''Assemblée nationale le 13 mars 2015, pas le fascicule du JO (numéro non identifié). OCR
+    200 dpi ; taux des p. 28-29 et phrase « 15 % à 10 % » (p. 8) vérifiés visuellement.'

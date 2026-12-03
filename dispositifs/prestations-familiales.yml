@@ -1,0 +1,107 @@
+# Dispositif « prestations familiales » (branche gérée par la Caisse de sécurité sociale, CSS)
+# du Sénégal — étapes datées et textes. Validé par socle.dispositif.
+# statut : verifie | annonce | a_reconstituer.
+# Dépouillement : docs/notes/depouillement-pf-enregistrement-foncier.md (2026-12-03).
+# NB : la loi (Code 1973 comme Code 2026) ne chiffre AUCUN montant : le « taux de base » des
+# prestations est fixé par décret (non retrouvé). Les montants en vigueur ne sont connus que par
+# le portail national CSS-IPRES (Ndamli) et, pour la limite de six enfants, par une note publiée
+# au JO (convention collective de l'enseignement privé).
+
+id: prestations-familiales
+titre: Prestations familiales (allocations prénatales, de maternité, familiales ; indemnités journalières de maternité)
+etapes:
+  - periode: avant 1973
+    nature: >
+      Régime antérieur à la loi n° 73-37 (principe des allocations familiales admis pour le secteur
+      privé en AOF en 1952, selon l'historique du portail CSS-IPRES). Le rapport de
+      l'intercommission sur le projet de loi 73-37 indique que la réforme relève le plafond des
+      salaires soumis à cotisation de 45 000 à 60 000 F par mois, porte le taux de cotisation de
+      5,2 % à 6 % et supprime « l'allocation de 7 800 F précédemment versée du chef des trois
+      premiers enfants issus du premier mariage du travailleur ». Textes antérieurs (Code du
+      travail d'outre-mer de 1952, décrets) et montants mensuels non consultés.
+    statut: a_reconstituer
+    textes:
+      - titre: "Loi n° 73-37 : dossier législatif (exposé des motifs, rapport de l'intercommission), vie-publique.sn, pdf p. 4 — scan, lu par OCR, chiffres vérifiés visuellement"
+        url: https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf
+
+  - periode: 1973 - septembre 2026 (Code de la sécurité sociale de 1973)
+    nature: >
+      Branche des prestations familiales au profit des salariés (Code du travail, Code de la marine
+      marchande) ayant des enfants à charge résidant au Sénégal. Droit subordonné à trois mois
+      d'activité consécutifs et 18 jours ou 120 heures de travail dans le mois (art. 8) ; taux de
+      base fixé par décret (art. 12). Prestations (art. 14) : allocations prénatales (9 mensualités
+      versées en 2 + 4 + 3 selon les visites des 3e, 6e et 8e mois, art. 15-17) ; allocations de
+      maternité jusqu'au 2e anniversaire de l'enfant (24 mensualités : 6 à la naissance, 6 à 6 mois,
+      6 à 12 mois, 3 à 18 mois, 3 à 24 mois, art. 18-20) ; allocations familiales par enfant à
+      charge, dues à partir du mois suivant le 2e anniversaire (art. 23) jusqu'à 15 ans, 18 ans en
+      apprentissage, 21 ans en études ou en cas d'infirmité (art. 21) ; exclusion des enfants
+      titulaires d'une bourse entière (art. 22) ; indemnités journalières de maternité égales à la
+      moitié du salaire journalier, 6 semaines avant et 8 semaines après l'accouchement,
+      prolongeables de 3 semaines (art. 24-27). Coquille au JO : l'art. 21 imprimé porte « âgé de
+      plus de douze ans et de moins de quinze ans » (vérifié sur l'image) ; l'art. 23 (droit dès
+      le 2e anniversaire), la version consolidée de vie-publique.sn (loi modifiée par la loi
+      n° 97-05) et la note du JO 7279 lisent « plus de deux ans ». Date d'entrée en vigueur non
+      précisée dans les pages lues. Fonctionnaires hors champ (voir étape dédiée).
+    date_effet: "1973-08-04"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale
+        article: art. 8, 12, 14-27
+        jo: J.O. n° 4308 (numéro spécial) du 04-08-1973, p. 1566-1567 — scan lu par OCR, vérifié visuellement (art. 21)
+        url: https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf
+      - titre: "Code de la sécurité sociale, loi n° 73-37 modifiée par la loi n° 97-05 du 10 mars 1997 (version consolidée, vie-publique.sn), art. 21"
+        url: https://www.vie-publique.sn/docs/9404d49a-5a8d-4d46-9446-890348bcd002/code-securite-social-senegal.pdf
+
+  - periode: montants en vigueur (constatés en 2020 et 2026)
+    nature: >
+      Allocation familiale de 2 600 F CFA par mois et par enfant, dans la limite de six enfants
+      « avec possibilité de glissement » ; allocations prénatales et de maternité : mensualité de
+      2 250 F CFA (soit 9 × 2 250 = 20 250 F avant la naissance et 24 × 2 250 = 54 000 F de la
+      naissance aux deux ans, sous réserve des visites médicales) ; indemnités journalières de
+      maternité égales au salaire soumis à cotisation, pendant un congé de 14 semaines
+      (6 + 8) prolongeable de 3 semaines (portail CSS-IPRES). La limite de six enfants et les
+      âges (2-15 ans, 18 en apprentissage, 21 en études) sont confirmés par une note publiée au JO
+      en 2020 (convention collective de l'enseignement privé). Les décrets fixant ces montants et
+      leurs dates (dont le passage à 2 600 F) n'ont pas été retrouvés : série sans date d'effet.
+    statut: verifie
+    textes:
+      - titre: "Portail national CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques « Les prestations en espèces » et « Les allocations familiales » (copie du 2026-12-03, main.c3a539d9523fb075.js, sha256 b0045a36…ad4c1)"
+        url: https://online.secusociale.sn
+      - titre: Convention collective nationale de l'enseignement privé du 4 janvier 2018, notes sous l'art. 33 (allocations familiales)
+        jo: J.O. n° 7279 du 07-03-2020, p. 473-474
+        url: https://www.vie-publique.sn/docs/a3bee1a2-b2c8-41e0-bcec-3d133f3b1f5f/JO-7279-du-07-mars-2020.pdf
+
+  - periode: Code de la sécurité sociale de 2026
+    nature: >
+      La loi n° 2026-19 abroge et remplace la loi n° 73-37 (art. 326). Mêmes prestations en
+      espèces (art. 199) ; conditions maintenues (3 mois, 18 jours ou 120 heures, art. 195) ;
+      rétroactivité du droit limitée à un an ; maintien du droit en cas de perte d'emploi porté à
+      3, 6 ou 12 mois (art. 196) ; non-cumul, régime le plus avantageux (art. 197) ; taux de base
+      fixé par décret « en fonction de l'évolution du coût de la vie et de l'équilibre de la
+      branche » (art. 198). Allocations familiales pour chaque enfant à charge de plus de 2 ans et
+      de moins de 18 ans, 21 ans en apprentissage, 25 ans en études ou en cas d'infirmité
+      (art. 203, au lieu de 15/18/21). Allocations de maternité étendues à « toute femme salariée
+      ou conjointe d'un travailleur salarié » (art. 201). Le Code ne fixe ni montant ni limite du
+      nombre d'enfants ; date d'entrée en vigueur non précisée (promulgation le 3 septembre 2026).
+      Décrets d'application non publiés dans le corpus.
+    date_effet: "2026-09-18"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale
+        article: art. 193-206, 326
+        jo: J.O. n° 7932 (numéro spécial) du 18-09-2026, p. 1703-1705, 1719 (texte natif)
+        url: https://www.vie-publique.sn/docs/77af7ad4-6657-4d50-a5c0-b93db479c9af/JO-7932-du-18-septembre-2026.pdf
+
+  - periode: agents de l'État (fonctionnaires)
+    nature: >
+      Les fonctionnaires ne relèvent pas de la CSS pour les allocations familiales : elles sont
+      payées par l'État (Direction de la Solde) « à partir du second enfant » ; les agents non
+      fonctionnaires les perçoivent de la CSS (fiche de procédure de la Direction générale du
+      Budget). Montant, limite et texte (décret pris en application de l'art. 97 de la loi
+      n° 61-33 portant statut général des fonctionnaires) non consultés.
+    statut: annonce
+    textes:
+      - titre: "Direction générale du Budget, fiche « Demander la prise en compte d'un enfant » (consultée le 2026-12-03)"
+        url: https://budget.sec.gouv.sn/consulter-l-article/demander-la-prise-en-compte-d-un-enfant
