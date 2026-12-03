@@ -41,10 +41,12 @@ Markdown(f"""
 Markdown(dispositif.chronologie_md(dispositif.charger(R / "tva.yml")))
 ```
 
-::: {.callout-note title="À confirmer"}
-L'article exact du Code général des impôts fixant les taux (art. 369 selon des sources
-secondaires, art. 361 selon une autre) reste à vérifier sur le texte officiel de la DGID ; la
-référence de la loi de 2001 instaurant le taux unique est à reconstituer.
+::: {.callout-note title="Le texte qui fixe les taux"}
+L'**article 369** du Code général des impôts (loi n° 2012-31, J.O. n° 6706 du 31 décembre 2012,
+p. 1525) dispose : « Le taux de la TVA est fixé à 18 %. Ce taux est réduit à 10 % pour les
+prestations d'hébergement et de restauration fournies par les établissements d'hébergement
+touristique agréés. » La référence de la loi de 2001 instaurant le taux unique reste à
+reconstituer.
 :::
 
 ### Le rendement {#sec-tva-rendement}

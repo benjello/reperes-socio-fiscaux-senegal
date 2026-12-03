@@ -221,3 +221,10 @@ citations:
 # - JO n° 4691 du 10 mars 1979 : exemple de scan sans couche texte dans sources/registre.yml.
 # - JO n° 7932 du 18-09-2026 : exemple du connecteur jo_sn.py ; fascicule présent en local
 #   (corpus/senegal/jo/JO-7932-du-18-septembre-2026.pdf) mais non cité par les chapitres.
+- jo: Journal officiel de la République du Sénégal, n° 6706 du 31 décembre 2012
+  texte: Loi n° 2012-31 portant Code général des impôts, art. 369 (TVA 18 %, taux réduit 10 % hébergement et restauration touristiques agréés)
+  fascicule: senegal-2012-6706
+  page_constatee: 1525
+  statut: verifie
+  note: scan lu par OCR ; article vérifié visuellement sur l'image de la page
+

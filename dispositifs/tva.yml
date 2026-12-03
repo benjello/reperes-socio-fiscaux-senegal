@@ -28,8 +28,10 @@ etapes:
     statut: verifie
     textes:
       - titre: Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts
-        article: art. 369 (à confirmer)
-        jo: J.O. n° 6706 du 31-12-2012
+        article: art. 369 (« Le taux de la TVA est fixé à 18 %. Ce taux est réduit à 10 % pour les prestations d'hébergement et de restauration fournies par les établissements d'hébergement touristique agréés. »)
+        jo: J.O. n° 6706 du 31-12-2012, p. 1525
+        fascicule: senegal-2012-6706
+        note: Fascicule scanné lu par OCR ; article vérifié visuellement sur l'image de la page.
         url: https://www.dgid.sn/loi-reglement
 
   - periode: octobre 2020 - juillet 2021 (mesure temporaire COVID-19)
