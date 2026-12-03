@@ -27,6 +27,10 @@ Les cotisations sociales assises sur les salaires : la retraite gérée par l'IP
 
   Les cotisations sociales sur salaires au Sénégal : la retraite (IPRES, régime général et régime complémentaire des cadres) et la Caisse de sécurité sociale (prestations familiales, accidents du travail et maladies professionnelles), taux vérifiés sur le portail officiel IPRES-CSS et au Journal officiel.
 
+- [Les retraites](./retraites/)
+
+  Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.
+
 ### III. Le marché du travail
 
 Le salaire minimum : montants successifs et textes qui les fixent.

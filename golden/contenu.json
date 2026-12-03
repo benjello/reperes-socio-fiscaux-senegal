@@ -1,5 +1,5 @@
 {
- "n_pages": 20,
+ "n_pages": 23,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "7a6ad05f2c297b51b10c022c5f434f2a4fbac557",
@@ -108,6 +108,17 @@
    "n_cellules": 12,
    "titres": [
     "Annexe B — Annexe — Le produit intérieur brut"
+   ]
+  },
+  "fr/fiscalite/_droits_accises.html": {
+   "empreinte": "dcc7c93337962aba770eb1e3101bf4e8407aea45",
+   "figures": 0,
+   "n_cellules": 33,
+   "titres": [
+    "Table des matières",
+    "7 Les droits d’accises",
+    "7.1 Continuités et ruptures",
+    "Base législative"
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
@@ -260,6 +271,27 @@
    "titres": [
     "Table des matières",
     "Le marché du travail",
+    "Présentation"
+   ]
+  },
+  "fr/retraites/_retraites.html": {
+   "empreinte": "c22642125e3ac47d934b6686bc2031893b4509ce",
+   "figures": 0,
+   "n_cellules": 33,
+   "titres": [
+    "Table des matières",
+    "1 Les régimes de retraite",
+    "1.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/retraites/index.html": {
+   "empreinte": "ace2a9f222da8850af38b9d6ae2eea0fc8df1ed7",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Les retraites",
     "Présentation"
    ]
   },
