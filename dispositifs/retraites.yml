@@ -1,0 +1,190 @@
+# Dispositif « retraites » du Sénégal — étapes datées et textes. Validé par socle.dispositif.
+# Deux régimes obligatoires : (1) salariés du Code du travail — IPRES (régime général + régime
+# complémentaire des cadres, par points, en répartition) ; (2) fonctionnaires civils et militaires —
+# Fonds national de retraite (FNR, compte d'affectation spéciale du Trésor) : régime de base de la
+# loi n° 81-52 (annuités) + régime complémentaire par points (loi n° 2018-12).
+# statut : verifie (texte national ouvert, page notée) | annonce | a_reconstituer.
+# Les taux de cotisation IPRES (14 % / 6 %) et plafonds sont traités dans
+# docs/notes/sources-nationales-cotisations.md ; ils ne sont pas repris ici.
+# Dépouillement : docs/notes/depouillement-retraites-accises.md (2026-12-03).
+
+id: retraites
+titre: Retraites — IPRES (salariés) et Fonds national de retraite (fonctionnaires)
+etapes:
+  # ------------------------------------------------------------------ IPRES (salariés)
+  - periode: 1958 - 1975 (IPRAO, puis IPRES et régime des cadres)
+    nature: >
+      Régime conventionnel de retraite de l'IPRAO (27 mars 1958, AOF) ; mise en place du régime
+      de retraite complémentaire des cadres en 1973 ; loi n° 75-50 du 3 avril 1975 relative aux
+      institutions de prévoyance sociale et décret n° 75-455 du 24 avril 1975 rendant obligatoire
+      l'affiliation à l'IPRES. Chronologie connue par le portail national CSS-IPRES seulement :
+      textes et paramètres (âge 55 ans, valeur du point, délai de stage) à reconstituer sur JO.
+    date_effet: "1975-04-03"
+    statut: annonce
+    textes:
+      - titre: "Portail national CSS-IPRES « Ndamli » (online.secusociale.sn), rubrique « L'IPRES et la CSS en quelques dates » (copie du 2026-12-03, main.c3a539d9523fb075.js, sha256 b0045a36…ad4c1)"
+        url: https://online.secusociale.sn
+      - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale ; décret n° 75-455 du 24 avril 1975 (JO non localisés)
+
+  - periode: 1975 - janvier 2015 (âge de 55 ans)
+    nature: >
+      Âge d'admission à la retraite de 55 ans (attesté a contrario par l'exposé des motifs de la
+      loi n° 2020-15 : « relèvement de l'âge d'admission à la retraite de cinquante-cinq (55) à
+      soixante (60) ans intervenu en 2015 »). Système par points ; valeur du point, délai de stage
+      (un an selon le portail national) et pension minimale de la période à reconstituer.
+    statut: a_reconstituer
+    textes:
+      - titre: Loi n° 2020-15 du 26 mai 2020 modifiant l'article L.69 du Code du travail
+        article: exposé des motifs
+        jo: J.O. n° 7328 du 10-06-2020, p. 1219
+
+  - periode: à partir de février 2015 (âge de 60 ans)
+    nature: >
+      Relèvement de l'âge de la retraite de 55 à 60 ans (« intervenu en 2015 », JO 7328 ;
+      « février 2015 », portail national). Texte du relèvement (décret ou délibération) non
+      localisé. Conditions décrites par le portail national (régime général et régime
+      complémentaire des cadres) : 60 ans, anticipation possible dès 55 ans avec abattement de 5 %,
+      cessation d'activité ; pension = nombre de points servis × valeur mensuelle du point ;
+      réversion de 50 %. La valeur du point n'est publiée par aucune source nationale ouverte :
+      24,75 FCFA (régime général) et 16,5 FCFA (cadres) par mois « paramètres IPRES 2025 » selon le
+      CLEISS (source non nationale, dernier recours).
+    date_effet: "2015-02"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: Loi n° 2020-15 du 26 mai 2020 modifiant l'article L.69 du Code du travail
+        article: exposé des motifs (relèvement de 55 à 60 ans en 2015)
+        jo: J.O. n° 7328 du 10-06-2020, p. 1219
+        url: https://www.vie-publique.sn/docs/39338d52-c935-4e9c-92ac-25c74b25883f/JO-7328-du-10-juin-2020.pdf
+      - titre: "Portail national CSS-IPRES « Ndamli », rubriques « Allocataire de la branche vieillesse » et chronologie (copie du 2026-12-03)"
+        url: https://online.secusociale.sn/cssipreslanding/pension
+      - titre: "CLEISS, « Le régime sénégalais de sécurité sociale » (valeur du point 2025 ; source non nationale, statut annonce)"
+        url: https://www.cleiss.fr/docs/regimes/regime_senegal.html
+
+  - periode: à partir de janvier 2017 (délai de stage)
+    nature: >
+      Délai de stage porté d'un an à 120 mois ou 1 000 points au régime général et à 60 mois ou
+      500 points pour les employés de maison ; mensualisation des pensions (portail national).
+      Ces seuils sont repris par le Code de la sécurité sociale de 2026 (art. 215).
+    date_effet: "2017-01"
+    statut: annonce
+    textes:
+      - titre: "Portail national CSS-IPRES « Ndamli », chronologie (« Janvier 2017 »)"
+        url: https://online.secusociale.sn
+
+  - periode: 2020 (prolongation d'activité jusqu'à 65 ans)
+    nature: >
+      Code du travail, art. L.69 nouveau : l'âge de la retraite est celui du régime national
+      d'affiliation ; la relation de travail peut se poursuivre d'accord parties, ou pour des
+      emplois fixés par décret, jusqu'à 65 ans.
+    date_effet: "2020-05-26"
+    statut: verifie
+    textes:
+      - titre: Loi n° 2020-15 du 26 mai 2020 modifiant l'article L.69 de la loi n° 97-17 portant Code du travail
+        article: article unique (art. L.69)
+        jo: J.O. n° 7328 du 10-06-2020, p. 1220
+        url: https://www.vie-publique.sn/docs/39338d52-c935-4e9c-92ac-25c74b25883f/JO-7328-du-10-juin-2020.pdf
+
+  - periode: depuis septembre 2026 (Code de la sécurité sociale)
+    nature: >
+      Le Code de 2026 (abrogeant les lois 73-37 et 75-50) consacre deux régimes IPRES par
+      répartition (art. 208) : régime général et régime complémentaire (salaires au-dessus du
+      plafond du régime général, art. 243), à points (art. 211, 244). Âge d'ouverture fixé par
+      décret, anticipation au plus tôt 5 ans avant avec coefficient fixé par décret, report
+      possible de 5 ans au plus (art. 213) ; anticipation sans abattement 5 ans avant pour
+      inaptitude, pénibilité ou cessation d'activité avant le 1er juillet 2016 (art. 214) ; délai
+      de stage 120 mois ou 1 000 points (60 mois ou 500 points pour les employés de maison,
+      art. 215) ; pension minimale « fixée par décret » (art. 219) ; allocation unique de vieillesse
+      à défaut de stage (art. 220) ; veuve dès 50 ans (45 ans avec abattement de 5 % par annuité,
+      art. 229) ; taux d'appel fixé chaque année par le conseil d'administration, 60 %
+      employeur / 40 % assuré (art. 212, 245). Aucune valeur numérique d'âge, de point ou de
+      pension minimale dans la loi : décrets d'application à paraître. Le Code du travail 2026
+      (art. 134) renvoie lui aussi l'âge de la retraite à un décret.
+    date_effet: "2026-09-18"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale
+        article: art. 3 (définitions « point de retraite », « valeur du point », « pension minimale »), 208-220, 229, 241-250, 326
+        jo: J.O. n° 7932 du 18-09-2026, p. 1677, 1705-1710, 1719
+        url: https://www.vie-publique.sn/docs/77af7ad4-6657-4d50-a5c0-b93db479c9af/JO-7932-du-18-septembre-2026.pdf
+      - titre: Loi n° 2026-18 du 3 septembre 2026 portant Code du travail
+        article: art. 134 (âge de départ à la retraite fixé par décret ; anticipation 5 ans avant ; poursuite 5 ans au plus)
+        jo: J.O. n° 7931 du 17-09-2026, p. 1625
+        url: https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf
+
+  - periode: paramètres IPRES non reconstitués
+    nature: >
+      Valeurs historiques du point (régime général et cadres), pension minimale (montant annoncé
+      par la presse : 35 000 FCFA, non retenu), coefficients d'anticipation, décret fixant l'âge
+      de 60 ans : délibérations du conseil d'administration et décrets absents du corpus ;
+      ipres.sn injoignable (DNS) le 2026-12-03.
+    statut: a_reconstituer
+    textes:
+      - titre: Délibérations du conseil d'administration de l'IPRES (valeur du point, taux d'appel) — à localiser
+
+  # ------------------------------------------------------------------ FNR (fonctionnaires)
+  - periode: depuis 1981 (régime de base du Code des pensions civiles et militaires)
+    nature: >
+      Loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite
+      (régime de base à prestations définies, en répartition, géré par le FNR). Limites d'âge,
+      taux d'annuité et taux de retenue non lus : le texte n'est pas dans le corpus. Une page
+      ministérielle (drh.finances.gouv.sn, non ouverte : 503) annonce, pour la loi n° 2002-08,
+      des cotisations de 12 % (agent) et 23 % (employeur) — non vérifié.
+    date_effet: "1981-07-10"
+    statut: a_reconstituer
+    textes:
+      - titre: Loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite (JO non localisé)
+      - titre: "Loi n° 2002-08 du 22 février 2002 modifiant la loi n° 81-52 (art. 80, 81, 90 : 12 % / 23 % selon un extrait de moteur de recherche ; page non ouverte)"
+        url: http://www.drh.finances.gouv.sn/textes/gpersonnels/loi200208.pdf
+
+  - periode: depuis le 1er juillet 2018 (régime complémentaire des fonctionnaires)
+    nature: >
+      Régime complémentaire obligatoire par points, en répartition à cotisations définies, géré par
+      le FNR : mêmes conditions d'ouverture que le régime de base ; 37 annuités et 6 mois au plus ;
+      pension = points × valeur du point ; jouissance à 60 ans (fonctionnaires civils, officiers,
+      sous-officiers) ou à l'admission à la retraite (limite d'âge ≥ 65 ans, militaires du rang) ;
+      veuve 50 %, orphelin 10 % jusqu'à 21 ans ; cotisation 6 % des émoluments de base (2,4 %
+      agent, 3,6 % administration). Paramètres fixés à compter du 1er juillet 2018 : valeur annuelle
+      du point 162,16 FCFA, coût du point 16 750 FCFA, 130 points forfaitaires gratuits par an
+      (dégressifs sur 5 ans).
+    date_effet: "2018-07-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 2018-12 du 30 mars 2018 portant création d'un régime complémentaire de pension de retraite des fonctionnaires civils et militaires
+        article: "art. 1-10 (dont art. 2 : 37 annuités 6 mois ; art. 4 : 60 ans ; art. 5 : 50 % / 10 % ; art. 7 : 6 % = 2,4 + 3,6 ; art. 10 : 1er juillet 2018)"
+        jo: texte promulgué (copie vie-publique.sn, doc. 6377, 4 p. scannées, chiffres vérifiés visuellement) ; numéro du JO non identifié
+        url: https://www.vie-publique.sn/docs/0b1db04e-2395-4af0-b26f-f1e2a425bcbc/loi-n-2018-12-portant-creation-d-un-regime-complementaire-de-pension-de-retraite-des-fonctionnaires-6377.pdf
+      - titre: Arrêté ministériel n° 024334 du 7 octobre 2020 fixant les paramètres du régime complémentaire de pension de retraite des fonctionnaires civils et militaires
+        article: art. 1-3
+        jo: J.O. n° 7372 du 07-11-2020, p. 1949
+        url: https://www.vie-publique.sn/docs/575be79a-6e08-4834-9629-b00bf052bec3/JO-7372-du-07-novembre-2020.pdf
+
+  - periode: 2020-2023 (modifications du Code des pensions)
+    nature: >
+      Limite d'âge portée à 65 ans pour les médecins, pharmaciens, chirurgiens-dentistes et
+      docteurs vétérinaires fonctionnaires (loi n° 2020-22, art. 12 complété) ; commission ad hoc
+      de transfert des droits des fonctionnaires des collectivités territoriales de l'IPRES au FNR
+      (arrêté n° 024335 du 7 octobre 2020) ; pension mixte des militaires ouverte dès 10 %
+      d'invalidité (loi n° 2021-27, art. 48) ; LF 2024 : émoluments de base de la pension élargis
+      (art. 28), conditions de réversion (art. 48), prescription annale des rappels (art. 49) et
+      remboursement des retenues (art. 50). La limite d'âge de droit commun des fonctionnaires n'est
+      pas lue dans ces textes.
+    date_effet: "2020-05-29"
+    statut: verifie
+    textes:
+      - titre: Loi n° 2020-22 du 29 mai 2020 complétant l'article 12 de la loi n° 81-52
+        article: article unique (65 ans pour médecins, pharmaciens, chirurgiens-dentistes, vétérinaires)
+        jo: J.O. n° 7333 du 27-06-2020, p. 1348
+        url: https://www.vie-publique.sn/docs/89dceedc-b795-43a4-a0ef-eb7bbe9313fc/JO-7333-du-27-juin-2020.pdf
+      - titre: Arrêté ministériel n° 024335 du 7 octobre 2020 (transfert des droits des fonctionnaires locaux de l'IPRES au FNR)
+        jo: J.O. n° 7372 du 07-11-2020, p. 1949-1950
+      - titre: Loi n° 2021-27 du 8 juin 2021 modifiant la loi n° 81-52
+        article: art. 1 (art. 48 nouveau) et 2
+        jo: J.O. n° 7438 du 10-07-2021, p. 932
+        url: https://www.vie-publique.sn/docs/078ef41b-ea43-466b-85f5-6244700fd424/JO-7438-du-10-juillet-2021.pdf
+      - titre: Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour 2024
+        article: art. 47-50 (art. 28, 48, 49, 50 de la loi n° 81-52)
+        jo: J.O. n° 7687 du 26-12-2023, p. 1510-1511
+        url: https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf

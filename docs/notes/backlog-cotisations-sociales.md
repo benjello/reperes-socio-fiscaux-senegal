@@ -35,3 +35,12 @@ Ajouts (non committés, git laissé prêt pour relecture humaine) :
 
 `socle-structurer` + render (fiscalite avec modèle, cotisations-sociales sans) + `socle-assembler`
 OK. Aucune mention « openfisca » dans `site/_site`. `socle-deployer verifier --rendu` → **OK**.
+
+## Reports du dépouillement retraites et accises (2026-12-03)
+
+Détail dans `docs/notes/depouillement-retraites-accises.md` (section « Reports ») :
+valeur du point et pension minimale IPRES (seule source : CLEISS, `annonce`) ; décret du
+relèvement à 60 ans (2015) ; loi 81-52 et loi 2002-08 (FNR : 12 %/23 %, annuités, limite d'âge)
+non lues ; décrets d'application du Code de 2026 ; accises : tabac 2013-2017 (40 % supprimé ?),
+LF 2019-2020 non contrôlées, cosmétiques 2013-2019. Sites bloqués : ipres.sn, fnr.sn,
+drh.finances.gouv.sn (503), sentresor.org (maintenance), jo.gouv.sn, budget.sec.gouv.sn.

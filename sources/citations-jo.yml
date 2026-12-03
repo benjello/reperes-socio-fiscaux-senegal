@@ -620,3 +620,321 @@ citations:
   note: 'Dossier législatif (vie-publique.sn, doc. 7024, 42 p. scannées) : texte adopté par
     l''Assemblée nationale le 13 mars 2015, pas le fascicule du JO (numéro non identifié). OCR
     200 dpi ; taux des p. 28-29 et phrase « 15 % à 10 % » (p. 8) vérifiés visuellement.'
+# --- 2026-12-03 : dépouillement retraites (IPRES, FNR) et droits d'accises
+#     (docs/notes/depouillement-retraites-accises.md). Entrées supplémentaires par numéro.
+- jo_numero: 6706
+  jo_date: 2012-12-31
+  url: https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  texte_cite: 'Loi n° 2012-31 portant CGI : exposé des motifs (extension des accises aux cosmétiques
+    et aux véhicules) ; art. 408-444 (taxes spécifiques : alcools, café, thé, corps gras, tabacs,
+    véhicules, cosmétiques, produits pétroliers)'
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2012/JO-6706-du-31-decembre-2012.pdf
+  sha256: 8b4ea566730c59ef2abd3baacc8d33c954253c8b32c2ba56d25cd43de51eacb6
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 92
+  page_jo: 1448 (pdf 4), 1535-1539 (pdf 92-96)
+  verifie_le: '2026-12-03'
+  note: 'Lu par OCR (ocr/senegal-2012-6706.txt). Taux des art. 413, 426, 428, 431, 434, 440, 442
+    et tarifs de l''art. 444 vérifiés visuellement (150 dpi) : l''OCR lisait « 1652 » pour le
+    10 % de l''art. 442. Pas de chapitre VIII dans l''original (VII véhicules, puis IX cosmétiques).
+    Quatrième entrée pour ce numéro.'
+- jo_numero: 7082
+  jo_date: 2018-03-30
+  url: https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+  texte_cite: 'Loi n° 2018-10 : exposé des motifs (tabac « de 45 % à 50 % », directive UEMOA
+    01/2017) ; art. 7 (art. 439), 24 (art. 411-3°), 31 (art. 444 bis-ter, 3 F/g), 50 (art. 413 b,
+    5 %), 51 (art. 434, 50 %), 59 (art. 431, 15 %/10 %)'
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/reperes-socio-fiscaux-senegal/corpus/senegal/textes/vp-loi-2018-10-11018.pdf
+  sha256: 31f3aaa4499741272e34eba48b2a04f53cddea46df42d2b5761bedb2be27e2e0
+  statut_corpus: a_telecharger
+  statut: verifie
+  page_constatee: 3
+  page_jo: 341 (pdf 3), 342-343, 347 (pdf 9), 353 (pdf 15)
+  verifie_le: '2026-12-03'
+  note: Texte natif. Deuxième entrée pour ce numéro.
+- jo_numero: 7328
+  jo_date: 2020-06-10
+  url: https://www.vie-publique.sn/docs/39338d52-c935-4e9c-92ac-25c74b25883f/JO-7328-du-10-juin-2020.pdf
+  texte_cite: 'Loi n° 2020-15 du 26 mai 2020 modifiant l''art. L.69 du Code du travail : exposé des
+    motifs (âge de la retraite relevé de 55 à 60 ans « en 2015 ») ; article unique (poursuite
+    jusqu''à 65 ans)'
+  cite_par:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7328-du-10-juin-2020.pdf
+  sha256: 4801a564c7b9a6f3dda105e20ae60ad84d9f5a272a5cb54b36ac044ba10df028
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 1
+  page_jo: 1219-1220
+  verifie_le: '2026-12-03'
+  note: Texte natif.
+- jo_numero: 7333
+  jo_date: 2020-06-27
+  url: https://www.vie-publique.sn/docs/89dceedc-b795-43a4-a0ef-eb7bbe9313fc/JO-7333-du-27-juin-2020.pdf
+  texte_cite: Loi n° 2020-22 du 29 mai 2020 complétant l'art. 12 de la loi n° 81-52 (limite d'âge
+    de 65 ans des médecins, pharmaciens, chirurgiens-dentistes et vétérinaires fonctionnaires)
+  cite_par:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7333-du-27-juin-2020.pdf
+  sha256: 5ded003282e5a7c5e147652ad5c3ba01174cdeefc2931829471a0ed9f3eb2259
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 2
+  page_jo: '1348'
+  verifie_le: '2026-12-03'
+  note: 'Texte natif. Incohérence interne : l''exposé parle d''un « alinéa 6 », le dispositif d''un
+    « alinéa 2 » ajouté à l''art. 12.'
+- jo_numero: 7372
+  jo_date: 2020-11-07
+  url: https://www.vie-publique.sn/docs/575be79a-6e08-4834-9629-b00bf052bec3/JO-7372-du-07-novembre-2020.pdf
+  texte_cite: 'Arrêté n° 024334 du 7 octobre 2020 (paramètres du régime complémentaire des
+    fonctionnaires au 1er juillet 2018 : point 162,16 F/an, coût du point 16 750 F, 130 points
+    gratuits/an) ; arrêté n° 024335 (transfert des droits des fonctionnaires locaux IPRES -> FNR)'
+  cite_par:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7372-du-07-novembre-2020.pdf
+  sha256: 2dcf889920efb860ad0d8a1e7dd263aff0a44a73b08816d3fb332c3b0ed1f446
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 3
+  page_jo: 1949-1950
+  verifie_le: '2026-12-03'
+  note: Texte natif.
+- jo_numero: 7438
+  jo_date: 2021-07-10
+  url: https://www.vie-publique.sn/docs/078ef41b-ea43-466b-85f5-6244700fd424/JO-7438-du-10-juillet-2021.pdf
+  texte_cite: Loi n° 2021-27 du 8 juin 2021 modifiant la loi n° 81-52 (art. 48 nouveau, pension
+    mixte des militaires dès 10 % d'invalidité ; abrogation de la loi n° 2017-25)
+  cite_par:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2021/JO-7438-du-10-juillet-2021.pdf
+  sha256: 599d218cc977822f0fb755c106a964683ac995fdc60cc55e2af3f2e4afc4c31d
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 22
+  page_jo: '932'
+  verifie_le: '2026-12-03'
+  note: Texte natif ; l'en-tête imprime « Loi n° 20021-27 » (coquille).
+- jo_numero: 7687
+  jo_date: 2023-12-26
+  url: https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
+  texte_cite: 'Loi n° 2023-18 (LF 2024) : art. 24 (art. 432 e, tabacs), 25 (art. 444 ter 3), 37
+    (art. 412), 38 (art. 424), 40 (art. 413 : 50 %/25 %, 800/3 000 F, 5 %) ; art. 47-50 (art. 28,
+    48, 49, 50 de la loi n° 81-52)'
+  cite_par:
+  - dispositifs/droits-accises.yml
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2023/JO-7687-du-26-decembre-2023.pdf
+  sha256: 44810df87baccdf99f3d4e7fc9905d165b66c613e5e29a0655eeb44743ba9609
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 9
+  page_jo: 1507-1511
+  verifie_le: '2026-12-03'
+  note: Texte natif. Troisième entrée pour ce numéro.
+- jo_numero: 7932
+  jo_date: 2026-09-18
+  url: https://www.vie-publique.sn/docs/77af7ad4-6657-4d50-a5c0-b93db479c9af/JO-7932-du-18-septembre-2026.pdf
+  texte_cite: 'Loi n° 2026-19 portant Code de la sécurité sociale : art. 3 (définitions), 208-220
+    (régime général de retraite), 229, 241-250 (régime complémentaire), 326 (abrogations)'
+  cite_par:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7932-du-18-septembre-2026.pdf
+  sha256: 089cb37449e47dbee2464a05d82e3e3ba47390dae0183a9eb015344acd560e0f
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 31
+  page_jo: 1677, 1705-1710, 1719
+  verifie_le: '2026-12-03'
+  note: Texte natif. Aucune valeur d'âge, de point ou de pension minimale (renvois au décret). Troisième entrée pour ce numéro.
+- jo_numero: 7931
+  jo_date: 2026-09-17
+  url: https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf
+  texte_cite: Loi n° 2026-18 du 3 septembre 2026 portant Code du travail, art. 134 (âge de la retraite
+    fixé par décret ; anticipation et poursuite de 5 ans au plus)
+  cite_par:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7931-du-17-septembre-2026.pdf
+  sha256: 8ed8bdf8743a6abdbf6a148588e177bbc258b53c020244f6de4f703f911af25a
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 23
+  page_jo: '1625'
+  verifie_le: '2026-12-03'
+  note: Texte natif. Deuxième entrée pour ce numéro.
+- jo_numero: 7337
+  jo_date: 2020-07-08
+  url: https://www.vie-publique.sn/docs/ab88d794-054a-4a18-8ce0-5e3bcb0610d4/JO-7337-du-08-juillet-2020.pdf
+  texte_cite: Ordonnance n° 07-2020 du 17 juin 2020 (LFR 2020), art. 28 (art. 442 du CGI, cosmétiques 10 %)
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7337-du-08-juillet-2020.pdf
+  sha256: a744a84dd7d66fab55c8ad9c8224d78aac557674427b85d0554e1aaa3d190112
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 8
+  page_jo: '1410'
+  verifie_le: '2026-12-03'
+  note: Texte natif.
+- jo_numero: 7383
+  jo_date: 2020-12-24
+  url: https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf
+  texte_cite: 'Loi n° 2020-33 (LF 2021) : art. 38-40 (corps gras et charcuteries 15 %/10 %, sachets
+    et emballages plastiques, taxe sur les produits textiles 5 %)'
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7383-du-24-decembre-2020.pdf
+  sha256: 4d3aa8342196afbc1a64dd1e62d19d87e34febb069663587b7bbe64f17baa00f
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 10
+  page_jo: 2174-2175
+  verifie_le: '2026-12-03'
+  note: Texte natif. Troisième entrée pour ce numéro.
+- jo_numero: 7437
+  jo_date: 2021-07-09
+  url: https://www.vie-publique.sn/docs/95431a9f-9d54-4950-8d99-3528589654e4/JO-7437-du-09-juillet-2021.pdf
+  texte_cite: 'Loi n° 2021-29 (LFR 2021) : art. 46-50 (renumérotation des chapitres, taxe sur les
+    bouillons alimentaires 15 %)'
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2021/JO-7437-du-09-juillet-2021.pdf
+  sha256: 3d364966334494407aca2818378a36810030224226cadc9fde3a0b1fd9ad0a1b
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 5
+  page_jo: 855-856
+  verifie_le: '2026-12-03'
+  note: Texte natif. Deuxième entrée pour ce numéro.
+- jo_numero: 7484
+  jo_date: 2021-12-24
+  url: https://www.vie-publique.sn/docs/061c0cfd-d134-4b37-b4f9-839bf2849a04/JO-7484-du-24-decembre-2021.pdf
+  texte_cite: 'Loi n° 2021-42 (LF 2022) : art. 21 (art. 444 quater, exonération des tissus) et 22
+    (art. 430, exonérations corps gras)'
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2021/JO-7484-du-24-decembre-2021.pdf
+  sha256: 406d70874d1932dfca3eb16788dbe99c79fca02b4c32548b6eaa2cb354b40e97
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 7
+  page_jo: '2029'
+  verifie_le: '2026-12-03'
+  note: Texte natif. Deuxième entrée pour ce numéro.
+- jo_numero: 7533
+  jo_date: 2022-05-27
+  url: https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
+  texte_cite: 'Loi n° 2022-19 (LFR 2022) : art. 68 (art. 413 : 50 %, 2 000/6 000 F par litre
+    d''alcool), 78 (art. 431), 79-80 (art. 444 bis-ter, taxe ad valorem sur les emballages)'
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2022/JO-7533-du-27-mai-2022.pdf
+  sha256: ae874df6f0b1e7216fd9aa730b8d8f290db8478da26bf8cc09fc42608bac36a8
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 11
+  page_jo: 601, 603-604
+  verifie_le: '2026-12-03'
+  note: 'Texte natif. L''art. 68 annonce modifier le « a) » mais rédige « Article 413. b) 50 % »
+    (coquille du JO). Troisième entrée pour ce numéro.'
+- jo_numero: 7800
+  jo_date: 2025-01-13
+  url: https://www.vie-publique.sn/docs/798a2d73-b3f3-4fd6-8967-8eb2e1a6262c/JO-7800-du-13-janvier-2025.pdf
+  texte_cite: 'Loi n° 2025-02 (LF 2025) : art. 35 (art. 413 a, taxe additionnelle liquidée sur la
+    quantité de liquide alcoolisé) et 36 (art. 434, tabacs 70 %)'
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7800-du-13-janvier-2025.pdf
+  sha256: f1344f5d20cc4b8a2e00e0346b08e13f623b42e9105141cedff9240bba340a1c
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 7
+  page_jo: '37'
+  verifie_le: '2026-12-03'
+  note: Lu par OCR (ocr/senegal-2025-7800.txt) ; « 70 % » vérifié visuellement (150 dpi). Troisième entrée pour ce numéro.
+- jo_numero: 7853
+  jo_date: 2025-10-02
+  url: https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
+  texte_cite: 'Loi n° 2025-17 du 27 septembre 2025 modifiant le CGI : exposé des motifs (PRES) ;
+    art. 6 (art. 413 : 65 %, 40 % local), 7 (art. 434 : 100 %), 8 (art. 439 : tous véhicules importés)'
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7853-du-02-octobre-2025.pdf
+  sha256: f46a7db5aa83f41955a6664cd395072e154c83e5fec997207be32328efd23f68
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 16
+  page_jo: 1272-1274
+  verifie_le: '2026-12-03'
+  note: Lu par OCR (ocr/senegal-2025-7853.txt) ; taux 65 %, 40 %, 100 % vérifiés visuellement (150 dpi). Deuxième entrée pour ce numéro.
+- jo_numero: 7873
+  jo_date: 2026-01-08
+  url: https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
+  texte_cite: Loi n° 2025-19 du 22 décembre 2025 portant LF 2026 — contrôle négatif (aucune
+    modification des taxes spécifiques, art. 1-26)
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7873-du-08-janvier-2026-numero-special.pdf
+  sha256: da84585837a1681072462bdeac515ad9d42d3c5279c86c39919c1a26e248d224
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 1
+  page_jo: 15-20
+  verifie_le: '2026-12-03'
+  note: 'Couche texte native illisible (polices non décodées) : pages 1-20 relues par tesseract
+    ad hoc dans /tmp (hors corpus, non indexé). Seule mesure de droits indirects : droit de sortie
+    sur la noix de cajou (art. 19). Deuxième entrée pour ce numéro.'
+- jo_numero: 7319
+  jo_date: 2020-05-16
+  url: https://www.vie-publique.sn/docs/139899c2-dd0d-432f-a277-25f463973a1b/JO-7319-du-16-mai-2020.pdf
+  texte_cite: Arrêté ministériel n° 8543 du 2 avril 2020 fixant les prix plafonds des hydrocarbures
+    — structures des prix (taxe spécifique 216 650 / 198 470 / 38 560 / 103 950 F par m3)
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7319-du-16-mai-2020.pdf
+  sha256: b9c35ec91ac68215b6b4c7ebb9cb33a2f603933490e7370ce018427dff0c96ac
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 4
+  page_jo: 1058, 1060-1063
+  verifie_le: '2026-12-03'
+  note: Texte natif.
+- jo_numero: 7883
+  jo_date: 2026-01-31
+  url: https://www.vie-publique.sn/docs/1bb9c40b-395e-4288-9503-049294075790/JO-7883-du-31-janvier-2026.pdf
+  texte_cite: Arrêté conjoint n° 043570 du 5 décembre 2025 fixant les prix plafonds des
+    hydrocarbures — structure des prix au 6 décembre 2025 (taxe spécifique 216 650 / 198 470 /
+    103 950 F par m3)
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7883-du-31-janvier-2026.pdf
+  sha256: 0df57c2d4d4436f921c136ef4c8eeef62bd6421defd3b1012117b4eb75054c9a
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 7
+  page_jo: 249, 255
+  verifie_le: '2026-12-03'
+  note: Couche texte bruitée (« 198.4?0 ») ; montants vérifiés visuellement sur l'image de la p. 255 (150 dpi).
+- jo_numero: null
+  jo_date: null
+  url: https://www.vie-publique.sn/docs/0b1db04e-2395-4af0-b26f-f1e2a425bcbc/loi-n-2018-12-portant-creation-d-un-regime-complementaire-de-pension-de-retraite-des-fonctionnaires-6377.pdf
+  texte_cite: 'Loi n° 2018-12 du 30 mars 2018 portant création d''un régime complémentaire de pension
+    de retraite des fonctionnaires civils et militaires : art. 1-10 (37 annuités 6 mois, 60 ans,
+    50 %/10 %, cotisation 6 % = 2,4 + 3,6, entrée en vigueur 1er juillet 2018)'
+  cite_par:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/reperes-socio-fiscaux-senegal/corpus/senegal/textes/vp-loi-2018-12-6377.pdf
+  sha256: 37640093643257b39c922c2c36826f038445ec52f3cc728fe8ba03dccd1b77c1
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 2
+  page_jo: null
+  verifie_le: '2026-12-03'
+  note: 'Texte promulgué (vie-publique.sn, doc. 6377, 4 p. scannées), pas le fascicule du JO (numéro
+    non identifié ; probablement le numéro spécial du 30 mars 2018 qui porte aussi la loi
+    n° 2018-10). OCR tesseract 200 dpi ; tous les chiffres vérifiés visuellement.'
