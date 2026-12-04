@@ -26,9 +26,10 @@ def test_catalogue_valide():
     series = charger_catalogue(RACINE / "catalog.yml")
     ids = {s.id for s in series}
     assert {"sn.pib_nominal", "sn.tofe", "sn.ipc"} <= ids
-    # toute série dont une source est EDEN a un tableau EDEN associé
+    # toute série dont une source est EDEN a un tableau EDEN associé, sauf les séries longues
+    # (famille pib_nominal_long), lues dans le miroir DBnomics et non dans EDEN en direct
     for s in series:
-        if any("EDEN" in src.nom for src in s.sources):
+        if s.famille != "pib_nominal_long" and any("EDEN" in src.nom for src in s.sources):
             assert s.id in pays.TABLEAUX_EDEN, s.id
 
 
