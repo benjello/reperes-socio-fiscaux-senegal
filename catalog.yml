@@ -7,6 +7,7 @@
   perimetre: Sénégal
   frequence: A
   base: "2014 (SCN 2008) ; 1999-2013 rétropolés ; 2023 semi-définitif"
+  famille: pib_nominal
   sources:
     - nom: ANSD — CN_Edition_1999_2023_vf.xlsx (édition déc. 2024)
       url: https://www.ansd.sn/sites/default/files/2024-12/CN_Edition_1999_2023_vf.xlsx
@@ -24,6 +25,7 @@
   perimetre: Sénégal
   frequence: A
   base: "2021 (SCN 2008) ; 2014-2020 rétropolés ; 2025 provisoire"
+  famille: pib_nominal
   sources:
     - nom: ANSD — Tableaux-publication_CN2025_provisoire_MAJ_1_22-09-2026.xlsx
       url: https://www.ansd.sn/sites/default/files/2026-09/Tableaux-publication_CN2025_provisoire_MAJ_1_22-09-2026.xlsx
@@ -34,14 +36,37 @@
       2014-2021, conforme à la note de rétropolation de l'ANSD (sept. 2026).
 
 - id: sn.pib_constant
-  titre: PIB et ses emplois à prix constant
-  unite: milliards FCFA (prix constants)
+  titre: PIB en volume (base 2014)
+  unite: milliards FCFA (prix de référence 2014)
   perimetre: Sénégal
   frequence: A
+  base: "2014"
+  famille: pib_volume
   sources:
-    - nom: BCEAO EDEN
+    - nom: ANSD — CN_Edition_1999_2023_vf.xlsx (édition déc. 2024), feuille « Edition », bloc « en volume (aux prix de référence de 2014) », ligne « =PRODUIT INTERIEUR BRUT »
+      url: https://www.ansd.sn/sites/default/files/2024-12/CN_Edition_1999_2023_vf.xlsx
+      consulte_le: 2026-12-03
+    - nom: BCEAO EDEN (tableau A_17, PIB à prix constants), non retenu
       url: https://edenpub.bceao.int/
       consulte_le: 2026-11-27
+  caveats:
+    - 'Instantané sn-pib-volume (1999-2023, 2023 semi-définitif), rafraîchi par scripts/ansd_pib.py (2026-12-04). Contrôle : volume 2014 = PIB nominal 2014 (9 775,0), comme il se doit à l''année de référence ; valeurs identiques à l''extraction indépendante sources-afrique-ouest/scripts/ansd_cn_series.py.'
+    - 'N''en tirer que des croissances en volume ; ne pas raccorder à la base 2021 (sn.pib_constant_base2021). Le PIB à prix constants d''EDEN (tableau 17) n''est pas aux prix de l''année de base et saute aux raccords de base : non retenu.'
+
+- id: sn.pib_constant_base2021
+  titre: PIB en volume (base 2021)
+  unite: milliards FCFA (prix de l'année précédente chaînés, référence 2021)
+  perimetre: Sénégal
+  frequence: A
+  base: "2021"
+  famille: pib_volume
+  sources:
+    - nom: ANSD — Tableaux-publication_CN2025_provisoire_MAJ_1_22-09-2026.xlsx, feuille « Ressources et emplois de B&S », bloc « en volume aux prix de l'année précédente chaînés », ligne B.1
+      url: https://www.ansd.sn/sites/default/files/2026-09/Tableaux-publication_CN2025_provisoire_MAJ_1_22-09-2026.xlsx
+      consulte_le: 2026-12-03
+  caveats:
+    - 'Instantané sn-pib-volume-base2021 (2014-2025 ; 2014-2020 rétropolés, 2025 provisoire), rafraîchi par scripts/ansd_pib.py (2026-12-04). Contrôle : volume 2021 = PIB nominal 2021 (17 315,8).'
+    - 'Volumes chaînés : non additifs (la somme des composantes ne vaut pas le PIB hors année de référence). Ne pas raccorder à la base 2014.'
 
 - id: sn.tofe
   titre: Tableau des opérations financières de l'État
@@ -54,6 +79,21 @@
       consulte_le: 2026-11-27
   caveats:
     - Recettes, dépenses et soldes ; capturé sur 2018-2022.
+    - 'Snapshots data/seriescache/sn-tofe-recettes.csv (KKKFP1001A0AP, recettes totales et dons) et
+      sn-recettes-fiscales.csv (KKKFP1004A0AP) : capture EDEN directe du 2026-11-27, postérieure au miroir
+      DBnomics (millésime 2025-03-19), qui donne pour 2022 des valeurs plus hautes (3 545,9 et 3 135,5
+      contre 3 469,0 et 3 058,7) ; 2015-2021 identiques. On garde la capture directe (plus récente).'
+    - 'Dépenses 2023 : le TOFE EDEN intègre l''audit de la Cour des comptes (février 2025) : solde 2023
+      de −2 301 Md, 12,3 % du PIB (la Cour : 2 291 Md, contre 4,9 % annoncés). La GFS du FMI garde les
+      chiffres d''avant l''audit (besoin de financement −912 Md). Dans le miroir DBnomics, plusieurs lignes
+      2023 recopient 2022 : n''utiliser le TOFE 2023 qu''en total (sources-afrique-ouest/docs/notes/fmi-acces.md).'
+    - '2024 révisé après l''audit : le rapport semestriel d''exécution de la surveillance multilatérale de
+      l''UEMOA (décembre 2025, p. 65, réalisations provisoires des CNPE) donne en % du PIB des dépenses
+      totales de 33,6, des dépenses courantes de 26,4, des recettes et dons de 20,1, un solde dons compris de
+      −13,4 et une dette de 119,0. Rapportés au PIB EDEN 2024 (base 2014), les niveaux EDEN donnent 29,8 /
+      20,1 / 18,7 / −11,1 : le TOFE 2024 du miroir EDEN (mars 2025) est antérieur à cette révision
+      (dépenses +13 %, déficit +21 %). Ne pas combiner ces ratios avec le PIB base 2021
+      (sources-afrique-ouest/docs/notes/uemoa-rsesm-2025.md).'
 
 - id: sn.ipc
   titre: Indice des prix à la consommation (IHPC harmonisé UEMOA, ensemble)
@@ -66,7 +106,7 @@
       url: https://api.db.nomics.world/v22/series/BCEAO/IHPC/KKKSR3017A0BP
       consulte_le: 2026-12-04
   caveats:
-    - 'Écart avec la Banque mondiale (FP.CPI.TOTL) sur 1995-2014 : hausse de 1,321 ici contre 1,387 (≈ 5 % de moins) ; concordance avant 1994 et après 2014. À citer dans la note de lecture (règle 9) ; choix de source à trancher (sources-afrique-ouest/docs/notes/backlog-stats.md).'
+    - 'Écart avec la Banque mondiale (FP.CPI.TOTL) sur 1995-2014 : hausse de 1,321 ici contre 1,387 (≈ 5 % de moins) ; concordance avant 1994 et après 2014. Décision (2026-12-04) : on garde la BCEAO (source de la zone), et l''écart est à citer dans la note de lecture de tout chapitre en monnaie constante qui couvre 1995-2014 (règle 9). Le FMI (IFS) reprend la Banque mondiale ; le WEO est entre les deux.'
     - 'CORRECTIF (2026-12-04) : la mention précédente « disponible depuis 1997 seulement » n''était
       pas vérifiée (aucune donnée en cache à l''époque) ; DBnomics sert une série continue 1971-2024.'
     - 'Série retenue 1971-2024 (54 points) ; un point isolé en 1967 (14,157) est écarté : aucune
@@ -75,3 +115,49 @@
       détaillée par DBnomics) : on ne raccorde rien nous-mêmes, on reprend la série déjà rebasée.'
     - 'edenpub.bceao.int renvoyait 404 le 2026-12-03 : accès par le miroir DBnomics.'
     - 'Snapshot : data/seriescache/sn-ipc.csv ; régénéré par sources-afrique-ouest/scripts/ihpc_bceao_extraire.py.'
+
+# Séries longues du PIB nominal (décision du 2026-12-04) : vision longue période seulement, jamais
+# raccordées à la série principale ni entre elles. Rafraîchies par sources-afrique-ouest/scripts/pib_long_extraire.py.
+
+- id: sn.pib_nominal_eden_long
+  titre: PIB nominal, série longue EDEN (segments de base juxtaposés)
+  unite: milliards FCFA
+  perimetre: Sénégal
+  frequence: A
+  base: "segments EDEN (voir la colonne base du cache)"
+  famille: pib_nominal_long
+  sources:
+    - nom: BCEAO EDEN via DBnomics (tableau A_3, série KKKSR1015A0BP, millésime 2025-03-19)
+      url: https://git.nomics.world/dbnomics-source-data/bceao-source-data/-/blob/933c2f8b/A_3_PIB_ET_SES_EMPLOIS_EN_VALEUR_NOMINALE.csv
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Snapshot data/seriescache/sn-pib-nominal-eden-long.csv. 1960-2024. Segments (colonne base) : 1960-1989 ancienne base non identifiée, non raccordée (saut 1989-1990 de +45 %, WDI/EDEN ≈ 1,48 en 1985) ; 1990-1998 segment révisé au millésime 2022-10-21, origine non documentée (écarts irréguliers de −6 % à +7 % avec WDI) ; 1999-2021 base 2014 = ANSD à l''unité ; 2022-2023 millésime antérieur à l''édition ANSD de déc. 2024 ; 2024 (20 365,6) estimation BCEAO non qualifiée.'
+    - 'Comporte des ruptures de base : n''en tirer ni croissance ni ratio à travers un changement de segment.'
+
+- id: sn.pib_nominal_wdi
+  titre: PIB nominal, série longue Banque mondiale (WDI)
+  unite: milliards FCFA
+  perimetre: Sénégal
+  frequence: A
+  base: "raccord Banque mondiale"
+  famille: pib_nominal_long
+  sources:
+    - nom: Banque mondiale, WDI NY.GDP.MKTP.CN (mise à jour 2026-11-11)
+      url: https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.MKTP.CN?format=json&per_page=100
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Snapshot data/seriescache/sn-pib-nominal-wdi.csv. 1960-2025, sans saut en 1990. 1999-2023 = ANSD base 2014 (sn.pib_nominal) ; avant 1999, proche de l''ancien segment EDEN 1990-1998 (base 1999 / SCN 93 probable) et rétropolé au-delà par la Banque mondiale (méthode de raccord non documentée). 2024-2025 : estimations, à ne pas prendre.'
+
+- id: sn.pib_nominal_weo
+  titre: PIB nominal, série longue FMI (WEO avril 2026)
+  unite: milliards FCFA
+  perimetre: Sénégal
+  frequence: A
+  base: "FMI WEO avril 2026"
+  famille: pib_nominal_long
+  sources:
+    - nom: FMI, World Economic Outlook avril 2026 (NGDP), API SDMX
+      url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO_2026_APR_VINTAGE/
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Snapshot data/seriescache/sn-pib-nominal-weo.csv. 1980-2024 (prévisions exclues). 1999-2023 = ANSD base 2014 ; avant 1999, rétropolation FMI (1990 : 1 927 contre 2 139 dans EDEN et 2 012 dans WDI).'

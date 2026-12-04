@@ -89,13 +89,14 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "de102f25d893cceb73fa8d6e9a471f2017eff531",
-   "figures": 1,
-   "n_cellules": 80,
+   "empreinte": "998035abab59d6b85cea772c3311081a1502b982",
+   "figures": 2,
+   "n_cellules": 415,
    "titres": [
     "Table des matières",
     "Annexe A — Annexe — Les comptes nationaux",
     "A.1 Les bases successives",
+    "A.1.1 Vision longue période : trois séries non raccordées",
     "A.2 Les dispositifs replacés par catégorie",
     "A.3 Recettes totales de l’État rapportées au PIB",
     "Limites des séries",

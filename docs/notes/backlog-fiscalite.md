@@ -92,3 +92,10 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
 - **Comptes des APU** disponibles en base 2014 (2014-2022) : impôts, cotisations et prestations
   des administrations publiques au sens SCN (famille « comptabilité nationale », distincte du TOFE)
   — `sources-afrique-ouest/corpus/senegal/ansd/cn-secteurs-institutionnels-sn.csv`.
+- **PIB en volume — FAIT (2026-12-04, non commité)** : `scripts/ansd_pib.py` écrit aussi
+  `sn-pib-volume` (base 2014, 1999-2023, prix de 2014) et `sn-pib-volume-base2021` (2014-2025,
+  chaîné, réf. 2021) ; catalogue : `sn.pib_constant` (ANSD au lieu d'EDEN tableau 17, sans snapshot
+  jusqu'ici) et `sn.pib_constant_base2021`, familles `pib_volume` et `pib_nominal` déclarées. Contrôle :
+  volume = nominal à l'année de référence. Reports : aucune page ne les affiche encore (croissance
+  réelle par base dans l'annexe comptes nationaux ?) ; `pays.TABLEAUX_EDEN["sn.pib_constant"] = "17"`
+  ne correspond plus à la source retenue ; non versés : emplois, secteurs institutionnels, APU base 2014.

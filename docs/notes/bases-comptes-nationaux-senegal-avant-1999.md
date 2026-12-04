@@ -99,3 +99,28 @@ Source : INSEE Méthodes n° 125, session 3.
 - **BCEAO / AFRISTAT** : notes de comptabilité nationale régionales des années 1990 pouvant dater le
   passage SCN68 → SCN93 au Sénégal.
 ```
+
+## 5. Confrontation EDEN (BCEAO) / Banque mondiale — 2026-12-04
+
+PIB nominal (Md FCFA) : EDEN via DBnomics (`BCEAO`, tableau 3, code `KKKSR1015A0BP`), millésimes
+2021-11-04 (« ancien ») et 2025-03-19 (« nouveau »), contre WDI `NY.GDP.MKTP.CN` (API Banque mondiale).
+Détail et scripts : `sources-afrique-ouest/docs/notes/backlog-stats.md`.
+
+| Année | EDEN ancien | EDEN nouveau | WDI |
+|---|---|---|---|
+| 1985 | 1 158 | 1 158 | 1 716 |
+| 1989 | 1 476 | 1 476 | 2 031 |
+| 1990 | 1 987 | 2 139 | 2 012 |
+| 1995 | 3 122 | 3 010 | 3 158 |
+| 1998 | 3 791 | 3 810 | 3 838 |
+| 1999 | 4 065 | 4 058 | 4 058 |
+
+- **1960-1989 dans EDEN** : un niveau inférieur d'environ un tiers à celui de la Banque mondiale
+  (rapport WDI/EDEN de 1,48 en 1985, de 1,63 en 1960), puis un saut de +45 % entre 1989 et 1990. On lit donc une
+  **ancienne base non raccordée** (base 1987 ou antérieure, SCN 1968 ?), alors que la Banque mondiale
+  rétropole sans rupture. **[À QUALIFIER]** : ne pas enchaîner ce segment à la suite.
+- **1990-1998** : la Banque mondiale est proche de l'**ancien** segment EDEN (1990 : 2 012 contre 1 987),
+  sans doute la série base 1999 / SCN 93 de 1980-2014 (Senegal Data Portal, encore derrière Cloudflare
+  le 2026-12-04, non ouvert). Le segment révisé en 2022 (base 2014) s'en écarte de façon irrégulière
+  (−6 % en 1990, +7 % en 1994) : rétropolation BCEAO ou ANSD de méthode inconnue.
+- **1999** : les trois sources concordent (base 2014 de l'ANSD).
