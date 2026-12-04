@@ -1,0 +1,37 @@
+{
+ "_annexe_comptes_nation.qmd": {
+  "data/seriescache/sn-pib-nominal-base2021.csv": "278cfd2903152f618e0d8a042a59af411e245074",
+  "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c",
+  "data/seriescache/sn-tofe-recettes.csv": "2c172685287c7cca61f6c371914ad7bfce83b612",
+  "dispositifs/pib.yml": "86cb6e2ac52597f9664a77f9ec6010e3a1ae219b",
+  "plan-macro.yml": "c86d95ce478489e00c160ef86e23f49924dcc592"
+ },
+ "_annexe_pib.qmd": {
+  "data/seriescache/sn-pib-nominal-base2021.csv": "278cfd2903152f618e0d8a042a59af411e245074",
+  "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c"
+ },
+ "_droits_accises.qmd": {
+  "dispositifs/droits-accises.yml": "9c8e530764c2b06216ee0b1fe1c561d57cc8fa34"
+ },
+ "_droits_enregistrement.qmd": {
+  "dispositifs/droits-enregistrement.yml": "46524572c623d8584482a5cdc762b694ca2d3a5a"
+ },
+ "_impot_revenu.qmd": {
+  "data/instantanes.yml": "39964351788c342b0198b2484d362db2263305f2",
+  "dispositifs/impot-revenu.yml": "d1cefcff1b0683faa3999aaa473cc416d293d25f"
+ },
+ "_impot_societes.qmd": {
+  "dispositifs/impot-societes.yml": "9613a701e82a6a442cf41ca132762cf91c7e9d97"
+ },
+ "_impots_indirects.qmd": {
+  "data/instantanes.yml": "39964351788c342b0198b2484d362db2263305f2",
+  "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c",
+  "data/seriescache/sn-recettes-fiscales.csv": "b22f237e8a72b8817e617fbc09f8aa6db56b2185",
+  "data/seriescache/sn-tofe-recettes.csv": "2c172685287c7cca61f6c371914ad7bfce83b612",
+  "dispositifs/droits-douane.yml": "e1b618bd4e2b8bf2a4934681f22352a5791be90f",
+  "dispositifs/tva.yml": "a19901e0c7eff2d226b8404be8430c6b3ec20557"
+ },
+ "_taxe_fonciere.qmd": {
+  "dispositifs/taxe-fonciere.yml": "baec0399fcb6b182d13a20e5b763b8ecdd65a6ae"
+ }
+}

@@ -1,6 +1,9 @@
 # Dispositif « impôt sur le revenu » du Sénégal — étapes datées et textes.
 # Validé par socle.dispositif ; alimente la chronologie ET la base législative de la page IR.
 # Dates = années de revenu. statut : verifie | annonce | a_reconstituer.
+# Les J.O. n° 6706, 7800, 7835 et 7853 sont des scans : lus par OCR et vérifiés à l'œil
+# (docs/notes/depouillement-ir-tva-2020-2026.md). Les champs `jo` ne portent que la référence.
+# Plan du chapitre : docs/notes/fiscalite-impot-revenu-plan.md.
 
 id: impot-revenu
 titre: Impôt sur le revenu des personnes physiques
@@ -39,15 +42,34 @@ etapes:
       - titre: Loi n° 2004-12 du 6 février 2004 modifiant le CGI
 
   - periode: revenus 2013
-    nature: "Refonte du CGI : barème progressif à 6 tranches (0 % à 40 %)"
+    nature: >
+      Refonte du CGI : barème progressif à 6 tranches (0 % jusqu'à 630 000 FCFA, puis 20, 30,
+      35, 37 % et 40 % au-delà de 13 500 000) ; réduction pour charges de famille par nombre de
+      parts (art. 174), l'impôt ne pouvant excéder 40 % du revenu imposable. Selon l'art. 718,
+      le titre Ier du livre I (impôts sur le revenu) s'applique aux « revenus acquis, perçus ou
+      réalisés au 31 décembre 2012 », et l'impôt sur les traitements et salaires aux salaires
+      versés à compter du 1er janvier 2013 (lecture « revenus 2012 » ou « revenus 2013 » à
+      trancher ; le repère retient les revenus 2013).
     date_effet: "2013-01-01"
     rupture: true
     statut: verifie
     textes:
       - loi: Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts
-        article: art. 173
-        jo: J.O. n° 6706 du 31-12-2012
+        article: exposé des motifs ; art. 47-55 (champ et revenu net global), 164-172 (salaires, pensions, abattements), 173 (barème), 174 (charges de famille, plafond 40 %) et 718 (application)
+        jo: J.O. n° 6706 du 31-12-2012, p. 1448, 1462-1464, 1482-1485 et 1602
         url: https://www.dgid.sn/loi-reglement
+
+  - periode: revenus 2018
+    nature: >
+      Ajustement de l'assiette : les lots de la Loterie nationale sénégalaise et des autres loteries
+      autorisées ne sont pas pris en compte pour la détermination du revenu net global (art. 54-III
+      ajouté au CGI). Barème inchangé.
+    date_effet: "2018-01-01"
+    statut: verifie
+    textes:
+      - titre: Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI
+        article: art. 20 (CGI art. 54-III)
+        jo: J.O. n° 7082 du 30-03-2018, p. 341
 
   - periode: revenus 2020 (mesure temporaire COVID-19)
     nature: >
@@ -63,9 +85,12 @@ etapes:
       - titre: Ordonnance n° 002-2020 du 23 avril 2020 relative aux mesures fiscales en soutien aux entreprises (COVID-19)
         article: art. 1er (CGI art. 185 bis, 634 bis, 634 ter, 706 bis)
         jo: J.O. n° 7305 du 25-04-2020, p. 891-892
+      - titre: Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour l'année 2021
+        article: art. 37 (CGI art. 171, étalement des revenus exceptionnels)
+        jo: J.O. n° 7383 du 24-12-2020, p. 2173
       - titre: Loi n° 2025-02 du 06 janvier 2025 portant loi de finances pour l'année 2025
         article: art. 18 (abrogation de l'art. 185 bis) et 21 (abrogation de l'art. 634 ter)
-        jo: J.O. n° 7800 du 13-01-2025, p. 35 (scan, lu par OCR et vérifié visuellement)
+        jo: J.O. n° 7800 du 13-01-2025, p. 35
 
   - periode: revenus 2022
     nature: >
@@ -90,6 +115,8 @@ etapes:
       source libératoire de 10 % sur les prestations médicales et paramédicales versées par
       les établissements de soins privés (art. 212 ter, LF 2025). Un comité de coordination
       de la réforme du CGI est créé en juin 2025 (arrêté n° 021868, J.O. n° 7849, p. 1188).
+      Aucune loi de finances rectificative pour 2024 ni autre loi fiscale de 2024 dans le corpus
+      (fascicules 2024-2025 entièrement océrisés ; 8 numéros 2024 et 7857-7871 absents de la source).
     date_effet: "2023-01-01"
     statut: verifie
     textes:
@@ -101,13 +128,13 @@ etapes:
         jo: J.O. n° 7687 du 26-12-2023, p. 1504-1510 (art. 39 p. 1509)
       - titre: Loi n° 2025-02 du 06 janvier 2025 portant loi de finances pour l'année 2025
         article: art. 18 à 38 (CGI), dont art. 30 (art. 212 ter)
-        jo: J.O. n° 7800 du 13-01-2025, p. 35-38 (scan, lu par OCR et vérifié visuellement)
+        jo: J.O. n° 7800 du 13-01-2025, p. 35-38
       - titre: Loi n° 2025-10 du 08 juillet 2025 portant loi de finances rectificative pour 2025
         article: titre II, art. 41-43 (aucune disposition fiscale)
-        jo: J.O. n° 7835 du 10-07-2025, p. 796 (scan, lu par OCR et vérifié visuellement)
+        jo: J.O. n° 7835 du 10-07-2025, p. 796
       - titre: Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI
         article: art. 1er à 9 (jeux de hasard, transferts d'argent, alcools, tabacs, timbre)
-        jo: J.O. n° 7853 du 02-10-2025, p. 1272-1274 (scan, lu par OCR et vérifié visuellement)
+        jo: J.O. n° 7853 du 02-10-2025, p. 1272-1274
       - titre: Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour l'année 2026
         article: titre II, art. 19 à 26 (aucune modification du CGI)
         jo: J.O. n° 7873 du 08-01-2026, p. 19-20

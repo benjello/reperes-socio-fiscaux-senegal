@@ -1,0 +1,52 @@
+# Déclaration des instantanés OpenFisca à capturer pour les pages fiscalité (volet A, voir
+# ../socle-socio-fiscal/docs/conventions/rejeux-incrementaux.md).
+#
+# Régénération (hors rendu, seulement quand le modèle openfisca-senegal change) :
+#   uv run --with-editable ../openfisca-senegal socle-instantanes \
+#       --module openfisca_senegal:CountryTaxBenefitSystem \
+#       --demandes data/instantanes_demandes.yml --sortie data/instantanes.yml
+
+ir_bareme_2026:
+  type: bareme
+  chemin: prelevements_obligatoires.impots_directs.bareme_impot_progressif
+  date: "2026-01-01"
+
+ir_baremes_histoire:
+  type: baremes
+  chemin: prelevements_obligatoires.impots_directs.bareme_impot_progressif
+  dates: {"revenus 2013": "2013-01-01", "revenus 2022": "2022-01-01"}
+
+tva_taux_normal:
+  type: valeur
+  chemin: prelevements_obligatoires.impots_indirects.tva.taux_normal
+  date: "2023-01-01"
+
+tva_taux_reduit:
+  type: valeur
+  chemin: prelevements_obligatoires.impots_indirects.tva.taux_reduit
+  date: "2023-01-01"
+
+dd_exonere:
+  type: valeur
+  chemin: prelevements_obligatoires.impots_indirects.droits_douane.exonere
+  date: "2023-01-01"
+
+dd_equipements:
+  type: valeur
+  chemin: prelevements_obligatoires.impots_indirects.droits_douane.equipements
+  date: "2023-01-01"
+
+dd_consommation_intermediaire:
+  type: valeur
+  chemin: prelevements_obligatoires.impots_indirects.droits_douane.consommation_intermediaire
+  date: "2023-01-01"
+
+dd_consommation_finale:
+  type: valeur
+  chemin: prelevements_obligatoires.impots_indirects.droits_douane.consommation_finale
+  date: "2023-01-01"
+
+dd_biens_specifiques:
+  type: valeur
+  chemin: prelevements_obligatoires.impots_indirects.droits_douane.biens_specifiques
+  date: "2023-01-01"

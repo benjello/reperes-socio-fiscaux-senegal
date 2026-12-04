@@ -47,12 +47,15 @@ etapes:
   - periode: base 2021 (SCN 2008)
     nature: >
       2e rebasing (25 novembre 2025) : le niveau du PIB est relevé de +13,5 %
-      (PIB 2021 = 17 316 Md FCFA, contre 15 261 en base 2014), rétropolation 2014-2020.
+      (PIB 2021 = 17 316 Md FCFA, contre 15 261 en base 2014), rétropolation 2014-2020 ;
+      relevé de +16,7 % en moyenne sur 2014-2021, davantage en début de période (+20,5 % en 2014).
     date_effet: "2025-11-25"
     rupture: true
     statut: verifie
     textes:
       - titre: ANSD — comptes nationaux base 2021
         url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
+      - titre: ANSD — Comptes nationaux rétropolés de 2014 à 2020 selon l'année de base 2021, note d'analyse (sept. 2026), p. 9
+        url: https://www.ansd.sn/sites/default/files/2026-09/Note_Analyse_Retropolation_MAJ-1_26-09-2026.pdf
       - titre: APS — rebasing des comptes nationaux (25 nov. 2025)
         url: https://aps.sn/le-rebasing-des-comptes-nationaux-du-senegal-a-entraine-une-modification-des-agregats-macroeconomiques-selon-lansd/

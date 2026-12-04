@@ -6,17 +6,18 @@ Les principaux impôts indirects du Sénégal sont la **taxe sur la valeur ajout
 ```{python}
 #| echo: false
 import sys; sys.path.insert(0, ".")
-from openfisca_senegal import CountryTaxBenefitSystem
-from socle import openfisca_params as ofp
+from socle import instantanes
 from socle import dispositif
 from socle.quarto import racine
 from IPython.display import Markdown
 
-tbs = CountryTaxBenefitSystem()
-D = "2023-01-01"
-P = "prelevements_obligatoires.impots_indirects"
-tva_normal = ofp.valeur(tbs, f"{P}.tva.taux_normal", D)
-tva_reduit = ofp.valeur(tbs, f"{P}.tva.taux_reduit", D)
+# Valeurs figées (volet A, instantanés OpenFisca) : pas d'import du modèle au rendu.
+# Régénération : uv run --with-editable ../openfisca-senegal socle-instantanes --module \
+#   openfisca_senegal:CountryTaxBenefitSystem --demandes data/instantanes_demandes.yml \
+#   --sortie data/instantanes.yml
+_inst = instantanes.lire(racine() / "data" / "instantanes.yml")
+tva_normal = instantanes.valeur(_inst, "tva_taux_normal")
+tva_reduit = instantanes.valeur(_inst, "tva_taux_reduit")
 R = racine() / "dispositifs"
 ```
 
@@ -92,21 +93,21 @@ for a in sorted(set(rf) & set(pibn)):
     r = rec.get(a)
     part_rec = f"{100.0 * v / r:.1f} %" if r not in (None, 0) else "—"
     ans.append(int(a)); parts_pib.append(part_pib)
-    corps.append(f"| {a} | {v:,.1f} | {part_rec} | {part_pib:.1f} % |".replace(",", " "))
+    corps.append(f"| {a} | {v:,.1f} | {part_rec} | {part_pib:.1f} % |".replace(",", " ").replace(".", ","))
 table = "\n".join(corps) + "\n\n: Rendement des recettes fiscales, part dans les recettes et le PIB {#tbl-rendement-fiscal}\n"
 
 fig = quarto.figure_serie(ans, parts_pib, xlabel="Année",
                           ylabel="Recettes fiscales (% du PIB)") if ans else None
 sources = ("- Recettes fiscales : BCEAO EDEN, TOFE du Sénégal, ligne « Recettes fiscales » [@bceaoeden].\n"
            "- Recettes totales et dons : BCEAO EDEN, TOFE du Sénégal [@bceaoeden].\n"
-           "- PIB nominal : BCEAO EDEN / ANSD, comptes nationaux base 2014 [@bceaoeden ; @ansd2018prcn].")
+           "- PIB nominal : ANSD, comptes nationaux base 2014 [@ansd2024cn].")
 Markdown(quarto.figure_tabs(
     fig, table, slug="rendement-fiscal",
     caption="Rendement des recettes fiscales du Sénégal (% du PIB, base 2014)",
     sources_md=sources,
-    note_lecture=("Ratios calculés pour les seules années couvertes par les deux séries "
-                  "(2018-2022). « Impôts directs » et « commerce extérieur » restent à reconstituer "
-                  "(lignes vides dans le TOFE EDEN)."),
+    note_lecture=(f"Ratios calculés pour les seules années couvertes par les deux séries "
+                  f"({ans[0]}-{ans[-1]}). « Impôts directs » et « commerce extérieur » "
+                  "restent à reconstituer (lignes vides dans le TOFE EDEN)."),
 ))
 ```
 
@@ -121,7 +122,7 @@ Les importations hors zone CEDEAO supportent un droit de douane selon le
 
 ```{python}
 #| output: asis
-dd = {k: ofp.valeur(tbs, f"{P}.droits_douane.{k}", D) for k in
+dd = {k: instantanes.valeur(_inst, f"dd_{k}") for k in
       ["exonere", "equipements", "consommation_intermediaire", "consommation_finale", "biens_specifiques"]}
 libelles = {
     "exonere": "Biens sociaux essentiels (médicaments, livres)",

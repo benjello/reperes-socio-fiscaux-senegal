@@ -13,6 +13,7 @@ titre: Retraites — IPRES (salariés) et Fonds national de retraite (fonctionna
 etapes:
   # ------------------------------------------------------------------ IPRES (salariés)
   - periode: 1958 - 1975 (IPRAO, puis IPRES et régime des cadres)
+    regime: salariés du secteur privé
     nature: >
       Régime conventionnel de retraite de l'IPRAO (27 mars 1958, AOF) ; mise en place du régime
       de retraite complémentaire des cadres en 1973 ; loi n° 75-50 du 3 avril 1975 relative aux
@@ -27,6 +28,7 @@ etapes:
       - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale ; décret n° 75-455 du 24 avril 1975 (JO non localisés)
 
   - periode: 1975 - janvier 2015 (âge de 55 ans)
+    regime: salariés du secteur privé
     nature: >
       Âge d'admission à la retraite de 55 ans (attesté a contrario par l'exposé des motifs de la
       loi n° 2020-15 : « relèvement de l'âge d'admission à la retraite de cinquante-cinq (55) à
@@ -39,6 +41,7 @@ etapes:
         jo: J.O. n° 7328 du 10-06-2020, p. 1219
 
   - periode: à partir de février 2015 (âge de 60 ans)
+    regime: salariés du secteur privé
     nature: >
       Relèvement de l'âge de la retraite de 55 à 60 ans (« intervenu en 2015 », JO 7328 ;
       « février 2015 », portail national). Texte du relèvement (décret ou délibération) non
@@ -62,6 +65,7 @@ etapes:
         url: https://www.cleiss.fr/docs/regimes/regime_senegal.html
 
   - periode: à partir de janvier 2017 (délai de stage)
+    regime: salariés du secteur privé
     nature: >
       Délai de stage porté d'un an à 120 mois ou 1 000 points au régime général et à 60 mois ou
       500 points pour les employés de maison ; mensualisation des pensions (portail national).
@@ -73,6 +77,7 @@ etapes:
         url: https://online.secusociale.sn
 
   - periode: 2020 (prolongation d'activité jusqu'à 65 ans)
+    regime: salariés du secteur privé
     nature: >
       Code du travail, art. L.69 nouveau : l'âge de la retraite est celui du régime national
       d'affiliation ; la relation de travail peut se poursuivre d'accord parties, ou pour des
@@ -86,6 +91,7 @@ etapes:
         url: https://www.vie-publique.sn/docs/39338d52-c935-4e9c-92ac-25c74b25883f/JO-7328-du-10-juin-2020.pdf
 
   - periode: depuis septembre 2026 (Code de la sécurité sociale)
+    regime: salariés du secteur privé
     nature: >
       Le Code de 2026 (abrogeant les lois 73-37 et 75-50) consacre deux régimes IPRES par
       répartition (art. 208) : régime général et régime complémentaire (salaires au-dessus du
@@ -114,6 +120,7 @@ etapes:
         url: https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf
 
   - periode: paramètres IPRES non reconstitués
+    regime: salariés du secteur privé
     nature: >
       Valeurs historiques du point (régime général et cadres), pension minimale (montant annoncé
       par la presse : 35 000 FCFA, non retenu), coefficients d'anticipation, décret fixant l'âge
@@ -125,6 +132,7 @@ etapes:
 
   # ------------------------------------------------------------------ FNR (fonctionnaires)
   - periode: depuis 1981 (régime de base du Code des pensions civiles et militaires)
+    regime: agents publics
     nature: >
       Loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite
       (régime de base à prestations définies, en répartition, géré par le FNR). Limites d'âge,
@@ -139,6 +147,7 @@ etapes:
         url: http://www.drh.finances.gouv.sn/textes/gpersonnels/loi200208.pdf
 
   - periode: depuis le 1er juillet 2018 (régime complémentaire des fonctionnaires)
+    regime: agents publics
     nature: >
       Régime complémentaire obligatoire par points, en répartition à cotisations définies, géré par
       le FNR : mêmes conditions d'ouverture que le régime de base ; 37 annuités et 6 mois au plus ;
@@ -162,6 +171,7 @@ etapes:
         url: https://www.vie-publique.sn/docs/575be79a-6e08-4834-9629-b00bf052bec3/JO-7372-du-07-novembre-2020.pdf
 
   - periode: 2020-2023 (modifications du Code des pensions)
+    regime: agents publics
     nature: >
       Limite d'âge portée à 65 ans pour les médecins, pharmaciens, chirurgiens-dentistes et
       docteurs vétérinaires fonctionnaires (loi n° 2020-22, art. 12 complété) ; commission ad hoc

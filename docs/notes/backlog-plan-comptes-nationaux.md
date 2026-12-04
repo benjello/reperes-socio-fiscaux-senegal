@@ -18,11 +18,20 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
   la ligne « Recettes fiscales » (KKKFP1004A0AP) pour un ratio fiscal pur.
 - **Cotisations et prestations** : aucun dispositif de catégorie `cotisation`/`prestation` n'est
   encore rattaché ; à ajouter quand les dispositifs correspondants entreront au catalogue.
-- **Changement de base 2021 (nov. 2025)** : le PIB en cache est en base 2014 ; prévoir une série
-  PIB base 2021 et distinguer les ratios par base (ne pas raccorder à travers un rebasing).
+- ~~**Changement de base 2021 (nov. 2025)**~~ FAIT 2026-12-03 : séries `sn-pib-nominal` (base 2014,
+  1999-2023) et `sn-pib-nominal-base2021` (2014-2025) depuis l'ANSD ; ratio recettes/PIB affiché
+  par base. `socle.plan` (`serie_pib`) ne connaît encore qu'une série de PIB : le rendre multi-base.
 
 ## Notes d'environnement
 
 - `socle.plan` n'est pas dans la version du socle épinglée par `uv.lock` (git) : build fait avec
   `uv pip install -e ../socle-socio-fiscal` + `uv run --no-sync`. À régénérer une fois le socle
   publié/épinglé à une révision contenant `socle.plan`.
+
+## Retiré de la page publiée (2026-12-04, garde-fou anti-jargon du socle)
+La section « Ce qui manque » de `site/fr/fiscalite/_annexe_comptes_nation.qmd` est devenue
+« Limites des séries » (constat factuel seul). Reports qu'elle portait :
+- reconstituer le rendement des impôts directs (IR) et du commerce extérieur (droits de douane),
+  lignes vides dans le TOFE EDEN 2018-2022 → annexes budgétaires, DGID/DGD ;
+- une fois ces catégories isolées, afficher `structure_recettes_md` (structure des recettes par
+  catégorie) et `ratios_prelevements_md` (prélèvements obligatoires stricto sensu).

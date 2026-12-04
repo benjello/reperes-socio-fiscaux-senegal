@@ -27,8 +27,9 @@ la prévision et de la statistique (DPS, avant l'ANSD) [@afristat2000] ; des est
 anciennes remontent aux années 1970 [@wb1973senegal].
 
 Le premier [rebasing](_glossaire.html#g-rebasing) (base 2014, système SCN 2008) a relevé le PIB de **+29,4 %**
-[@ansd2018prcn ; @africacheck2018pib] ; le second (base 2021, novembre 2025) de **+13,5 %**
-[@aps2025rebasing]. À chaque fois, les séries antérieures sont **rétropolées** pour prolonger la
+[@ansd2018prcn ; @africacheck2018pib] ; le second (base 2021, novembre 2025) de **+13,5 %** en 2021 et de
+**+16,7 %** en moyenne sur 2014-2021 [@aps2025rebasing ; @ansd2026retro, p. 9]. Les deux séries
+sont présentées côte à côte dans l'[annexe PIB](_annexe_pib.html). À chaque fois, les séries antérieures sont **rétropolées** pour prolonger la
 nouvelle base vers le passé [@ansd2018retro], mais un niveau de PIB ne vaut que **dans sa base**.
 
 ::: {.callout-important title="Séries segmentées par base"}
@@ -93,49 +94,53 @@ base = racine() / "data" / "seriescache"
 pib = {l["periode"]: _num(l["valeur"]) for l in cache.lire("sn-pib-nominal", base)}
 tofe = {l["periode"]: _num(l["valeur"]) for l in cache.lire("sn-tofe-recettes", base)}
 
+pib21 = {l["periode"]: _num(l["valeur"]) for l in cache.lire("sn-pib-nominal-base2021", base)}
+
 annees, ratios = [], []
-corps = ["| Année | Recettes totales et dons (Md FCFA) | PIB nominal (Md FCFA) | En % du PIB |",
-         "|---|---:|---:|---:|"]
+corps = ["| Année | Recettes totales et dons (Md FCFA) | PIB base 2014 (Md FCFA) | En % du PIB base 2014 | En % du PIB base 2021 |",
+         "|---|---:|---:|---:|---:|"]
 for a in sorted(set(pib) & set(tofe)):
     rp, pp = tofe[a], pib[a]
     if rp is None or pp in (None, 0):
         continue
     r = 100.0 * rp / pp
+    p21 = pib21.get(a)
+    r21 = f"{100.0 * rp / p21:.1f} %" if p21 else "—"
     annees.append(int(a)); ratios.append(r)
-    corps.append(f"| {a} | {rp:,.1f} | {pp:,.1f} | {r:.1f} % |".replace(",", " "))
-table = "\n".join(corps) + "\n\n: Recettes totales et dons de l'État en % du PIB {#tbl-recettes-pib}\n"
+    corps.append(f"| {a} | {rp:,.1f} | {pp:,.1f} | {r:.1f} % | {r21} |".replace(",", " ").replace(".", ","))
+table = "\n".join(corps) + "\n\n: Recettes totales et dons de l'État en % du PIB, dans chaque base {#tbl-recettes-pib}\n"
 
 fig = quarto.figure_serie(annees, ratios, xlabel="Année",
                           ylabel="Recettes totales et dons (% du PIB)") if annees else None
 sources = ("- Recettes : BCEAO EDEN, TOFE du Sénégal, ligne « Recettes totales et dons » [@bceaoeden].\n"
-           "- PIB nominal : BCEAO EDEN / ANSD, comptes nationaux base 2014 [@bceaoeden ; @ansd2018prcn].")
+           "- PIB nominal : ANSD, comptes nationaux en base 2014 [@ansd2024cn] et en base 2021 "
+           "[@ansd2026cn].")
+periode = f"{annees[0]}-{annees[-1]}" if annees else "—"
 Markdown(quarto.figure_tabs(
     fig, table, slug="recettes-pib",
-    caption="Recettes totales et dons de l'État en % du PIB (base PIB 2014)",
+    caption=f"Recettes totales et dons de l'État en % du PIB, {periode} (graphique : base 2014)",
     sources_md=sources,
-    note_lecture=("Ratio calculé uniquement pour les années couvertes par les deux séries "
-                  "(PIB 2018-2022). Inclut les dons : majorant du taux de pression fiscale."),
+    note_lecture=(f"Ratio calculé pour les seules années couvertes par les deux séries ({periode}), "
+                  "dans chaque base de PIB séparément. Inclut les dons : majorant du taux de "
+                  "pression fiscale."),
 ))
 ```
 
-::: {.callout-important title="Deux séries, une seule base de PIB"}
-Le PIB utilisé ici est en [base 2014](_glossaire.html#g-annee-de-base). Un ratio ne
-vaut qu'**à l'intérieur d'une base** : le [changement de base](_glossaire.html#g-rebasing)
-de novembre 2025 (base 2021) déplacera le dénominateur et donc le niveau du ratio.
+::: {.callout-important title="Un ratio par base de PIB"}
+Un ratio ne vaut qu'**à l'intérieur d'une [base](_glossaire.html#g-annee-de-base)** : le
+[changement de base](_glossaire.html#g-rebasing) de novembre 2025 relève le dénominateur et
+abaisse donc le ratio d'environ un septième. Les deux colonnes ne se raccordent pas.
 :::
 
-## Ce qui manque {.unnumbered}
-
-Deux briques complèteront cette vue macro, et sont portées au backlog du dépôt :
+## Limites des séries {.unnumbered}
 
 - **Rendement des impôts directs et du commerce extérieur** : les lignes fines « Impôts directs »
   (impôt sur le revenu) et « Impôts sur le commerce extérieur » (droits de douane) sont **vides**
-  dans le TOFE EDEN 2018-2022 — leur série de rendement reste **à reconstituer** à
-  partir d'une source qui les isole (annexes budgétaires, DGID/DGD). Seules les **recettes
-  fiscales** agrégées (rattachées à la TVA) sont aujourd'hui chiffrées.
-- **Structure complète des recettes** : dès que les catégories ci-dessus seront isolées, les vues
-  `structure_recettes_md` (structure des recettes par catégorie) et `ratios_prelevements_md`
-  (prélèvements obligatoires stricto sensu) pourront être affichées.
+  dans le TOFE EDEN 2018-2022 ; leur rendement ne peut pas être chiffré à partir de cette source,
+  qui ne les isole pas (il faudrait recourir aux annexes budgétaires ou aux statistiques DGID/DGD).
+  Seules les **recettes fiscales** agrégées (rattachées à la TVA) sont chiffrées ici.
+- **Structure des recettes** : faute de ces catégories, ni la structure des recettes par catégorie
+  ni le taux de prélèvements obligatoires stricto sensu ne sont présentés.
 
 ## Base législative {.unnumbered}
 

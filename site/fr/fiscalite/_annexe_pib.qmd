@@ -1,6 +1,10 @@
 # Annexe — Le produit intérieur brut {#sec-pib}
 
-Le PIB nominal du Sénégal, tel que diffusé par la base EDEN de la BCEAO [@bceaoeden]. La série ci-dessous est celle publiée à la date de consultation indiquée en source.
+Le PIB nominal du Sénégal est établi par l'Agence nationale de la statistique et de la démographie
+(ANSD). Il est présenté ici **dans chacune de ses deux bases récentes**, telles que publiées par
+l'ANSD à la date de consultation indiquée en source : la base 2014, de 1999 à 2023
+[@ansd2024cn], et la base 2021, de 2014 à 2025 [@ansd2026cn]. Les deux séries ne sont pas
+raccordées.
 
 ```{python}
 #| echo: false
@@ -10,27 +14,56 @@ from socle import cache, quarto
 from socle.quarto import racine
 from IPython.display import Markdown
 
-lignes = cache.lire("sn-pib-nominal", racine() / "data" / "seriescache")
-annees = [int(x["periode"]) for x in lignes]
-valeurs = [float(x["valeur"].replace(",", ".")) for x in lignes]
+dossier = racine() / "data" / "seriescache"
 
-fig = quarto.figure_serie(annees, valeurs, xlabel="Année",
-                          ylabel="PIB nominal (milliards FCFA)")
+def _serie(serie_id):
+    lignes = cache.lire(serie_id, dossier)
+    return ([int(x["periode"]) for x in lignes],
+            [float(x["valeur"].replace(",", ".")) for x in lignes])
 
+a14, v14 = _serie("sn-pib-nominal")
+fig = quarto.figure_serie(a14, v14, xlabel="Année", ylabel="PIB nominal (milliards FCFA)")
 table = "| Année | PIB nominal (Md FCFA) |\n|---|---|\n" + "\n".join(
-    f"| {a} | {v:,.0f} |".replace(",", " ") for a, v in zip(annees, valeurs))
-sources = ("- BCEAO EDEN, comptes nationaux (base 2014).\n"
-           "- Changements de base : voir l'[annexe comptes nationaux](_annexe_comptes_nation.html).")
+    f"| {a}{' *' if a == 2023 else ''} | {v:,.0f} |".replace(",", " ") for a, v in zip(a14, v14))
 Markdown(quarto.figure_tabs(
     fig, table, slug="pib-nominal",
-    caption="PIB nominal du Sénégal (base 2014), en milliards de FCFA",
-    sources_md=sources,
-    note_lecture="Série EDEN capturée puis mise en cache ; exprimée en base 2014.",
+    caption=f"PIB nominal du Sénégal en base 2014, {a14[0]}-{a14[-1]}, en milliards de FCFA",
+    sources_md=("- ANSD, comptes nationaux 1999-2023, édition de décembre 2024 [@ansd2024cn] ; "
+                "1999-2013 rétropolés [@ansd2018retro].\n"
+                "- Mêmes valeurs que la base EDEN de la BCEAO sur 2018-2022 [@bceaoeden]."),
+    note_lecture="Base 2014. * 2023 : comptes semi-définitifs.",
 ))
 ```
 
-::: {.callout-note title="Série exprimée en base 2014"}
-Cette série est en **base 2014**. Les [changements de base](_glossaire.html#g-rebasing) (rebasing) et leurs effets
-sont documentés dans l'annexe comptes nationaux. Une série de PIB ne doit pas être raccordée à
-travers un changement de base : la base pertinente accompagne la série au catalogue.
+```{python}
+#| echo: false
+#| output: asis
+a21, v21 = _serie("sn-pib-nominal-base2021")
+fig = quarto.figure_serie(a21, v21, xlabel="Année", ylabel="PIB nominal (milliards FCFA)")
+b14 = dict(zip(a14, v14))
+corps = ["| Année | PIB base 2021 (Md FCFA) | PIB base 2014 (Md FCFA) | Révision |", "|---|---:|---:|---:|"]
+for a, v in zip(a21, v21):
+    marque = " (r)" if a < 2021 else (" (p)" if a == 2025 else "")
+    if a in b14:
+        corps.append(f"| {a}{marque} | {v:,.0f} | {b14[a]:,.0f} | {100 * (v / b14[a] - 1):+.1f} % |"
+                     .replace(",", " ").replace(".", ","))
+    else:
+        corps.append(f"| {a}{marque} | {v:,.0f} | — | — |".replace(",", " "))
+Markdown(quarto.figure_tabs(
+    fig, "\n".join(corps), slug="pib-nominal-base2021",
+    caption=f"PIB nominal du Sénégal en base 2021, {a21[0]}-{a21[-1]}, en milliards de FCFA",
+    sources_md=("- ANSD, comptes nationaux base 2021, tableaux de publication de septembre 2026 "
+                "[@ansd2026cn].\n"
+                "- Rétropolation 2014-2020 et ampleur des révisions : [@ansd2026retro, p. 9]."),
+    note_lecture=("Base 2021. (r) rétropolé ; (p) provisoire. La colonne « Révision » compare deux "
+                  "mesures de la même année dans deux bases ; elle ne constitue pas un raccord."),
+))
+```
+
+::: {.callout-note title="Deux bases, deux séries"}
+Le passage à la base 2021 relève le niveau du PIB de **+13,5 % en 2021** et de **+16,7 % en
+moyenne sur 2014-2021**, davantage en début de période [@ansd2026retro, p. 9]. Les
+[changements de base](_glossaire.html#g-rebasing) et leurs effets sont documentés dans l'annexe
+comptes nationaux. Une série de PIB ne doit pas être raccordée à travers un changement de base :
+tout ratio au PIB se lit à l'intérieur d'une base.
 :::

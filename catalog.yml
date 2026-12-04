@@ -2,18 +2,36 @@
 # Chaque série pointe vers sa source (registre) et porte ses réserves.
 
 - id: sn.pib_nominal
-  titre: PIB et ses emplois en valeur nominale
+  titre: PIB nominal (base 2014)
   unite: milliards FCFA
   perimetre: Sénégal
   frequence: A
-  base: SCN (base récente ; segmentation par base dans EDEN)
+  base: "2014 (SCN 2008) ; 1999-2013 rétropolés ; 2023 semi-définitif"
   sources:
-    - nom: BCEAO EDEN
+    - nom: ANSD — CN_Edition_1999_2023_vf.xlsx (édition déc. 2024)
+      url: https://www.ansd.sn/sites/default/files/2024-12/CN_Edition_1999_2023_vf.xlsx
+      consulte_le: 2026-12-03
+    - nom: BCEAO EDEN (mêmes valeurs 2018-2022, à ± 0,05 Md près)
       url: https://edenpub.bceao.int/
       consulte_le: 2026-11-27
   caveats:
-    - EDEN volatile ; capturé de façon fiable sur 2018-2022.
-    - Comptes nationaux segmentés par base ; une requête large ne rend qu'une base.
+    - Instantané sn-pib-nominal, rafraîchi par scripts/ansd_pib.py.
+    - Ne pas raccorder à la base 2021 (sn.pib_nominal_base2021).
+
+- id: sn.pib_nominal_base2021
+  titre: PIB nominal (base 2021)
+  unite: milliards FCFA
+  perimetre: Sénégal
+  frequence: A
+  base: "2021 (SCN 2008) ; 2014-2020 rétropolés ; 2025 provisoire"
+  sources:
+    - nom: ANSD — Tableaux-publication_CN2025_provisoire_MAJ_1_22-09-2026.xlsx
+      url: https://www.ansd.sn/sites/default/files/2026-09/Tableaux-publication_CN2025_provisoire_MAJ_1_22-09-2026.xlsx
+      consulte_le: 2026-12-03
+  caveats:
+    - Instantané sn-pib-nominal-base2021, rafraîchi par scripts/ansd_pib.py.
+    - Révision par rapport à la base 2014 de +13,5 % (2021) à +20,5 % (2014), +16,7 % en moyenne
+      2014-2021, conforme à la note de rétropolation de l'ANSD (sept. 2026).
 
 - id: sn.pib_constant
   titre: PIB et ses emplois à prix constant

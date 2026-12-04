@@ -1,9 +1,9 @@
-# Figure-data — généré le 2026-12-01
+# Figure-data — généré le 2026-12-04
 # séries : ir-bareme-evolution
 # sources (citation) : 
 # fiches : 
 # méthode/hypothèses : 
-# note : Évolution du barème de l'impôt sur le revenu : taux marginal et taux moyen, états des revenus 2013 et 2022, Sénégal
+# note : Barème de l'impôt sur le revenu : taux marginal et taux moyen, états des revenus 2013 et 2022, Sénégal
 Barème,Tranche (FCFA),Seuil (FCFA),Taux (%)
 revenus 2013,de 0 à 630 000 FCFA,0.0,0.0
 revenus 2013,de 630 000 à 1 500 000 FCFA,630000.0,20.0

@@ -38,8 +38,20 @@ citations:
   - site/fr/fiscalite/_quotient_familial.qmd:7,65
   - site/fr/fiscalite/references.json:17
   fichier_local: /home/benjello/projets/jo-senegal/2012/JO-6706-du-31-decembre-2012.pdf
-  statut_corpus: scan_sans_texte
-  statut: scan_sans_texte
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 41
+  page_jo: 1485 (art. 173-174, pdf 41) ; 1525 (art. 369, pdf 82)
+  pages_ir_complementaires: 1445-1448 (exposé des motifs), 1462-1464 (art. 47-60), 1475-1476
+    (art. 130-137, CGU), 1482-1487 (art. 164-183), 1602-1603 (art. 718-721)
+  verifie_le: '2026-12-03'
+  note: "Scan sans couche texte, océrisé (socle-corpus ocr, statut indexe_ocr, texte dans
+    ~/projets/jo-senegal/ocr/senegal-2012-6706.txt). Barème art. 173 (0/20/30/35/37/40 %), table
+    de l'art. 174 (plafond 40 %) et art. 369 (18 %, réduit 10 %) vérifiés à l'œil sur l'image des
+    pages pdf 41 et 82. Pages complémentaires de l'IR (pages_ir_complementaires) lues le 2026-12-04
+    sur la couche OCR seulement (exposé des motifs p. 1448 confirmé par OCR de l'image pdf 4) :
+    vérification à l'œil à faire, notamment art. 52 (seuil lu « 639.000 »). Le CGI ne fixe pas de date d'effet générale pour la TVA (art. 718 = livre I
+    titre 1 ; art. 719 = art. 529-530 au 1er juillet 2013 ; p. 1602-1603)."
 - jo_numero: 7533
   jo_date: 2022-05-27
   url: https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
@@ -138,9 +150,11 @@ citations:
   fichier_local: /home/benjello/projets/jo-senegal/2023/JO-7626-du-12-mai-2023.pdf
   statut_corpus: verifie
   statut: verifie
-  page_constatee: 3
-  page_jo: '601'
+  page_constatee: 19
+  page_jo: 891-892
   verifie_le: '2026-12-03'
+  note: 'Corrigé le 2026-12-03 (page_constatee 3 / page_jo 601 erronés) : sommaire p. 1 renvoie
+    à la p. 891 ; ordonnance p. 891-892 (pdf 19-20), couche texte native.'
 - jo_numero: 7687
   jo_date: 2023-12-26
   url: https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
@@ -163,7 +177,7 @@ citations:
   cite_par:
   - dispositifs/impot-revenu.yml:68,104
   fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7800-du-13-janvier-2025.pdf
-  statut_corpus: scan_sans_texte
+  statut_corpus: verifie
   statut: verifie
   page_constatee: 5
   page_jo: 35-38
@@ -178,7 +192,7 @@ citations:
   cite_par:
   - dispositifs/impot-revenu.yml:107
   fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7835-du-10-juillet-2025.pdf
-  statut_corpus: scan_sans_texte
+  statut_corpus: verifie
   statut: verifie
   page_constatee: 6
   page_jo: '796'
@@ -193,7 +207,7 @@ citations:
   - dispositifs/impot-revenu.yml:110
   - dispositifs/tva.yml:87
   fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7853-du-02-octobre-2025.pdf
-  statut_corpus: scan_sans_texte
+  statut_corpus: verifie
   statut: verifie
   page_constatee: 14
   page_jo: 1272-1274
@@ -216,6 +230,22 @@ citations:
   verifie_le: '2026-12-03'
   note: Couche texte d'OCR de mauvaise qualité (numéro de loi illisible dans l'index) ; pages pdf
     1, 5 et 6 vérifiées visuellement.
+# 2026-12-03 (soir) : OCR complet des 115 scans 2020-2026 injecté au FTS (statut indexe_ocr) ;
+# les fascicules 7800, 7835, 7853 sont désormais cherchables (statut_corpus passé à verifie).
+- jo_numero: 7717
+  jo_date: 2024-03-23
+  texte_cite: Arrêté ministériel n° 034269 du 08 novembre 2023 portant application des
+    dispositions de l'article 355 bis du CGI relatives à la TVA sur les prestations de services
+    numériques réalisées par les assujettis étrangers (art. 4 « Le taux applicable … est de 18 % »)
+  cite_par:
+  - dispositifs/tva.yml
+  fichier_local: /home/benjello/projets/jo-senegal/2024/JO-7717-du-23-mars-2024.pdf
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 3
+  page_jo: 399-402 (art. 4, taux de 18 %, p. 401)
+  verifie_le: '2026-12-03'
+  note: Scan océrisé (indexe_ocr) ; taux vérifié à l'œil sur l'image de la page pdf 3.
 
 # Mentions hors champ (pas des citations de chapitre) :
 # - JO n° 4691 du 10 mars 1979 : exemple de scan sans couche texte dans sources/registre.yml.
@@ -224,13 +254,15 @@ citations:
 - jo: Journal officiel de la République du Sénégal, n° 6706 du 31 décembre 2012
   texte: Loi n° 2012-31 portant Code général des impôts, art. 369 (TVA 18 %, taux réduit 10 % hébergement et restauration touristiques agréés)
   fascicule: senegal-2012-6706
-  page_constatee: 1525
+  page_constatee: 82
+  page_jo: '1525'
   statut: verifie
   note: scan lu par OCR ; article vérifié visuellement sur l'image de la page
 - jo: Journal officiel de la République du Sénégal, n° 7800 du 13 janvier 2025
   texte: Loi n° 2025-02 portant loi de finances pour 2025, art. 29-30 (art. 212 ter CGI, retenue à la source libératoire de 10 % sur les honoraires médicaux et paramédicaux)
   fascicule: senegal-2025-7800
-  page_constatee: 37
+  page_constatee: 7
+  page_jo: 36-37 (art. 29-30 p. 36 ; taux de 10 % p. 37)
   statut: verifie
   note: texte complet lu par OCR (repérage par sommaire puis OCR ciblé) ; taux vérifié visuellement sur l'image
 
@@ -532,6 +564,7 @@ citations:
     locative), art. 61 (impôts directs applicables au 1er janvier 2018)'
   cite_par:
   - dispositifs/taxe-fonciere.yml
+  - dispositifs/impot-revenu.yml (art. 20, art. 54-III du CGI, p. 341)
   fichier_local: /home/benjello/projets/reperes-socio-fiscaux-senegal/corpus/senegal/textes/vp-loi-2018-10-11018.pdf
   sha256: 31f3aaa4499741272e34eba48b2a04f53cddea46df42d2b5761bedb2be27e2e0
   statut_corpus: a_telecharger

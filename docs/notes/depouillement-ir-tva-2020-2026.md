@@ -19,6 +19,9 @@ Méthode : `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md`.
 | 2025 | 4 | 55 (quasi toute l'année) | 7817, **7857-7871 (oct.-déc. 2025)** |
 | 2026 | 41 (couche texte d'OCR médiocre) | 10 (juin-juillet) | 7874, 7899, **7922-7938 (juil.-oct. 2026)** |
 
+*État initial. Depuis le soir du 2026-12-03, tous les « scans sans texte » 2020-2026 sont océrisés
+et indexés (`indexe_ocr`, 0 illisible) : voir la dernière section.*
+
 La loi de finances pour 2020 (loi n° 2019-17 du 20 décembre 2019) est publiée en 2019 :
 hors corpus local (le corpus saute de 2015 à 2020).
 
@@ -86,16 +89,17 @@ hors corpus local (le corpus saute de 2015 à 2020).
 
 ## Reports et lacunes (→ backlog)
 
-- **Taux réduit de TVA (10 %) et art. 369** : non vérifiables dans le corpus 2020-2026 ; OCR du
-  CGI 2012 (JO 6706, scan) nécessaire, avec vérification visuelle.
+> Mise à jour du 2026-12-03 (soir) : voir la section « OCR complet des 115 scans » en fin de
+> note ; les deux premiers reports historiques (taux réduit / art. 369, OCR complet 2024-2026)
+> sont **levés**.
+
+- ~~**Taux réduit de TVA (10 %) et art. 369**~~ : levé (JO 6706 océrisé, p. 1525 vérifiée).
 - **Date d'effet du barème 2022** : la loi 2022-19 n'en fixe pas pour les art. 173-174 ; le
   repère retient les revenus 2022 (`date_effet: 2022-01-01`) — à confirmer (circulaire DGID ?).
 - **Fascicules manquants** non téléchargés : 7857-7871 (oct.-déc. 2025) et 7922-7938
   (juil.-oct. 2026) — une loi fiscale de fin 2025 ou une LFR 2026 pourrait s'y trouver ;
   téléchargement soumis à l'accord humain.
-- **Scans 2024-2026** : seuls les sommaires (p. 1-2) ont été lus par OCR ; une loi publiée plus
-  loin qu'en page 2 du sommaire échapperait au sondage. OCR complet du corpus
-  (`socle-corpus ocr`) recommandé pour 2024-2026.
+- ~~**Scans 2024-2026** : seuls les sommaires lus~~ : levé (OCR complet des 115 scans, voir fin).
 - **LF 2020** (loi 2019-17) et **LFR 2020** hors ordonnance 07-2020 : corpus 2019 absent.
 - Non traités au-delà de ce qui est cité : les retenues sur revenus de capitaux mobiliers (taux
   réécrits dans le même art. 173 par la LFR 2022, p. 599) et le détail des exonérations de TVA
@@ -112,3 +116,82 @@ complet de 14 fascicules fiscaux. Confirmations : aucun changement du barème (a
 taux de TVA (art. 369) dans les fascicules 2023-2024 ; la LF 2025 (JO 7800) institue l'art.
 212 ter (retenue libératoire de 10 % sur les honoraires médicaux, p. 37 — taux vérifié à l'œil).
 Art. 369 du CGI 2012 (JO 6706, p. 1525) désormais lu sur le texte : 18 %, réduit 10 %.
+
+## OCR complet des 115 scans 2020-2026 et relecture (2026-12-03, soir)
+
+**OCR.** Au point de départ, 20 fascicules seulement étaient océrisés en entier (`indexe_ocr`) ;
+96 n'avaient que leur sommaire (`indexe_sommaire` : 38 en 2024, 48 en 2025, 10 en 2026). OCR complet
+de ces 96 (1 735 pages) par `uv run socle-corpus ocr --manifeste corpus.yml --liste <lot>` en
+6 lots parallèles (`OMP_THREAD_LIMIT=1`, ~45 min), textes dans `~/projets/jo-senegal/ocr/`,
+**aucun PDF modifié**. Résultat : **0 illisible** ; tous les scans 2020-2026 sont `indexe_ocr`
+(2020 : 1, 2023 : 4, 2024 : 45, 2025 : 55, 2026 : 10 ; plus le CGI 2012, n° 6706). Seule page
+quasi vide par fascicule : la dernière (4e de couverture). Reste `scan_sans_texte` hors périmètre :
+n° 6828 (2015).
+
+**Requêtes FTS sur 2024-2026 océrisés** : `"loi de finances"`, `"rectificative"`, `"code général
+des impôts"`, `"taxe sur la valeur ajoutée"`, `"impôt sur le revenu"`, `"article 173"`,
+`"article 369"`, `"taux réduit"`, `NEAR(tva 10, 8)`, `"décret d avance"`, et relevé de toutes les
+« Loi n° 2023/2024/2025-NN » (titres de sommaire).
+
+| Constat | Source vérifiée |
+|---|---|
+| **LF 2024** : loi n° 2023-18 du 15-12-2023, sans art. 173-174 ni taux de TVA — confirmé | JO 7687 du 26-12-2023, p. 1504-1510 |
+| **LFR 2024** : **aucune** dans le corpus. Lois 2024 relevées : 2024-02 à 2024-11 (OFNAC, patrimoine, amnistie 2024-09, action de l'État en mer, pension des députés…), aucune fiscale | sommaires JO 7701, 7705, 7709, 7712, 7716, 7728 |
+| **LF 2025** : loi n° 2025-02 du 06-01-2025 — art. 29-30 (art. 212 ter, p. 36), retenue libératoire de **10 %** (p. 37) — confirmé ; ni art. 173-174 ni art. 369 | JO 7800 du 13-01-2025 |
+| **LFR 2025** : loi n° 2025-10 du 08-07-2025, sans disposition fiscale — confirmé | JO 7835, p. 791-796 |
+| Loi n° 2025-17 (CGI : jeux, transferts, alcools, tabacs, timbre) et 2025-18 (téléphones/TVA) — confirmé | JO 7853 du 02-10-2025, p. 1272-1274 |
+| **Nouveau** : arrêté n° 034269 du 08-11-2023 (application de l'art. 355 bis, TVA des services numériques des assujettis étrangers), art. 4 : « Le taux applicable au montant des prestations est de **18 %** » (vérifié à l'œil) | JO 7717 du 23-03-2024, p. 399-402 (taux p. 401, pdf 3) |
+| Textes d'application latéraux (non repris dans les lignées) : arrêté n° 001013 du 15-01-2024 (prélèvement de conformité fiscale, art. 220 bis) ; arrêtés art. 31 ter (déclaration pays par pays, n° 0001697 du 22-01-2024) et 31 quater (n° 001320 du 21-01-2025) ; arrêté n° 036360 rendant exécutoire le rôle d'IR 2023 | JO 7696 p. 120, 7698 p. 145, 7733, 7807, 7703 |
+| « Taux réduit » de TVA / TVA à 10 % : **aucune occurrence** 2020-2026 (corpus désormais entièrement cherchable) | FTS |
+
+**TVA à 10 % (JO 6706, CGI 2012).** Art. 369, p. 1525 (pdf 82), vérifié à l'œil : « Le taux de
+la TVA est fixé à 18 %. Ce taux est réduit à 10 % pour les prestations d'hébergement et de
+restauration fournies par les établissements d'hébergement touristique agréés. » **Date d'effet** :
+le CGI n'en fixe pas pour la TVA — l'art. 718 (p. 1602) vise le titre Ier du livre I (impôts sur le
+revenu), l'art. 719 (p. 1603) les art. 529-530 (1er juillet 2013), l'art. 720 abroge la loi 92-40 ;
+le 1er janvier 2013 est donc une convention (code promulgué et publié le 31-12-2012).
+
+**IR 2013 (JO 6706).** Art. 173 p. 1485 (pdf 41) vérifié à l'œil : 0 % jusqu'à 630 000, 20 %,
+30 %, 35 %, 37 %, 40 % au-delà de 13 500 001 ; art. 174 : réduction par parts (1 à 5 parts, 0 % à
+45 %, minimum 100 000 à 800 000, maximum 300 000 à 3 180 000) et plafond de **40 %** du revenu
+imposable. **Point à trancher** : l'art. 718 rend le titre Ier du livre I applicable « aux revenus
+acquis, perçus ou réalisés au 31 décembre 2012 » et la retenue sur salaires aux salaires versés à
+compter du 1er janvier 2013 ; le nouveau barème pourrait donc valoir dès les **revenus 2012**
+(impôt de 2013), alors que le repère retient « revenus 2013 ». Non modifié, signalé dans
+`impot-revenu.yml`.
+
+**Corrections apportées.**
+- `sources/citations-jo.yml` : n° 6706 passé de `scan_sans_texte` à `verifie` (p. 1485 et 1525) ;
+  n° 7305 : page erronée (pdf 3 / p. 601) corrigée en pdf 19 / **p. 891-892** ; 7800, 7835, 7853
+  `statut_corpus` → `verifie` ; entrées du bas : pages pdf/JO distinguées (6706 : pdf 82 = p. 1525 ;
+  7800 : pdf 7 = p. 37) ; ajout du n° 7717. (`socle-corpus verifier` **non lancé** sur ce fichier.)
+- `dispositifs/tva.yml` : étape 2013 (champ exact du taux réduit, date d'effet conventionnelle,
+  antériorité non vérifiée) ; étape « depuis 2023 » + arrêté 034269 (18 %) ; étape 2020-2026
+  (absence du 10 % après OCR complet).
+- `dispositifs/impot-revenu.yml` : étape 2013 détaillée (barème, plafond 40 %, art. 718, p. 1485
+  et 1602) ; étape 2023-2026 : aucune LFR 2024.
+- `site/fr/fiscalite/_impot_revenu.qmd` : la tranche à 43 % était dite « propre aux revenus 2022 » ;
+  elle s'applique **à compter** des revenus 2022 (inchangée jusqu'aux revenus 2026).
+- Rendu : cache `_freeze` de `_impots_indirects` purgé (la chronologie lit `tva.yml`, que le gel
+  ne suit pas), `socle-assembler` avec le modèle (`--with-editable ../openfisca-senegal`), golden
+  recapturé (2 empreintes changées : `_impot_revenu`, `_impots_indirects`), `socle-recette` OK,
+  `pytest` 4/4, `socle-deployer verifier --rendu` OK.
+
+**Reports et lacunes (suite).**
+- **Revenus 2012 ou 2013** pour l'entrée en vigueur du barème CGI 2012 (art. 718) : à trancher
+  (juriste / circulaire DGID), avec effet possible sur la frise du taux marginal supérieur.
+- **Antériorité du taux réduit de 10 %** (avant le CGI 2012 : modification de la loi 92-40 ?) et
+  **loi de 2001** (taux unique 18 %) : non vérifiées ; corpus 2001-2011 : seules 2005 et 2010 sont
+  inventoriées (un fascicule téléchargé chacune).
+- **Fascicules absents de la source** : 2024 (7692, 7699, 7702, 7720, 7734, 7735, 7759, 7769),
+  2025 (7817, 7857-7871), 2026 (7874, 7899, 7922-7938) — une LFR 2024 ou une loi fiscale de fin 2025
+  pourrait s'y trouver ; recherche hors vie-publique.sn (DGID, Assemblée nationale) à faire.
+- **Couche texte native de 2026** (41 fascicules) de mauvaise qualité : non réocérisée (le socle
+  n'océrise que `scan_sans_texte`/`indexe_sommaire`) ; une recherche FTS 2026 peut manquer des textes.
+- **Améliorations socle souhaitables** (non faites, socle non modifié) : (1) `socle-corpus ocr`
+  séquentiel et sans `flush` des impressions — une option `--jobs N` (tesseract avec
+  `OMP_THREAD_LIMIT=1`) diviserait le temps par ~6 ; (2) option pour réocériser des fascicules
+  `indexe` à couche texte médiocre ; (3) `socle-corpus verifier` qui préserve les commentaires et
+  les champs manuels de `citations-jo.yml` ; (4) le gel Quarto (`freeze: auto`) ne suit pas les YAML
+  de `dispositifs/` lus par les chapitres : changer un dispositif sans toucher au qmd laisse le site
+  périmé — prévoir une invalidation (empreinte des YAML lus) dans `socle-assembler`.

@@ -45,6 +45,8 @@ Inventaire des citations : `sources/citations-jo.yml`. Corpus : `~/projets/jo-se
 
 ## Reports
 
-- Vérification manuelle de la loi 2012-31 dans le scan JO 6706 (pas de couche texte ; OCR ?).
+- ~~Vérification manuelle de la loi 2012-31 dans le scan JO 6706~~ : faite le 2026-12-03 (OCR
+  `indexe_ocr`, art. 173-174 p. 1485 et art. 369 p. 1525 vérifiés à l'œil). Tous les scans 2020-2026
+  sont océrisés (`indexe_ocr`) ; voir `depouillement-ir-tva-2020-2026.md`.
 - Loi 92-40 : trouver une autre source (JO 5476 introuvable en ligne ; DGID ? version consolidée ?).
 - Sondage des autres années au fil des besoins de citation (pas de moissonnage massif).

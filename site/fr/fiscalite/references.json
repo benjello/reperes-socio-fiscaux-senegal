@@ -3,7 +3,7 @@
     {
       "id": "cgi2012",
       "type": "legislation",
-      "title": "Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (art. 173-178)",
+      "title": "Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts",
       "issued": {
         "date-parts": [
           [
@@ -14,8 +14,8 @@
         ]
       },
       "jurisdiction": "Sénégal",
-      "note": "J.O. n° 6706. Quotient familial et réduction pour charge de famille : art. 174-178.",
-      "URL": "https://www.dgid.sn/loi-reglement"
+      "note": "J.O. n° 6706 du 31 décembre 2012 (numéro spécial), pp. 1445-1603.",
+      "URL": "https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf"
     },
     {
       "id": "diouf2005",
@@ -271,6 +271,265 @@
       ],
       "title": "Base de données économiques et financières (EDEN) — Comptes nationaux",
       "URL": "https://edenpub.bceao.int/"
+    },
+    {
+      "id": "ansd2024cn",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "ANSD"
+        }
+      ],
+      "title": "Comptes nationaux du Sénégal 1999-2023 (base 2014) — tableaux de l'édition",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            12
+          ]
+        ]
+      },
+      "publisher": "Agence nationale de la statistique et de la démographie",
+      "URL": "https://www.ansd.sn/sites/default/files/2024-12/CN_Edition_1999_2023_vf.xlsx",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ansd2026cn",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "ANSD"
+        }
+      ],
+      "title": "Comptes nationaux du Sénégal, base 2021 : tableaux de publication 2014-2025 (2025 provisoire)",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            22
+          ]
+        ]
+      },
+      "publisher": "Agence nationale de la statistique et de la démographie",
+      "URL": "https://www.ansd.sn/sites/default/files/2026-09/Tableaux-publication_CN2025_provisoire_MAJ_1_22-09-2026.xlsx",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ansd2026retro",
+      "type": "report",
+      "author": [
+        {
+          "literal": "ANSD"
+        }
+      ],
+      "title": "Comptes nationaux rétropolés de 2014 à 2020 selon l'année de base 2021 — note d'analyse",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            26
+          ]
+        ]
+      },
+      "publisher": "Agence nationale de la statistique et de la démographie",
+      "URL": "https://www.ansd.sn/sites/default/files/2026-09/Note_Analyse_Retropolation_MAJ-1_26-09-2026.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "loi2018-10",
+      "type": "legislation",
+      "title": "Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            3,
+            30
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 7082 du 30 mars 2018.",
+      "URL": "https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf"
+    },
+    {
+      "id": "ord2020-002",
+      "type": "legislation",
+      "title": "Ordonnance n° 002-2020 du 23 avril 2020 relative aux mesures fiscales en soutien aux entreprises dans le cadre de la pandémie du COVID-19",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            4,
+            23
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 7305 du 25 avril 2020.",
+      "URL": "https://www.vie-publique.sn/docs/b41a7dc2-6736-4b6c-8d09-b70ea1751b2f/JO-7305-du-25-avril-2020.pdf"
+    },
+    {
+      "id": "lf2021",
+      "type": "legislation",
+      "title": "Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour l'année 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            12,
+            22
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 7383 du 24 décembre 2020.",
+      "URL": "https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf"
+    },
+    {
+      "id": "lfr2022",
+      "type": "legislation",
+      "title": "Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour l'année 2022",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            5,
+            27
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 7533 du 27 mai 2022.",
+      "URL": "https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf"
+    },
+    {
+      "id": "lf2023",
+      "type": "legislation",
+      "title": "Loi n° 2022-22 du 19 décembre 2022 portant loi de finances pour l'année 2023",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            19
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 7585 du 31 décembre 2022.",
+      "URL": "https://www.vie-publique.sn/docs/885f9b56-d4a2-46ce-a715-f598c17e0b29/JO-7585-du-31-decembre-2022.pdf"
+    },
+    {
+      "id": "lf2024",
+      "type": "legislation",
+      "title": "Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour l'année 2024",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            15
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 7687 du 26 décembre 2023.",
+      "URL": "https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf"
+    },
+    {
+      "id": "lf2025",
+      "type": "legislation",
+      "title": "Loi n° 2025-02 du 6 janvier 2025 portant loi de finances pour l'année 2025",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            6
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 7800 du 13 janvier 2025.",
+      "URL": "https://www.vie-publique.sn/docs/798a2d73-b3f3-4fd6-8967-8eb2e1a6262c/JO-7800-du-13-janvier-2025.pdf"
+    },
+    {
+      "id": "lfr2025",
+      "type": "legislation",
+      "title": "Loi n° 2025-10 du 8 juillet 2025 portant loi de finances rectificative pour l'année 2025",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            8
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 7835 du 10 juillet 2025.",
+      "URL": "https://www.vie-publique.sn/docs/692b00a7-9843-4f81-9985-429c9002de2d/JO-7835-du-10-juillet-2025.pdf"
+    },
+    {
+      "id": "loi2025-17",
+      "type": "legislation",
+      "title": "Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            27
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 7853 du 2 octobre 2025.",
+      "URL": "https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf"
+    },
+    {
+      "id": "lf2026",
+      "type": "legislation",
+      "title": "Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour l'année 2026",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            22
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 7873 du 8 janvier 2026.",
+      "URL": "https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf"
     }
   ]
 }

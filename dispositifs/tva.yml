@@ -22,7 +22,11 @@ etapes:
   - periode: depuis 2013
     nature: >
       Recodification dans le Code général des impôts : taux normal 18 %, taux réduit 10 %
-      (hébergement et restauration d'un établissement touristique agréé).
+      (prestations d'hébergement et de restauration fournies par les établissements
+      d'hébergement touristique agréés). Le CGI ne fixe pas de date d'effet propre à la TVA
+      (art. 718-719 visent l'impôt sur le revenu et les art. 529-530) : le 1er janvier 2013
+      est retenu par convention (code promulgué et publié le 31 décembre 2012). L'existence du
+      taux réduit avant 2013 n'est pas vérifiée.
     date_effet: "2013-01-01"
     rupture: true
     statut: verifie
@@ -31,7 +35,7 @@ etapes:
         article: art. 369 (« Le taux de la TVA est fixé à 18 %. Ce taux est réduit à 10 % pour les prestations d'hébergement et de restauration fournies par les établissements d'hébergement touristique agréés. »)
         jo: J.O. n° 6706 du 31-12-2012, p. 1525
         fascicule: senegal-2012-6706
-        note: Fascicule scanné lu par OCR ; article vérifié visuellement sur l'image de la page.
+        note: Fascicule scanné océrisé (indexe_ocr, page pdf 82) ; article vérifié visuellement sur l'image de la page.
         url: https://www.dgid.sn/loi-reglement
 
   - periode: octobre 2020 - juillet 2021 (mesure temporaire COVID-19)
@@ -54,7 +58,9 @@ etapes:
     nature: >
       Extension du champ : TVA sur les prestations de services numériques fournies à des
       particuliers par des fournisseurs étrangers, collectée par l'intermédiaire ou par le
-      fournisseur (art. 355 bis, créé par la LF 2023, réécrit par la LF 2024). Taux inchangés.
+      fournisseur (art. 355 bis, créé par la LF 2023, réécrit par la LF 2024). Taux inchangés :
+      l'arrêté d'application de novembre 2023 (publié en mars 2024) fixe le taux applicable
+      à ces prestations à 18 %.
     date_effet: "2023-01-01"
     statut: verifie
     textes:
@@ -64,6 +70,9 @@ etapes:
       - titre: Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour l'année 2024
         article: art. 34-35 (CGI art. 355 et 355 bis)
         jo: J.O. n° 7687 du 26-12-2023, p. 1508
+      - titre: Arrêté ministériel n° 034269 du 08 novembre 2023 portant application de l'article 355 bis du CGI (TVA sur les services numériques des assujettis étrangers)
+        article: art. 4 (« Le taux applicable au montant des prestations est de 18 % »)
+        jo: J.O. n° 7717 du 23-03-2024, p. 399-402 (taux p. 401 ; scan océrisé, vérifié visuellement)
 
   - periode: 2020-2026
     nature: >
@@ -74,7 +83,8 @@ etapes:
       les retouches portent sur les exonérations de l'art. 361, l'ajout d'un point f
       (livraisons de lait pasteurisé) à l'art. 380 (LF 2022), le recouvrement et
       l'assiette (téléphones recherchés en TVA à l'importation, loi n° 2025-18). Le taux
-      réduit de 10 % n'est cité par aucun fascicule 2020-2026 du corpus.
+      réduit de 10 % n'est cité par aucun fascicule 2020-2026 du corpus (recherche plein texte
+      après océrisation complète des scans 2020-2026) : il reste régi par l'art. 369 du CGI 2012.
     date_effet: "2020-01-01"
     statut: verifie
     textes:

@@ -89,23 +89,23 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "700a76ce952065baf76a86c10aa09ce3a21f5f62",
+   "empreinte": "de102f25d893cceb73fa8d6e9a471f2017eff531",
    "figures": 1,
-   "n_cellules": 54,
+   "n_cellules": 80,
    "titres": [
     "Table des matières",
     "Annexe A — Annexe — Les comptes nationaux",
     "A.1 Les bases successives",
     "A.2 Les dispositifs replacés par catégorie",
     "A.3 Recettes totales de l’État rapportées au PIB",
-    "Ce qui manque",
+    "Limites des séries",
     "Base législative"
    ]
   },
   "fr/fiscalite/_annexe_pib.html": {
-   "empreinte": "872e5f754df96fd11a91774dc152beedfdeddfb6",
-   "figures": 1,
-   "n_cellules": 12,
+   "empreinte": "3aebee483da483acf7b76200ccbfdb4f423b941d",
+   "figures": 2,
+   "n_cellules": 104,
    "titres": [
     "Annexe B — Annexe — Le produit intérieur brut"
    ]
@@ -162,21 +162,29 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "58958a8962684aef917a163dc3961b70d3b5c733",
+   "empreinte": "928ccd9d75761ce4f23ae3b0a1c39863f3c039f3",
    "figures": 2,
-   "n_cellules": 112,
+   "n_cellules": 398,
    "titres": [
     "Table des matières",
     "1 L’impôt sur le revenu",
-    "1.1 Avant l’indépendance : l’héritage colonial (AOF)",
-    "1.2 Le barème progressif",
-    "1.2.1 Le taux marginal supérieur dans le temps",
-    "1.2.2 Quelques montants",
-    "1.2.3 Continuités et ruptures du barème",
-    "1.3 Abattements sur les revenus",
-    "1.4 Quotient familial et réduction pour charge de famille",
-    "1.5 Le rendement",
-    "Base législative"
+    "1.1 En bref",
+    "1.2 La mise en place : de la capitation au Code de 1992",
+    "1.2.1 L’héritage colonial",
+    "1.2.2 Le Code général des impôts de 1992",
+    "1.3 Comment se calcule l’impôt",
+    "1.4 Les grandes réformes",
+    "1.4.1 Revenus 2013 : un impôt unique et allégé",
+    "1.4.2 Revenus 2022 : une tranche à 43 % pour les plus hauts revenus",
+    "1.5 L’état du droit au 1 er janvier 2026",
+    "1.6 Les dispositifs secondaires",
+    "1.6.1 La retenue à la source sur les salaires et les pensions",
+    "1.6.2 Les revenus de capitaux mobiliers",
+    "1.6.3 La contribution globale unique",
+    "1.6.4 Les impositions particulières",
+    "1.7 Le rendement",
+    "Base législative",
+    "Notations"
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
@@ -191,7 +199,7 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "0bbbc3fb78135c7ce9c3001f1e8068debadf82df",
+   "empreinte": "e6c3926d64309aa5558dbc9c4abf27e4b576d0e2",
    "figures": 1,
    "n_cellules": 75,
    "titres": [

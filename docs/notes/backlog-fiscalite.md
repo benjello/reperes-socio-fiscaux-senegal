@@ -1,0 +1,94 @@
+# Backlog — fiscalité (IR, TVA) et compta nationale
+
+Ouvert le 2026-12-03. Détail du dépouillement : `depouillement-ir-tva-2020-2026.md`.
+
+## Fait (2026-12-03, non commité)
+
+- OCR complet des 115 scans 2020-2026 (1 735 pages, `indexe_ocr`, aucun PDF touché).
+- Lignées IR et TVA reprises sur source : CGI 2012 (JO 6706, art. 173-174 p. 1485, art. 369
+  p. 1525 : TVA 18 % / 10 % pour l'hébergement-restauration touristique agréé) ; LF 2024, LF 2025,
+  LFR 2025, loi 2025-17 confirmées sans effet sur le barème IR ni sur les taux de TVA ; arrêté
+  034269 du 08-11-2023 (JO 7717, p. 401 : TVA 18 % sur les services numériques étrangers).
+- `citations-jo.yml` corrigé (JO 7305 : p. 891-892) ; `_impot_revenu.qmd` : la tranche à 43 %
+  s'applique *à compter* des revenus 2022 ; golden régénéré.
+
+## Chapitre pilote « L'impôt sur le revenu » (2026-12-04, non commité)
+
+Réécrit selon `socle-socio-fiscal/docs/conventions/rediger-un-chapitre.md` ; plan :
+`fiscalite-impot-revenu-plan.md`. Fait : `_impot_revenu.qmd` (en bref, mise en place, calcul en
+7 étapes et formule, réformes 2013 et 2022 avec registre replié à colonne « Portée », état du droit
+au 1er janvier 2026, dispositifs secondaires, rendement, notations) ; 10 clés ajoutées à
+`fiscalite/references.json` (lf2021, lfr2022, lf2023-lf2026, lfr2025, loi2018-10, loi2025-17,
+ord2020-002) ; clé `cgi2012` rendue générique (titre, J.O., URL) dans les trois `references.json`
+qui la portent ; `impot-revenu.yml` (étape 2018, LF 2021 art. 37, mentions d'OCR sorties des champs
+`jo`) ; `citations-jo.yml` (pages IR complémentaires du n° 6706, n° 7082) ; golden recapturé (seul
+`_impot_revenu` change), recette OK, pytest 4/4.
+
+Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
+
+- **Blocs repliables inactifs au Sénégal** : le site n'inclut pas l'asset `infobulles.html` du socle
+  (script qui transforme `div.chronologie-repliable` en `<details>`) ; les quatre blocs s'affichent
+  dépliés. Correctif proposé : copier l'asset dans chaque volume et l'ajouter à
+  `include_after_body` de `structure-fr.yml` (plus `infobulles.scss` au thème), ou le faire
+  engendrer par `socle-structurer` (besoin socle).
+- **Vérification à l'œil** (pages relues sur OCR seulement, outil d'image indisponible) : JO 6706,
+  art. 47-55 (p. 1462-1464), 131-137 (p. 1475-1476), 164-172 (p. 1482-1485), 180-183, exposé des
+  motifs p. 1445-1448 ; JO 7800 p. 36-37 (déjà vérifié par le dépouillement du 2026-12-03).
+- **Seuil d'exonération de l'art. 52** (OCR « 639.000 », probablement 630 000) : non publié.
+- `RECHERCHE ir-art718` : revenus 2012 ou 2013 pour le barème du CGI 2012 (circulaire DGID). Le
+  chapitre l'écrit comme réserve sourcée, sans trancher.
+- `RECHERCHE ir-date-2022` : date d'effet du barème de la LFR 2022 (circulaire DGID).
+- `RECHERCHE ir-2014-2019` : dépouillement IR des LF 2014-2020 et de la loi 2015-06 (art. 164,
+  168, 173, 174) — corpus JO 2015-2019 lacunaire ; seule la loi 2018-10 est relue (art. 9, 20).
+- `RECHERCHE ir-aof-cedulaires` : textes de l'IR colonial (JO de l'AOF, ANS séries S et T, thèse
+  A. Touré 1991, *Annuaire du Sénégal*) et régime 1960-1992 ; transposition à l'AOF du modèle
+  cédulaire + surtaxe (phrase retirée du chapitre faute de source). Piste : lien éventuel entre
+  capitation et « impôt du minimum fiscal » (à ne pas affirmer sans source).
+- **Code de 1992** : JO 5476 inaccessible ; exposé des motifs, barème initial 1992-1997, seuils
+  intermédiaires du barème de 1998 (art. 112), taux du droit proportionnel (art. 111), objet de la
+  loi 2004-12 (CGU « annoncée »).
+- **Contexte des réformes** : sources de l'époque pour 2012 (presse, FMI, débats) et exposé des
+  motifs / rapport de commission de la LFR 2022 (absent du JO).
+- **Séries** : seuils du barème et abattements en FCFA constants (IHPC `sn.ipc` catalogué, non
+  capturé) ; population couverte (rôles d'IR — arrêté n° 036360, JO 7703 —, DGID) ; rendement
+  budgétaire de l'IR (lois de règlement, annexes de recettes, DGID), puis ratio au PIB par base ;
+  série coloniale capitation / IR (Cogneau et al. 2018, annexe) ; montant de la subvention COVID
+  (art. 185 bis). La figure du taux marginal supérieur pourrait remonter à 1998 (droit progressif).
+- **CGU** : naissance (2004), tarif et évolution 2013-2026.
+- **Glossaire** (non modifié pour ne pas toucher les autres pages) : entrées utiles — retenue à la
+  source, revenu net global, contribution globale unique, taux marginal supérieur, droit
+  proportionnel.
+- **Style de citation** : `precis.csl` répète le titre complet de la loi à chaque appel ; une forme
+  abrégée après la première citation allégerait la lecture (socle).
+
+## Reports
+
+- **À trancher** : date d'effet du barème du CGI 2012 — l'art. 718 (JO 6706, p. 1602) vise « les
+  revenus acquis, perçus ou réalisés au 31 décembre 2012 » ; le repère dit revenus 2013 (réserve
+  écrite dans le chapitre, ancre `RECHERCHE ir-art718`).
+- **TVA** : taux réduit de 10 % avant 2013 et loi de 2001 du taux unique de 18 % non vérifiés ;
+  date d'effet TVA du CGI 2012 = convention (1er janvier 2013).
+- **Numéros absents de vie-publique.sn** (LFR 2024 ou loi fiscale fin 2025 possibles) :
+  2024 : 7692, 7699, 7702, 7720, 7734, 7735, 7759, 7769 ; 2025 : 7817, 7857-7871 ;
+  2026 : 7874, 7899, 7922-7938.
+- **Couche texte 2026 médiocre** (41 fascicules non réocérisés) : la recherche sur 2026 peut
+  manquer des textes — réocériser quand le socle le permettra.
+- **PIB base 2021 — FAIT (2026-12-03)** : `scripts/ansd_pib.py` écrit `sn-pib-nominal` (base 2014,
+  1999-2023, ANSD ; identique à EDEN sur 2018-2022) et `sn-pib-nominal-base2021` (2014-2025).
+  Annexe PIB à deux séries non raccordées (révision année par année), ratio recettes/PIB par base
+  (2015-2023) dans l'annexe comptes nationaux, catalogue et `pib.yml` (note ANSD de rétropolation)
+  à jour ; golden recapturé, recette et `socle-deployer verifier --manifeste structure-fr.yml --rendu` OK.
+  Reports : citations « ANSD 2026 » non désambiguïsées (2026a/b) par le style CSL ; ratios des
+  chapitres impôts (rendement fiscal) restent en base 2014 seulement ; fichiers non suivis
+  `site/_glossaire.qmd`, `site/_glossaire.infobulles.html`, `site/precis.csl` apparus au build
+  (artefacts à ignorer dans `.gitignore` ?) ; les classeurs ANSD vivent dans
+  `sources-afrique-ouest/corpus/` (non versionnés) : le script en dépend.
+- Socle (remonté au backlog du socle) : `--jobs` pour `socle-corpus ocr`, réocérisation des
+  couches médiocres, `_freeze` Quarto qui ne suit pas `dispositifs/*.yml` (purge manuelle de
+  `site/fr/fiscalite/_freeze/_impots_indirects`).
+- **PIB 2025 base 2021 (à surveiller, 2026-12-04)** : la page reprend 25 767 Md (classeur ANSD
+  MAJ 1 du 22-09-2026) ; la note d'analyse provisoire 2025 qui l'accompagne donne 24 794 Md
+  (mêmes taux de croissance). À trancher à la prochaine publication ANSD.
+- **Comptes des APU** disponibles en base 2014 (2014-2022) : impôts, cotisations et prestations
+  des administrations publiques au sens SCN (famille « comptabilité nationale », distincte du TOFE)
+  — `sources-afrique-ouest/corpus/senegal/ansd/cn-secteurs-institutionnels-sn.csv`.
