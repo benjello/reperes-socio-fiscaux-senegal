@@ -10,7 +10,7 @@ import argparse
 import csv
 import sys
 
-from socle.connecteurs import eden
+from socle_uemoa.connecteurs import eden
 
 from . import pays
 

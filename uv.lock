@@ -2570,6 +2570,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "socle-socio-fiscal" },
+    { name = "socle-uemoa" },
 ]
 
 [package.optional-dependencies]
@@ -2594,6 +2595,7 @@ requires-dist = [
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.5" },
     { name = "socle-socio-fiscal", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
+    { name = "socle-uemoa", git = "ssh://git@github.com/benjello/socle-uemoa.git?branch=main" },
     { name = "tabulate", marker = "extra == 'site'", specifier = ">=0.9" },
 ]
 provides-extras = ["dev", "site"]
@@ -2827,12 +2829,21 @@ wheels = [
 [[package]]
 name = "socle-socio-fiscal"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#2735b552a42eff7cd9adf9b971c40225e39f7858" }
+source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#020ed5588e2fdebac220cf28608ee0dffa9d06c3" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
     { name = "pypdf" },
     { name = "pyyaml" },
+]
+
+[[package]]
+name = "socle-uemoa"
+version = "0.1.0"
+source = { git = "ssh://git@github.com/benjello/socle-uemoa.git?branch=main#361164e85b5829c5b51076b7ca05550c4a304144" }
+dependencies = [
+    { name = "httpx" },
+    { name = "socle-socio-fiscal" },
 ]
 
 [[package]]
