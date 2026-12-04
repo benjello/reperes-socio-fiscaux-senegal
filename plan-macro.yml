@@ -7,7 +7,11 @@
 
 titre: Plan comptes nationaux — Sénégal
 pays: SN
-serie_pib: sn-pib-nominal
+# PIB nominal par base (ANSD) : les ratios sont calculés à l'intérieur d'une base, jamais raccordés.
+# Pas de base_pib : les vues rendent les deux bases, chacune avec sa base.
+series_pib:
+  2014: sn-pib-nominal
+  2021: sn-pib-nominal-base2021
 serie_tofe: sn-tofe-recettes
 
 rattachements:

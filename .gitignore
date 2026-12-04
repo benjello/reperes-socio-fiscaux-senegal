@@ -24,3 +24,6 @@ site/fr/*_files/
 site/figures/
 site/.figcache/
 site/fr/**/.figcache/
+
+# script des infobulles injecté par socle-assembler
+**/_socle_infobulles.html
