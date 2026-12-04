@@ -2,6 +2,9 @@
 
 from pathlib import Path
 
+import csv
+
+import socle.frise as frise
 from socle.registre import charger, filtrer
 from socle.serie import charger_catalogue
 
@@ -37,3 +40,15 @@ def test_cablage_eden():
     # la fonction existe et référence un idTab connu (pas d'appel réseau ici)
     assert callable(extraire_serie)
     assert pays.TABLEAUX_EDEN["sn.tofe"] == "2"
+
+
+def test_ipc_escalier_constants():
+    """L'IPC en cache (IHPC base 2014, BCEAO/DBnomics) déflate bien une figure en escalier."""
+    rows = list(csv.DictReader((RACINE / "data" / "seriescache" / "sn-ipc.csv").open()))
+    assert len(rows) >= 50  # 1971-2024
+    indice = {int(r["periode"]): float(r["valeur"]) for r in rows}
+    assert indice[2014] == 100.0  # année de base de l'IHPC harmonisé UEMOA
+    serie = {"x": [("2010-01-01", 100.0), ("2020-01-01", 150.0)]}
+    lignes, base = frise.constants_escalier(serie, ["x"], indice=indice)
+    assert base == max(indice)
+    assert len(lignes) > 0

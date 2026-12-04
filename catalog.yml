@@ -56,13 +56,22 @@
     - Recettes, dépenses et soldes ; capturé sur 2018-2022.
 
 - id: sn.ipc
-  titre: Indice des prix à la consommation (IHPC harmonisé UEMOA)
-  unite: indice base 100
+  titre: Indice des prix à la consommation (IHPC harmonisé UEMOA, ensemble)
+  unite: indice base 100 en 2014
   perimetre: Sénégal
   frequence: A
+  base: "2014 (IHPC harmonisé UEMOA, en vigueur depuis le 1er janvier 2019, remplace la base 2008)"
   sources:
-    - nom: BCEAO EDEN
-      url: https://edenpub.bceao.int/
-      consulte_le: 2026-11-27
+    - nom: BCEAO, EDEN (tableau A_5, IHPC annuel), via DBnomics (BCEAO/IHPC, série KKKSR3017A0BP)
+      url: https://api.db.nomics.world/v22/series/BCEAO/IHPC/KKKSR3017A0BP
+      consulte_le: 2026-12-04
   caveats:
-    - IHPC harmonisé disponible depuis 1997 seulement.
+    - 'Écart avec la Banque mondiale (FP.CPI.TOTL) sur 1995-2014 : hausse de 1,321 ici contre 1,387 (≈ 5 % de moins) ; concordance avant 1994 et après 2014. À citer dans la note de lecture (règle 9) ; choix de source à trancher (sources-afrique-ouest/docs/notes/backlog-stats.md).'
+    - 'CORRECTIF (2026-12-04) : la mention précédente « disponible depuis 1997 seulement » n''était
+      pas vérifiée (aucune donnée en cache à l''époque) ; DBnomics sert une série continue 1971-2024.'
+    - 'Série retenue 1971-2024 (54 points) ; un point isolé en 1967 (14,157) est écarté : aucune
+      observation entre 1968 et 1970, incohérent avec le reste de la série.'
+    - 'Les valeurs antérieures à 2014 sont une rétropolation faite en amont (BCEAO/INS, méthode non
+      détaillée par DBnomics) : on ne raccorde rien nous-mêmes, on reprend la série déjà rebasée.'
+    - 'edenpub.bceao.int renvoyait 404 le 2026-12-03 : accès par le miroir DBnomics.'
+    - 'Snapshot : data/seriescache/sn-ipc.csv ; régénéré par sources-afrique-ouest/scripts/ihpc_bceao_extraire.py.'
