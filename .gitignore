@@ -33,3 +33,6 @@ site/fr/**/.figcache/
 /site/_glossaire.infobulles.html
 /site/precis.csl
 *.log
+
+# configuration pi générée par socle-agents (propre à la machine)
+.pi/settings.json
