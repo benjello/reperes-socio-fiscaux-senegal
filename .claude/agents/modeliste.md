@@ -65,7 +65,7 @@ variables/tests, CHANGELOG + version. JAMAIS de scripts d'outillage ni de dossie
 ni de README de travail — l'outillage est dans `socle.contribution`, les explications dans le corps
 de la PR. Voir `docs/conventions/modele-openfisca.md` § « Contribuer à un dépôt de modèle ».
 
-## Propre à ce dépôt (complète ce qui précède et prime en cas de conflit)
+## Propre à reperes-socio-fiscaux-senegal (complète ce qui précède et prime en cas de conflit)
 
 Modèle : `~/projets/openfisca-senegal` (il existe : la condition du générique est remplie).
 Chemins et commande de test : ceux de l'héritage `analyste-openfisca` de ce dépôt
