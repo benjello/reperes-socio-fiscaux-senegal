@@ -78,7 +78,8 @@ etapes:
       - titre: Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes), reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202
         url: https://www.dgid.sn
 
-  - periode: 2020-2021 (nouvelles taxes, cosmétiques)
+  - id: nouvelles-taxes-2020
+    periode: 2020-2021 (nouvelles taxes, cosmétiques)
     nature: >
       Cosmétiques : taux unique de 10 % (art. 442 réécrit ; le taux de 15 % des dépigmentants
       disparaît) par l'ordonnance n° 07-2020 (LFR 2020). LF 2021 : charcuteries ajoutées aux corps
@@ -86,7 +87,7 @@ etapes:
       et emballages plastiques non récupérables refondue (300 F/kg de sachets sans contenu ; 10 F,
       15 F ou 25 F par emballage selon la contenance, art. 444 bis-ter) ; création d'une taxe sur
       les produits textiles de 5 % (art. 444 quater-quinquies). LFR 2021 : taxe sur les bouillons
-      alimentaires de 15 % (art. 442 bis-quater). LF 2022 : exonérations (tissus destinés à la
+      alimentaires de 15 % (art. 442 bis à quater). LF 2022 : exonérations (tissus destinés à la
       confection, art. 444 quater ; corps gras destinés à la production, art. 430).
     date_effet: "2020-06-17"
     statut: verifie
@@ -100,7 +101,7 @@ etapes:
         jo: J.O. n° 7383 du 24-12-2020, p. 2174-2175
         url: https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf
       - titre: Loi n° 2021-29 du 5 juillet 2021 portant loi de finances rectificative pour 2021
-        article: art. 46-50 (chapitres renumérotés ; art. 442 bis-quater)
+        article: art. 46-48 (chapitres renumérotés), 49-50 (art. 442 bis à quater)
         jo: J.O. n° 7437 du 09-07-2021, p. 855-856
         url: https://www.vie-publique.sn/docs/95431a9f-9d54-4950-8d99-3528589654e4/JO-7437-du-09-juillet-2021.pdf
       - titre: Loi n° 2021-42 du 20 décembre 2021 portant loi de finances pour 2022
@@ -195,9 +196,11 @@ etapes:
         url: https://www.dgid.sn
 
 # Valeurs saisies d'après les textes des étapes (socle.repere) ; elles font foi. Un point n'est
-# saisi qu'au changement. Non saisis : taxes textile (5 %) et bouillons (15 %), créées par la LF et
-# la LFR 2021 sans étape à leur date ; taxes sur les emballages plastiques (assiette changeante) ;
-# taxes antérieures à 2013.
+# saisi qu'au changement. Taxes textile (LF 2021, art. 40) et bouillons (LFR 2021, art. 50) :
+# rattachées aux textes 2 et 3 de l'étape nouvelles-taxes-2020 ; la loi ne fixe pas de date
+# d'effet (retenu : 1er janvier 2021 pour la LF, date de la loi pour la LFR, statut annonce ; note
+# docs/notes/sourcage-etapes-accises-2021.md). Non saisis : taxes sur les emballages plastiques
+# (assiette changeante) ; taxes antérieures à 2013.
 parametres:
   - id: tabacs
     libelle: Tabacs
@@ -266,6 +269,16 @@ parametres:
     unite: "%"
     valeurs: {"2013-01-01": 0.10, "2020-06-17": 0.10}
     etapes: {"2013-01-01": cgi-2012}
+  - id: textiles
+    libelle: Produits textiles
+    unite: "%"
+    valeurs: {"2021-01-01": 0.05}
+    etapes: {"2021-01-01": nouvelles-taxes-2020#2}
+  - id: bouillons_alimentaires
+    libelle: Bouillons alimentaires
+    unite: "%"
+    valeurs: {"2021-07-05": 0.15}
+    etapes: {"2021-07-05": nouvelles-taxes-2020#3}
   - id: produits_petroliers
     type: ensemble
     libelle: Produits pétroliers

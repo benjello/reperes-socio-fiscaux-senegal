@@ -116,3 +116,14 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   IS 35 %/25 % d'avant 2013 et barème de 1992 des droits d'enregistrement non datés ; droit fixe
   10 000 F (2019-2020) adossé au seul CGI consolidé DGID (étape `annonce`) ; jargon restant : 5 tournures
   dans `_impots_indirects` (champs de `tva.yml`), à passer en `lecture:`.
+
+## Reports de l'étape 5 du helper de section (socle, 2026-12-06)
+
+Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « Étape 5 ».
+- Jargon dans le texte engendré (14 tournures : `jo` « lu par OCR » dans tva, smig, prestations familiales ;
+  « océrisé » ; retraites « non lus ») → `lecture` ou réécriture.
+- ~~Taxe textile 5 % et bouillons 15 %~~ **fait (2026-12-06, non commité)** : saisis et rattachés aux
+  textes 2 (LF 2021, art. 40) et 3 (LFR 2021, art. 49-50 — la LFR **était** dans l'étape) de l'étape
+  `nouvelles-taxes-2020` (`docs/notes/sourcage-etapes-accises-2021.md`). Reste : dates d'effet retenues
+  (2021-01-01 ; 2021-07-05, date de la loi) faute de clause, à confirmer par une circulaire DGID ou la
+  règle d'entrée en vigueur des lois. À committer avec le relèvement du verrou du socle (étape 5).
