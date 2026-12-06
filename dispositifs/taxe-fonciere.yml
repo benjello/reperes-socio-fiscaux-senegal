@@ -42,7 +42,8 @@ etapes:
     textes:
       - titre: Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts
         article: art. 283-291, 307
-        jo: J.O. n° 6706 du 31-12-2012, p. 1507-1509, 1512 — scan lu par OCR, montants et taux vérifiés visuellement (l'OCR lisait à tort 1 600 000 pour 1 000 000)
+        jo: J.O. n° 6706 du 31-12-2012, p. 1507-1509, 1512
+        lecture: scan lu par OCR, montants et taux vérifiés visuellement (l'OCR lisait à tort 1 600 000 pour 1 000 000)
         url: https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
 
   - periode: 2013 - 2017 (CGI 2012) — taux
@@ -104,3 +105,17 @@ etapes:
         url: https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
       - titre: "Code général des impôts mis à jour (janvier 2025), DGID, art. 283-307 (pdf p. 131-138)"
         url: https://www.dgid.sn/storage/docs/CGI-2025.pdf
+
+# Valeurs saisies d'après les textes des étapes (socle.repere) ; elles font foi. Surtaxe sur les
+# terrains non bâtis (art. 307 : barème progressif par groupe de localités) non saisie ici.
+parametres:
+  - id: cfpb
+    libelle: Contribution foncière des propriétés bâties
+    champ: valeur locative ; tous locaux depuis 2018 (7,5 % pour les usines de 2013 à 2017)
+    unite: "%"
+    valeurs: {"2013-01-01": 0.05, "2018-01-01": 0.05}
+  - id: cfpnb
+    libelle: Contribution foncière des propriétés non bâties
+    champ: valeur vénale
+    unite: "%"
+    valeurs: {"2013-01-01": 0.05}

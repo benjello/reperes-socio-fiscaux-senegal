@@ -23,7 +23,8 @@ etapes:
         article: exposé des motifs
         jo: J.O. n° 6706 du 31-12-2012, p. 1448
 
-  - periode: à partir de 2013 (CGI 2012)
+  - id: cgi-2012
+    periode: à partir de 2013 (CGI 2012)
     nature: >
       Titre « Autres droits indirects (taxes spécifiques) » : boissons et liquides alcoolisés 40 %
       plus taxe additionnelle de 800 F/litre (alcools de plus de 6° à 15°) et 3 000 F/litre (plus de
@@ -41,7 +42,8 @@ etapes:
     textes:
       - titre: Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts
         article: art. 408-444
-        jo: J.O. n° 6706 du 31-12-2012, p. 1535-1539 (scan lu par OCR ; tous les taux et tarifs vérifiés visuellement)
+        jo: J.O. n° 6706 du 31-12-2012, p. 1535-1539
+        lecture: scan lu par OCR ; tous les taux et tarifs vérifiés visuellement
         url: https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
 
   - periode: 2013-2017 (tabacs)
@@ -49,7 +51,7 @@ etapes:
       L'exposé des motifs de la loi n° 2018-10 parle d'un passage du taux sur le tabac « de 45 %
       à 50 % » : le taux de 40 % des cigarettes économiques aurait donc disparu entre 2013 et 2017
       (texte non identifié ; la loi n° 2015-06 ne touche pas l'art. 434). Les modifications des LF
-      2013-2017 n'ont pas été dépouillées.
+      2013-2017 n'ont pas été examinées.
     statut: a_reconstituer
     textes:
       - titre: Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI
@@ -149,7 +151,8 @@ etapes:
     textes:
       - titre: Loi n° 2025-02 du 6 janvier 2025 portant loi de finances pour 2025
         article: art. 35 (art. 413 a), 36 (art. 434)
-        jo: J.O. n° 7800 du 13-01-2025, p. 37 (scan lu par OCR, taux vérifié visuellement)
+        jo: J.O. n° 7800 du 13-01-2025, p. 37
+        lecture: scan lu par OCR, taux vérifié visuellement
         url: https://www.vie-publique.sn/docs/798a2d73-b3f3-4fd6-8967-8eb2e1a6262c/JO-7800-du-13-janvier-2025.pdf
 
   - periode: depuis octobre 2025 (loi n° 2025-17, PRES)
@@ -164,10 +167,12 @@ etapes:
     textes:
       - titre: Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI
         article: exposé des motifs ; art. 6 (art. 413), 7 (art. 434), 8 (art. 439)
-        jo: J.O. n° 7853 du 02-10-2025, p. 1272-1274 (scan lu par OCR, taux vérifiés visuellement)
+        jo: J.O. n° 7853 du 02-10-2025, p. 1272-1274
+        lecture: scan lu par OCR, taux vérifiés visuellement
         url: https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
       - titre: Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour 2026 (contrôle négatif)
-        jo: J.O. n° 7873 du 08-01-2026, p. 15-20 (couche texte illisible ; OCR ad hoc hors corpus)
+        jo: J.O. n° 7873 du 08-01-2026, p. 15-20
+        lecture: couche texte illisible ; OCR ad hoc hors corpus
         url: https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
 
   - periode: 2013-2025 (produits pétroliers, tarif inchangé)
@@ -183,7 +188,93 @@ etapes:
         jo: J.O. n° 7319 du 16-05-2020, p. 1058 (arrêté), 1060-1063 (structures des prix)
         url: https://www.vie-publique.sn/docs/139899c2-dd0d-432f-a277-25f463973a1b/JO-7319-du-16-mai-2020.pdf
       - titre: Arrêté conjoint n° 043570 du 5 décembre 2025 fixant les prix plafonds des hydrocarbures (structure des prix au 6 décembre 2025)
-        jo: J.O. n° 7883 du 31-01-2026, p. 255 (couche texte bruitée ; montants vérifiés visuellement)
+        jo: J.O. n° 7883 du 31-01-2026, p. 255
+        lecture: couche texte bruitée ; montants vérifiés visuellement
         url: https://www.vie-publique.sn/docs/1bb9c40b-395e-4288-9503-049294075790/JO-7883-du-31-janvier-2026.pdf
       - titre: CGI annoté, DGID, janvier 2025, art. 443-444, p. 209-210 (copie locale dgid-CGI-2025.pdf)
         url: https://www.dgid.sn
+
+# Valeurs saisies d'après les textes des étapes (socle.repere) ; elles font foi. Un point n'est
+# saisi qu'au changement. Non saisis : taxes textile (5 %) et bouillons (15 %), créées par la LF et
+# la LFR 2021 sans étape à leur date ; taxes sur les emballages plastiques (assiette changeante) ;
+# taxes antérieures à 2013.
+parametres:
+  - id: tabacs
+    libelle: Tabacs
+    champ: cigarettes et autres produits du tabac (en 2013, 40 % pour les cigarettes économiques)
+    unite: "%"
+    valeurs: {"2013-01-01": 0.45, "2018-03-30": 0.50, "2025-01-13": 0.70, "2025-10-02": 1.00}
+    etapes: {"2013-01-01": cgi-2012}
+  - id: alcools
+    libelle: Boissons alcoolisées
+    champ: boissons et liquides alcoolisés
+    unite: "%"
+    valeurs: {"2013-01-01": 0.40, "2022-05-27": 0.50, "2025-10-02": 0.65}
+    etapes: {"2013-01-01": cgi-2012}
+  - id: alcools_locaux
+    libelle: Boissons alcoolisées produites localement
+    unite: "%"
+    valeurs: {"2024-01-01": 0.25, "2025-10-02": 0.40}
+  - id: alcools_additionnelle_moins_15
+    libelle: Taxe additionnelle, boissons de plus de 6° à 15°
+    champ: par litre (d'alcool de 2013 à 2024, de liquide alcoolisé depuis 2025)
+    unite: FCFA
+    valeurs: {"2013-01-01": 800, "2022-05-27": 2000, "2024-01-01": 800}
+    etapes: {"2013-01-01": cgi-2012}
+  - id: alcools_additionnelle_plus_15
+    libelle: Taxe additionnelle, boissons de plus de 15°
+    champ: par litre (d'alcool de 2013 à 2024, de liquide alcoolisé depuis 2025)
+    unite: FCFA
+    valeurs: {"2013-01-01": 3000, "2022-05-27": 6000, "2024-01-01": 3000}
+    etapes: {"2013-01-01": cgi-2012}
+  - id: autres_boissons
+    libelle: Autres boissons
+    champ: boissons non alcoolisées, hors eau (jus de fruits et de légumes depuis 2018)
+    unite: "%"
+    valeurs: {"2013-01-01": 0.03, "2018-03-30": 0.05}
+    etapes: {"2013-01-01": cgi-2012}
+  - id: cafe
+    libelle: Café
+    unite: "%"
+    valeurs: {"2013-01-01": 0.05}
+    etapes: {"2013-01-01": cgi-2012}
+  - id: the
+    libelle: Thé
+    unite: "%"
+    valeurs: {"2013-01-01": 0.05}
+    etapes: {"2013-01-01": cgi-2012}
+  - id: corps_gras_beurres
+    libelle: Corps gras alimentaires, beurres et crèmes
+    unite: "%"
+    valeurs: {"2013-01-01": 0.12, "2018-03-30": 0.15}
+    etapes: {"2013-01-01": cgi-2012}
+  - id: corps_gras_autres
+    libelle: Autres corps gras alimentaires
+    champ: huiles d'arachide exclues
+    unite: "%"
+    valeurs: {"2013-01-01": 0.05, "2018-03-30": 0.10}
+    etapes: {"2013-01-01": cgi-2012}
+  - id: vehicules
+    libelle: Véhicules
+    champ: véhicules de tourisme de 13 CV et plus en 2013, tous depuis 2018, tous véhicules importés depuis octobre 2025
+    unite: "%"
+    valeurs: {"2013-01-01": 0.10}
+    etapes: {"2013-01-01": cgi-2012}
+  - id: cosmetiques
+    libelle: Produits cosmétiques
+    champ: taux unique depuis 2020 (15 % pour les dépigmentants auparavant)
+    unite: "%"
+    valeurs: {"2013-01-01": 0.10, "2020-06-17": 0.10}
+    etapes: {"2013-01-01": cgi-2012}
+  - id: produits_petroliers
+    type: ensemble
+    libelle: Produits pétroliers
+    champ: Produit
+    unite: FCFA/hl
+    libelles:
+      supercarburant: Supercarburant
+      essence_ordinaire: Essence ordinaire
+      essence_pirogue: Essence pirogue
+      gasoil: Gasoil
+    valeurs: {"2013-01-01": {supercarburant: 21665, essence_ordinaire: 19847, essence_pirogue: 3856, gasoil: 10395}}
+    etapes: {"2013-01-01": cgi-2012}

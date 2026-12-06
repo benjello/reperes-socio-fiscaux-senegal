@@ -11,17 +11,17 @@
   "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c"
  },
  "_droits_accises.qmd": {
-  "dispositifs/droits-accises.yml": "9c8e530764c2b06216ee0b1fe1c561d57cc8fa34"
+  "dispositifs/droits-accises.yml": "54e02c0ad7a2aa8415ce673c9e28f7f22acb4a68"
  },
  "_droits_enregistrement.qmd": {
-  "dispositifs/droits-enregistrement.yml": "46524572c623d8584482a5cdc762b694ca2d3a5a"
+  "dispositifs/droits-enregistrement.yml": "a595baf3e653097806cf0796dce0757b2af2640d"
  },
  "_impot_revenu.qmd": {
   "data/instantanes.yml": "12433d9a47366e31f0fab38c66beaa6d34288cd7",
   "dispositifs/impot-revenu.yml": "d1cefcff1b0683faa3999aaa473cc416d293d25f"
  },
  "_impot_societes.qmd": {
-  "dispositifs/impot-societes.yml": "9613a701e82a6a442cf41ca132762cf91c7e9d97"
+  "dispositifs/impot-societes.yml": "c3bc6a3c68e2cd2735863657f73819926c83e3f7"
  },
  "_impots_indirects.qmd": {
   "data/instantanes.yml": "12433d9a47366e31f0fab38c66beaa6d34288cd7",
@@ -32,6 +32,6 @@
   "dispositifs/tva.yml": "e39bf87fcedc215431b7e74f4aaa6069679748dc"
  },
  "_taxe_fonciere.qmd": {
-  "dispositifs/taxe-fonciere.yml": "baec0399fcb6b182d13a20e5b763b8ecdd65a6ae"
+  "dispositifs/taxe-fonciere.yml": "4dcd6603047b289afc62bc7d35a17d514ff8fe07"
  }
 }

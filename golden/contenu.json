@@ -121,26 +121,28 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "c18e176a9d00f5407c18c1af17fbf417b423e437",
+   "empreinte": "378cc03ba849c31567b31f1b96dc9d6617e7f870",
    "figures": 0,
-   "mots_prose": 589,
-   "n_cellules": 33,
+   "mots_prose": 614,
+   "n_cellules": 204,
    "titres": [
     "Table des matières",
     "7 Les droits d'accises",
-    "7.1 Continuités et ruptures",
+    "7.1 Les taux et tarifs en vigueur",
+    "7.2 Continuités et ruptures",
     "Base législative"
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
-   "empreinte": "16817e08aca46eec270e65aa67179419374d7177",
+   "empreinte": "2b26501cc1d779246505b9700cf2ca03c8042324",
    "figures": 0,
-   "mots_prose": 345,
-   "n_cellules": 18,
+   "mots_prose": 364,
+   "n_cellules": 140,
    "titres": [
     "Table des matières",
     "5 Les droits d'enregistrement",
-    "5.1 Continuités et ruptures",
+    "5.1 Les droits en vigueur",
+    "5.2 Continuités et ruptures",
     "Base législative"
    ]
   },
@@ -202,14 +204,15 @@
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "8fe4eb8bc584db032b105d6546272d21eea45117",
+   "empreinte": "8b1e865d1f423d5692b36f2aebcafb877c664b17",
    "figures": 0,
-   "mots_prose": 428,
-   "n_cellules": 21,
+   "mots_prose": 411,
+   "n_cellules": 46,
    "titres": [
     "Table des matières",
     "4 L'impôt sur les sociétés",
-    "4.1 Continuités et ruptures",
+    "4.1 Les taux en vigueur",
+    "4.2 Continuités et ruptures",
     "Base législative"
    ]
   },
@@ -245,14 +248,15 @@
    ]
   },
   "fr/fiscalite/_taxe_fonciere.html": {
-   "empreinte": "a5b0bc7aee02984c37b2eb6218c9fad4fba28f42",
+   "empreinte": "4effa54cc39f865c6903d0646e4d37e49c954fa7",
    "figures": 0,
-   "mots_prose": 314,
-   "n_cellules": 18,
+   "mots_prose": 298,
+   "n_cellules": 42,
    "titres": [
     "Table des matières",
     "6 La taxe foncière",
-    "6.1 Continuités et ruptures",
+    "6.1 Les taux en vigueur",
+    "6.2 Continuités et ruptures",
     "Base législative"
    ]
   },

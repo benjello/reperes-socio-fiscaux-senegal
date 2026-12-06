@@ -106,3 +106,13 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   Reports propres au pays : jargon « océrisé/OCR » dans `tva.yml` (rendu) ; sources de l'étape
   douane 2015 (lien `douanes.ci`, PDF UEMOA 2017) ; **lacune** taux RS et PCS (aucun texte au corpus) ;
   bandes TEC UEMOA 2000 non saisies.
+- **Pages minimales sur `socle.repere` (IS, accises, enregistrement, taxe foncière) — fait
+  (2026-12-06)** : `parametres:` saisis d'après les étapes des 4 dispositifs, section « … en vigueur »
+  (`repere.section_md`, `DATE = "2026-12-01"`) avant la chronologie ; accises rattachées au CGI 2012 par
+  `etapes:` (id d'étape `cgi-2012`) ; provenance de lecture (« scan lu par OCR »…) des champs `jo`/`titre`
+  déplacée dans `lecture:` (non publié). Détail : `socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md` § Étape 4.
+  Reports : taxes textile (5 %) et bouillons (15 %) de 2021 non saisies (pas d'étape à leur date) ;
+  taxes plastiques non saisies ; surtaxe foncière (art. 307, barèmes par groupe de localités) non saisie ;
+  IS 35 %/25 % d'avant 2013 et barème de 1992 des droits d'enregistrement non datés ; droit fixe
+  10 000 F (2019-2020) adossé au seul CGI consolidé DGID (étape `annonce`) ; jargon restant : 5 tournures
+  dans `_impots_indirects` (champs de `tva.yml`), à passer en `lecture:`.

@@ -43,7 +43,8 @@ etapes:
     textes:
       - titre: Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts
         article: art. 36 (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs
-        jo: J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art. 718) — scan lu par OCR, vérifié visuellement
+        jo: J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art. 718)
+        lecture: scan lu par OCR, vérifié visuellement
         url: https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
 
   - periode: exercices 2013-2019
@@ -52,7 +53,8 @@ etapes:
       contrôlées (JO 2013-2019 non moissonnés).
     statut: a_reconstituer
     textes:
-      - titre: Lois de finances et lois modifiant le CGI 2013-2019 (dont loi n° 2015-06) — à dépouiller
+      - titre: Lois de finances et lois modifiant le CGI 2013-2019 (dont loi n° 2015-06)
+        lecture: à dépouiller
 
   - periode: exercices 2020-2025 (régimes dérogatoires temporaires)
     nature: >
@@ -75,7 +77,8 @@ etapes:
         url: https://www.vie-publique.sn/docs/4fbc6d8f-52c1-48cf-beab-ea29295f1612/JO-7387-du-30-decembre-2020.pdf
       - titre: Loi n° 2025-02 du 06 janvier 2025 portant loi de finances pour l'année 2025
         article: art. 39 (prorogation du statut d'entreprise franche d'exportation)
-        jo: J.O. n° 7800 du 13-01-2025, p. 39 (scan, lu par OCR et vérifié visuellement)
+        jo: J.O. n° 7800 du 13-01-2025, p. 39
+        lecture: scan, lu par OCR et vérifié visuellement
 
   - periode: exercices 2020-2026 (régime général)
     nature: >
@@ -101,3 +104,25 @@ etapes:
         jo: J.O. n° 7853 du 02-10-2025, p. 1272-1274
       - titre: Loi n° 2025-19 du 22 décembre 2025 (LF 2026)
         jo: J.O. n° 7873 du 08-01-2026
+
+# Valeurs saisies d'après les textes des étapes (socle.repere) ; elles font foi. Taux de 35 % et de
+# 25 % antérieurs à 2013 non saisis : ni texte ni date établis.
+parametres:
+  - id: taux
+    libelle: Taux de l'impôt sur les sociétés
+    champ: bénéfice imposable (régime de droit commun)
+    unite: "%"
+    valeurs: {"2012-12-31": 0.30}
+  - id: imf_taux
+    libelle: Impôt minimum forfaitaire, taux
+    champ: chiffre d'affaires hors taxes de l'année précédente
+    unite: "%"
+    valeurs: {"2012-12-31": 0.005}
+  - id: imf_minimum
+    libelle: Impôt minimum forfaitaire, minimum
+    unite: FCFA
+    valeurs: {"2012-12-31": 500000}
+  - id: imf_maximum
+    libelle: Impôt minimum forfaitaire, maximum
+    unite: FCFA
+    valeurs: {"2012-12-31": 5000000}
