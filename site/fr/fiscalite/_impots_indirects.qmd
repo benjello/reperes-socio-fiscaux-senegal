@@ -8,17 +8,20 @@ Les principaux impôts indirects du Sénégal sont la **taxe sur la valeur ajout
 import sys; sys.path.insert(0, ".")
 from socle import instantanes
 from socle import dispositif
+from socle import repere
 from socle.quarto import racine
 from IPython.display import Markdown
 
-# Valeurs figées (volet A, instantanés OpenFisca) : pas d'import du modèle au rendu.
-# Régénération : uv run --with-editable ../openfisca-senegal socle-instantanes --module \
+# Valeurs : saisies d'après la loi dans dispositifs/*.yml (parametres:), elles font foi ; l'instantané
+# figé (pas d'import du modèle au rendu) ne sert qu'à repérer les écarts. Régénération :
+#   uv run --with-editable ../openfisca-senegal socle-instantanes --module \
 #   openfisca_senegal:CountryTaxBenefitSystem --demandes data/instantanes_demandes.yml \
-#   --sortie data/instantanes.yml
+#   --depuis-dispositifs dispositifs --sortie data/instantanes.yml
 _inst = instantanes.lire(racine() / "data" / "instantanes.yml")
-tva_normal = instantanes.valeur(_inst, "tva_taux_normal")
-tva_reduit = instantanes.valeur(_inst, "tva_taux_reduit")
 R = racine() / "dispositifs"
+tva = dispositif.charger(R / "tva.yml")
+douane = dispositif.charger(R / "droits-douane.yml")
+DATE = "2026-01-01"
 ```
 
 ## La taxe sur la valeur ajoutée
@@ -27,19 +30,7 @@ La [TVA](#g-tva) frappe la consommation. Au Sénégal, elle comporte un taux nor
 
 ```{python}
 #| output: asis
-Markdown(f"""
-| Taux | Niveau | Champ |
-|---|---|---|
-| Taux normal | **{tva_normal:.0%}** | cas général |
-| [Taux réduit](#g-taux-reduit) | **{tva_reduit:.0%}** | hébergement et restauration touristiques agréés |
-""")
-```
-
-### Continuités et ruptures
-
-```{python}
-#| output: asis
-Markdown(dispositif.chronologie_md(dispositif.charger(R / "tva.yml")))
+Markdown(repere.section_md(tva, _inst, date=DATE, niveau=3, base=False))
 ```
 
 ::: {.callout-note title="Le texte qui fixe les taux"}
@@ -122,19 +113,10 @@ Les importations hors zone CEDEAO supportent un droit de douane selon le
 
 ```{python}
 #| output: asis
-dd = {k: instantanes.valeur(_inst, f"dd_{k}") for k in
-      ["exonere", "equipements", "consommation_intermediaire", "consommation_finale", "biens_specifiques"]}
-libelles = {
-    "exonere": "Biens sociaux essentiels (médicaments, livres)",
-    "equipements": "Matières premières de base, biens d'équipement",
-    "consommation_intermediaire": "Intrants et produits intermédiaires",
-    "consommation_finale": "Biens de consommation finale",
-    "biens_specifiques": "Biens spécifiques (développement économique)",
-}
-lignes = ["| Taux | Catégorie de biens |", "|---|---|"]
-for k, v in dd.items():
-    lignes.append(f"| **{v:.0%}** | {libelles[k]} |")
-Markdown("\n".join(lignes))
+# Redevance statistique et prélèvement communautaire de solidarité : déclarés dans le dispositif,
+# non publiés tant qu'aucun texte n'en date le taux.
+Markdown(repere.section_md(douane, _inst, date=DATE, ids=["bandes"], niveau=3,
+                           chronologie=False, base=False))
 ```
 
 S'y ajoutent la redevance statistique (1 %) et les prélèvements communautaires de l'UEMOA et de la
@@ -154,14 +136,12 @@ rendement de la TVA](#sec-tva-rendement)).
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(dispositif.charger(R / "droits-douane.yml")))
+Markdown(dispositif.chronologie_md(douane))
 ```
 
 ## Base législative {.unnumbered}
 
 ```{python}
 #| output: asis
-tva = dispositif.charger(R / "tva.yml")
-douane = dispositif.charger(R / "droits-douane.yml")
 Markdown(dispositif.base_legislative_md(tva) + "\n" + dispositif.base_legislative_md(douane))
 ```

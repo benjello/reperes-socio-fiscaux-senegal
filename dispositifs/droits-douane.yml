@@ -25,3 +25,35 @@ etapes:
         url: https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
       - titre: Prélèvements communautaires (RS, PCS, PCC, PUA)
         url: https://www.douanes.ci/node/42571
+
+# Paramètres chiffrés (socle.repere). Bandes du TEC CEDEAO saisies d'après le tarif (elles font
+# foi) ; le nœud du modèle porte aussi la redevance statistique et le PCS, déclarés à part et
+# non publiés tant qu'aucun texte n'en date le taux (dates du modèle : bouche-trou).
+parametres:
+  - id: bandes
+    type: ensemble
+    libelle: Droit de douane
+    champ: Catégorie de biens
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_douane
+    valeurs:
+      "2015-01-01":
+        exonere: 0
+        equipements: 0.05
+        consommation_intermediaire: 0.10
+        consommation_finale: 0.20
+        biens_specifiques: 0.35
+    libelles:
+      exonere: Biens sociaux essentiels (médicaments, livres)
+      equipements: Matières premières de base, biens d'équipement
+      consommation_intermediaire: Intrants et produits intermédiaires
+      consommation_finale: Biens de consommation finale
+      biens_specifiques: Biens spécifiques (développement économique)
+  - id: redevance_statistique
+    libelle: Redevance statistique
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_douane.redevance_statistique
+  - id: prelevement_communautaire_solidarite
+    libelle: Prélèvement communautaire de solidarité
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_douane.prelevement_communautaire_de_solidarite

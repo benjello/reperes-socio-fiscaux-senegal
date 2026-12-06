@@ -17,19 +17,19 @@
   "dispositifs/droits-enregistrement.yml": "46524572c623d8584482a5cdc762b694ca2d3a5a"
  },
  "_impot_revenu.qmd": {
-  "data/instantanes.yml": "39964351788c342b0198b2484d362db2263305f2",
+  "data/instantanes.yml": "12433d9a47366e31f0fab38c66beaa6d34288cd7",
   "dispositifs/impot-revenu.yml": "d1cefcff1b0683faa3999aaa473cc416d293d25f"
  },
  "_impot_societes.qmd": {
   "dispositifs/impot-societes.yml": "9613a701e82a6a442cf41ca132762cf91c7e9d97"
  },
  "_impots_indirects.qmd": {
-  "data/instantanes.yml": "39964351788c342b0198b2484d362db2263305f2",
+  "data/instantanes.yml": "12433d9a47366e31f0fab38c66beaa6d34288cd7",
   "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c",
   "data/seriescache/sn-recettes-fiscales.csv": "b22f237e8a72b8817e617fbc09f8aa6db56b2185",
   "data/seriescache/sn-tofe-recettes.csv": "2c172685287c7cca61f6c371914ad7bfce83b612",
-  "dispositifs/droits-douane.yml": "e1b618bd4e2b8bf2a4934681f22352a5791be90f",
-  "dispositifs/tva.yml": "a19901e0c7eff2d226b8404be8430c6b3ec20557"
+  "dispositifs/droits-douane.yml": "745a9ca4504f30f6f88e97939a63022912a40a1e",
+  "dispositifs/tva.yml": "e39bf87fcedc215431b7e74f4aaa6069679748dc"
  },
  "_taxe_fonciere.qmd": {
   "dispositifs/taxe-fonciere.yml": "baec0399fcb6b182d13a20e5b763b8ecdd65a6ae"

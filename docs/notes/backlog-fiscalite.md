@@ -99,3 +99,10 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   volume = nominal à l'année de référence. Reports : aucune page ne les affiche encore (croissance
   réelle par base dans l'annexe comptes nationaux ?) ; `pays.TABLEAUX_EDEN["sn.pib_constant"] = "17"`
   ne correspond plus à la source retenue ; non versés : emplois, secteurs institutionnels, APU base 2014.
+- **Pilote `socle.repere` (TVA, douane) — fait (2026-12-05)** : `parametres:` dans
+  `dispositifs/tva.yml` et `droits-douane.yml`, capture `--depuis-dispositifs`, `_impots_indirects.qmd`
+  sur `repere.section_md` ; socle verrouillé à `d33f84c`, golden format 2 recapturé.
+  Détail et reports : `socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md` § Étape 2.
+  Reports propres au pays : jargon « océrisé/OCR » dans `tva.yml` (rendu) ; sources de l'étape
+  douane 2015 (lien `douanes.ci`, PDF UEMOA 2017) ; **lacune** taux RS et PCS (aucun texte au corpus) ;
+  bandes TEC UEMOA 2000 non saisies.

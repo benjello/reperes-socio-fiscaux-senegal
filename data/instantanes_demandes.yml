@@ -4,7 +4,8 @@
 # Régénération (hors rendu, seulement quand le modèle openfisca-senegal change) :
 #   uv run --with-editable ../openfisca-senegal socle-instantanes \
 #       --module openfisca_senegal:CountryTaxBenefitSystem \
-#       --demandes data/instantanes_demandes.yml --sortie data/instantanes.yml
+#       --demandes data/instantanes_demandes.yml --depuis-dispositifs dispositifs \
+#       --sortie data/instantanes.yml
 
 ir_bareme_2026:
   type: bareme
@@ -16,37 +17,5 @@ ir_baremes_histoire:
   chemin: prelevements_obligatoires.impots_directs.bareme_impot_progressif
   dates: {"revenus 2013": "2013-01-01", "revenus 2022": "2022-01-01"}
 
-tva_taux_normal:
-  type: valeur
-  chemin: prelevements_obligatoires.impots_indirects.tva.taux_normal
-  date: "2023-01-01"
-
-tva_taux_reduit:
-  type: valeur
-  chemin: prelevements_obligatoires.impots_indirects.tva.taux_reduit
-  date: "2023-01-01"
-
-dd_exonere:
-  type: valeur
-  chemin: prelevements_obligatoires.impots_indirects.droits_douane.exonere
-  date: "2023-01-01"
-
-dd_equipements:
-  type: valeur
-  chemin: prelevements_obligatoires.impots_indirects.droits_douane.equipements
-  date: "2023-01-01"
-
-dd_consommation_intermediaire:
-  type: valeur
-  chemin: prelevements_obligatoires.impots_indirects.droits_douane.consommation_intermediaire
-  date: "2023-01-01"
-
-dd_consommation_finale:
-  type: valeur
-  chemin: prelevements_obligatoires.impots_indirects.droits_douane.consommation_finale
-  date: "2023-01-01"
-
-dd_biens_specifiques:
-  type: valeur
-  chemin: prelevements_obligatoires.impots_indirects.droits_douane.biens_specifiques
-  date: "2023-01-01"
+# TVA et droits de douane : paramètres déclarés dans dispositifs/*.yml (parametres:), capturés
+# avec --depuis-dispositifs dispositifs (clés <dispositif>.<paramètre>).

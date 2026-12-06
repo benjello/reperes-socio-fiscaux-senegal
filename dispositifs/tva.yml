@@ -32,10 +32,15 @@ etapes:
     statut: verifie
     textes:
       - titre: Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts
-        article: art. 369 (« Le taux de la TVA est fixé à 18 %. Ce taux est réduit à 10 % pour les prestations d'hébergement et de restauration fournies par les établissements d'hébergement touristique agréés. »)
+        article: art. 369
         jo: J.O. n° 6706 du 31-12-2012, p. 1525
         fascicule: senegal-2012-6706
-        note: Fascicule scanné océrisé (indexe_ocr, page pdf 82) ; article vérifié visuellement sur l'image de la page.
+        note: >
+          Art. 369 : « Le taux de la TVA est fixé à 18 %. Ce taux est réduit à 10 % pour les
+          prestations d'hébergement et de restauration fournies par les établissements
+          d'hébergement touristique agréés. » (citation reprise dans l'encadré de la page).
+          Fascicule scanné océrisé (indexe_ocr, page pdf 82) ; article vérifié visuellement sur
+          l'image de la page.
         url: https://www.dgid.sn/loi-reglement
 
   - periode: octobre 2020 - juillet 2021 (mesure temporaire COVID-19)
@@ -100,3 +105,20 @@ etapes:
       - titre: Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour l'année 2026
         article: titre II, art. 19 à 26 (aucune modification du CGI)
         jo: J.O. n° 7873 du 08-01-2026, p. 19-20
+
+# Paramètres chiffrés (socle.repere) : valeurs saisies d'après la loi (elles font foi) ; le chemin
+# désigne le paramètre du modèle, capturé pour repérer les écarts (dates du modèle : bouche-trou).
+parametres:
+  - id: taux_normal
+    libelle: Taux normal
+    champ: cas général
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.tva.taux_normal
+    valeurs: {"2001-09-24": 0.18, "2013-01-01": 0.18}
+  - id: taux_reduit
+    libelle: Taux réduit
+    glossaire: taux-reduit
+    champ: hébergement et restauration touristiques agréés
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.tva.taux_reduit
+    valeurs: {"2013-01-01": 0.10}
