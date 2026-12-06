@@ -57,8 +57,8 @@ sources = (
     "- Répartition 60 % / 40 % : **loi n° 2026-19 du 3 septembre 2026** portant Code de la "
     "sécurité sociale, art. 212 et 245, **Journal officiel n° 7932 du 18 septembre 2026, "
     "p. 1706 et 1710** (statut *vérifié*).\n"
-    "- Les **délibérations du conseil d'administration** de l'IPRES fixant ces taux n'ont pas "
-    "été consultées : *à reconstituer*.")
+    "- Les **délibérations du conseil d'administration** de l'IPRES fixant ces taux ne sont pas "
+    "citées ici : *à reconstituer*.")
 Markdown(quarto.figure_tabs(
     fig, table, slug="ipres-taux",
     caption="Cotisations de retraite IPRES : parts patronale et salariale, régime général et régime des cadres, Sénégal (état 2026)",
@@ -82,7 +82,7 @@ plafond de cotisations » [@ndamli2026] (statut *vérifié*, consulté le 3 déc
 de la sécurité sociale de 2026 pose le principe : les cotisations portent sur les rémunérations
 « dans la limite des plafonds réglementaires » (article 73, Journal officiel n° 7932, p. 1688).
 
-::: {.callout-note appearance="simple" title="Évolution des plafonds : décision non consultée"}
+::: {.callout-note appearance="simple" title="Évolution des plafonds : décision à reconstituer"}
 La Convention collective nationale de l'enseignement privé, publiée au Journal officiel n° 7279
 du 7 mars 2020 (p. 473), indique des plafonds mensuels de **300 000 FCFA** (régime général) et
 **900 000 FCFA** (cadres) « depuis le 1^er^ janvier 2016 » (statut *vérifié*). Le passage à

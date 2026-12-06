@@ -61,7 +61,7 @@
   "fr/cotisations-sociales/_ipres.html": {
    "empreinte": "088b7fce049c7fa974b820cff9382d6a85f387fb",
    "figures": 1,
-   "mots_prose": 866,
+   "mots_prose": 867,
    "n_cellules": 12,
    "titres": [
     "Table des matières",
@@ -73,9 +73,9 @@
    ]
   },
   "fr/cotisations-sociales/_prestations_familiales.html": {
-   "empreinte": "5daa19a00ea9e99c02808b02a1d079e9139d7af6",
+   "empreinte": "21280d7caf352704c7ec58cd76ce26de59adcc19",
    "figures": 0,
-   "mots_prose": 238,
+   "mots_prose": 221,
    "n_cellules": 18,
    "titres": [
     "Table des matières",
@@ -217,9 +217,9 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "4c8a28ff20f7edcc09e985fda0cd1ba995998621",
+   "empreinte": "8d11c9df5cd5697d8b0a18e539d3703bebcd6784",
    "figures": 1,
-   "mots_prose": 920,
+   "mots_prose": 908,
    "n_cellules": 90,
    "titres": [
     "Table des matières",
@@ -285,9 +285,9 @@
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "e08c54e9eda7f2dc00bb1b800db06eff2b55bef0",
+   "empreinte": "7475e74331f2dd9fa3660bf41c4e7cf2430d84e3",
    "figures": 1,
-   "mots_prose": 231,
+   "mots_prose": 224,
    "n_cellules": 21,
    "titres": [
     "Table des matières",
@@ -309,7 +309,7 @@
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
-   "empreinte": "5b8c0a08178df7b2216cef403e680ff2c580d106",
+   "empreinte": "4eb2a8d7753f75f9a4acf26aeb46cfc3a59a6580",
    "figures": 0,
    "mots_prose": 325,
    "n_cellules": 12,

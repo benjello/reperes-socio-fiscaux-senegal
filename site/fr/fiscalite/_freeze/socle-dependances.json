@@ -29,7 +29,7 @@
   "data/seriescache/sn-recettes-fiscales.csv": "b22f237e8a72b8817e617fbc09f8aa6db56b2185",
   "data/seriescache/sn-tofe-recettes.csv": "2c172685287c7cca61f6c371914ad7bfce83b612",
   "dispositifs/droits-douane.yml": "745a9ca4504f30f6f88e97939a63022912a40a1e",
-  "dispositifs/tva.yml": "e39bf87fcedc215431b7e74f4aaa6069679748dc"
+  "dispositifs/tva.yml": "29f867db1db160306e5e75141c958d9e9ceafc9f"
  },
  "_taxe_fonciere.qmd": {
   "dispositifs/taxe-fonciere.yml": "4dcd6603047b289afc62bc7d35a17d514ff8fe07"

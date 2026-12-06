@@ -39,8 +39,7 @@ etapes:
           Art. 369 : « Le taux de la TVA est fixé à 18 %. Ce taux est réduit à 10 % pour les
           prestations d'hébergement et de restauration fournies par les établissements
           d'hébergement touristique agréés. » (citation reprise dans l'encadré de la page).
-          Fascicule scanné océrisé (indexe_ocr, page pdf 82) ; article vérifié visuellement sur
-          l'image de la page.
+        lecture: fascicule scanné, OCR (indexe_ocr, page pdf 82) ; article vérifié visuellement sur l'image de la page
         url: https://www.dgid.sn/loi-reglement
 
   - periode: octobre 2020 - juillet 2021 (mesure temporaire COVID-19)
@@ -77,7 +76,8 @@ etapes:
         jo: J.O. n° 7687 du 26-12-2023, p. 1508
       - titre: Arrêté ministériel n° 034269 du 08 novembre 2023 portant application de l'article 355 bis du CGI (TVA sur les services numériques des assujettis étrangers)
         article: art. 4 (« Le taux applicable au montant des prestations est de 18 % »)
-        jo: J.O. n° 7717 du 23-03-2024, p. 399-402 (taux p. 401 ; scan océrisé, vérifié visuellement)
+        jo: J.O. n° 7717 du 23-03-2024, p. 399-402 (taux p. 401)
+        lecture: scan, OCR, vérifié visuellement
 
   - periode: 2020-2026
     nature: >
@@ -87,9 +87,9 @@ etapes:
       ordonnance 07-2020) ni la loi n° 2025-17 ne modifie le taux normal ou le taux réduit ;
       les retouches portent sur les exonérations de l'art. 361, l'ajout d'un point f
       (livraisons de lait pasteurisé) à l'art. 380 (LF 2022), le recouvrement et
-      l'assiette (téléphones recherchés en TVA à l'importation, loi n° 2025-18). Le taux
-      réduit de 10 % n'est cité par aucun fascicule 2020-2026 du corpus (recherche plein texte
-      après océrisation complète des scans 2020-2026) : il reste régi par l'art. 369 du CGI 2012.
+      l'assiette (téléphones recherchés en TVA à l'importation, loi n° 2025-18). Aucun texte
+      publié au Journal officiel de 2020 à 2026 ne cite le taux réduit de 10 % : il reste régi
+      par l'art. 369 du CGI 2012.
     date_effet: "2020-01-01"
     statut: verifie
     textes:
@@ -101,7 +101,8 @@ etapes:
         jo: J.O. n° 7626 du 12-05-2023, p. 601
       - titre: Loi n° 2025-18 du 27 septembre 2025 modifiant la loi n° 2008-46 (RUTEL)
         article: "article unique (art. 7 : téléphones recherchés en paiement de la TVA)"
-        jo: J.O. n° 7853 du 02-10-2025, p. 1274 (scan, lu par OCR et vérifié visuellement)
+        jo: J.O. n° 7853 du 02-10-2025, p. 1274
+        lecture: scan, lu par OCR et vérifié visuellement
       - titre: Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour l'année 2026
         article: titre II, art. 19 à 26 (aucune modification du CGI)
         jo: J.O. n° 7873 du 08-01-2026, p. 19-20

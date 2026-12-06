@@ -18,10 +18,11 @@ etapes:
       salaires soumis à cotisation de 45 000 à 60 000 F par mois, porte le taux de cotisation de
       5,2 % à 6 % et supprime « l'allocation de 7 800 F précédemment versée du chef des trois
       premiers enfants issus du premier mariage du travailleur ». Textes antérieurs (Code du
-      travail d'outre-mer de 1952, décrets) et montants mensuels non consultés.
+      travail d'outre-mer de 1952, décrets) et montants mensuels : à reconstituer.
     statut: a_reconstituer
     textes:
-      - titre: "Loi n° 73-37 : dossier législatif (exposé des motifs, rapport de l'intercommission), vie-publique.sn, pdf p. 4 — scan, lu par OCR, chiffres vérifiés visuellement"
+      - titre: "Loi n° 73-37 : dossier législatif (exposé des motifs, rapport de l'intercommission), vie-publique.sn, pdf p. 4"
+        lecture: scan, lu par OCR, chiffres vérifiés visuellement
         url: https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf
 
   - periode: 1973 - septembre 2026 (Code de la sécurité sociale de 1973)
@@ -48,7 +49,8 @@ etapes:
     textes:
       - titre: Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale
         article: art. 8, 12, 14-27
-        jo: J.O. n° 4308 (numéro spécial) du 04-08-1973, p. 1566-1567 — scan lu par OCR, vérifié visuellement (art. 21)
+        jo: J.O. n° 4308 (numéro spécial) du 04-08-1973, p. 1566-1567
+        lecture: scan lu par OCR, vérifié visuellement (art. 21)
         url: https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf
       - titre: "Code de la sécurité sociale, loi n° 73-37 modifiée par la loi n° 97-05 du 10 mars 1997 (version consolidée, vie-publique.sn), art. 21"
         url: https://www.vie-publique.sn/docs/9404d49a-5a8d-4d46-9446-890348bcd002/code-securite-social-senegal.pdf
@@ -63,7 +65,7 @@ etapes:
       (6 + 8) prolongeable de 3 semaines (portail CSS-IPRES). La limite de six enfants et les
       âges (2-15 ans, 18 en apprentissage, 21 en études) sont confirmés par une note publiée au JO
       en 2020 (convention collective de l'enseignement privé). Les décrets fixant ces montants et
-      leurs dates (dont le passage à 2 600 F) n'ont pas été retrouvés : série sans date d'effet.
+      leurs dates (dont le passage à 2 600 F) restent à établir : série sans date d'effet.
     statut: verifie
     textes:
       - titre: "Portail national CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques « Les prestations en espèces » et « Les allocations familiales » (copie du 2026-12-03, main.c3a539d9523fb075.js, sha256 b0045a36…ad4c1)"

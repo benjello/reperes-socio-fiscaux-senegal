@@ -70,7 +70,8 @@ etapes:
     statut: verifie
     textes:
       - titre: Arrêtés ministériels n° 012677 et 012678 du 25 avril 2025
-        jo: J.O. n° 7827 du 17-05-2025, p. 646 (scan, lu par OCR et vérifié visuellement)
+        jo: J.O. n° 7827 du 17-05-2025, p. 646
+        lecture: scan, lu par OCR et vérifié visuellement
         url: https://www.vie-publique.sn/docs/6faf726f-6789-4373-a4b8-a6118f30b3fb/JO-7827-du-17-mai-2025.pdf
 
   - periode: depuis septembre 2026 (base légale)
