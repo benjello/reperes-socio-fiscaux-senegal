@@ -1,6 +1,9 @@
 ---
 title: Repères socio-fiscaux — Sénégal
 subtitle: Sources, comptes nationaux et fiscalité
+format:
+  html:
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.objet-precis}
@@ -11,7 +14,7 @@ Ces repères documentent, dispositif par dispositif, la fiscalité et les grande
 
 ::: {.sommaire-parties}
 
-### I. Les prélèvements
+### I. Les prélèvements {#partie-1}
 
 Ce que l'État prélève : l'impôt sur le revenu des personnes physiques et les impôts indirects (taxe sur la valeur ajoutée, droits de douane), leur héritage colonial, leurs réformes et leur rendement dans le cadre des comptes nationaux.
 
@@ -19,7 +22,7 @@ Ce que l'État prélève : l'impôt sur le revenu des personnes physiques et les
 
   L'impôt sur le revenu — barème progressif, quotient familial et sa lignée de 1860 à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO —, avec le rendement de chaque dispositif et, en annexe, les comptes nationaux et le produit intérieur brut du Sénégal avec leurs bases successives.
 
-### II. La protection sociale
+### II. La protection sociale {#partie-2}
 
 Les cotisations sociales assises sur les salaires : la retraite gérée par l'IPRES et les prestations de la Caisse de sécurité sociale (prestations familiales, accidents du travail), dans le cadre du Code de la sécurité sociale (1973, refondu en 2026).
 
@@ -31,7 +34,7 @@ Les cotisations sociales assises sur les salaires : la retraite gérée par l'IP
 
   Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.
 
-### III. Le marché du travail
+### III. Le marché du travail {#partie-3}
 
 Le salaire minimum : montants successifs et textes qui les fixent.
 
