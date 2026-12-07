@@ -133,4 +133,7 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 - `docs/notes/fiscalite-impots-indirects-plan.yml` : `_impots_indirects.qmd` inclut les blocs
   `_gen/indirects-*.md` (valeurs, historique, continuités TVA et douane, base législative) écrits
   par `socle-engendrer`. Socle verrouillé à `1ee3ce0` ; `socle-verifier-tout` vert.
-- Suite : pages minimales (IS, accises, enregistrement, taxe foncière) en blocs de plan, même patron.
+- ~~Suite : pages minimales en blocs de plan~~ : fait (2026-12-07) — IS, accises, enregistrement, taxe foncière : un plan par page
+  (`docs/notes/fiscalite-<dispositif>-plan.yml`, blocs valeurs, historique, continuités, base
+  législative dans `_gen/`) ; socle verrouillé à `11728ea` ; `socle-verifier-tout` vert.
+  IS sans bloc historique (paramètre à un seul état).

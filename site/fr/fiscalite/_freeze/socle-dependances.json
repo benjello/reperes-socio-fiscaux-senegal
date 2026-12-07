@@ -10,18 +10,9 @@
   "data/seriescache/sn-pib-nominal-base2021.csv": "278cfd2903152f618e0d8a042a59af411e245074",
   "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c"
  },
- "_droits_accises.qmd": {
-  "dispositifs/droits-accises.yml": "7cf6e6ce5bfb86b6259f2a62623aa10d30c6cc03"
- },
- "_droits_enregistrement.qmd": {
-  "dispositifs/droits-enregistrement.yml": "a595baf3e653097806cf0796dce0757b2af2640d"
- },
  "_impot_revenu.qmd": {
   "data/instantanes.yml": "12433d9a47366e31f0fab38c66beaa6d34288cd7",
   "dispositifs/impot-revenu.yml": "d1cefcff1b0683faa3999aaa473cc416d293d25f"
- },
- "_impot_societes.qmd": {
-  "dispositifs/impot-societes.yml": "c3bc6a3c68e2cd2735863657f73819926c83e3f7"
  },
  "_impots_indirects.qmd": {
   "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c",
@@ -34,8 +25,5 @@
   "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "42d5dcfb0b5b50ecc99ff5b429f73f0569ded1f7",
   "site/fr/fiscalite/_gen/indirects-tva-historique.md": "cec012a3fd59d24b5fb1ac884b238e7f633f013d",
   "site/fr/fiscalite/_gen/indirects-tva-valeurs.md": "0e2d966122c9bb25cdfed70061b28bd9a30c7981"
- },
- "_taxe_fonciere.qmd": {
-  "dispositifs/taxe-fonciere.yml": "4dcd6603047b289afc62bc7d35a17d514ff8fe07"
  }
 }

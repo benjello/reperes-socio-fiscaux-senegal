@@ -1,36 +1,18 @@
 # L'impôt sur les sociétés {#sec-is}
 
-```{python}
-#| echo: false
-from socle import dispositif, repere
-from socle.quarto import racine
-from IPython.display import Markdown
-DATE = "2026-12-01"
-disp = dispositif.charger(racine() / "dispositifs" / "impot-societes.yml")
-```
-
 L'impôt sur les sociétés frappe les bénéfices des personnes morales ; un **impôt minimum forfaitaire**, assis sur le chiffre d'affaires, en garantit un plancher. Taux, minimum et régimes dérogatoires sont rattachés aux textes qui les fixent.
 
 ## Les taux en vigueur {#sec-is-taux}
 
-```{python}
-#| output: asis
-Markdown(repere.section_md(disp, None, date=DATE, chronologie=False, base=False))
-```
+{{< include _gen/is-valeurs.md >}}
 
 ## Continuités et ruptures
 
 Les étapes sont datées et rattachées à leur texte ; celles qui n'ont pas pu être établies sur le
 texte même sont signalées comme restant à reconstituer.
 
-```{python}
-#| output: asis
-Markdown(dispositif.chronologie_md(disp))
-```
+{{< include _gen/is-chronologie.md >}}
 
 ## Base législative {.unnumbered}
 
-```{python}
-#| output: asis
-Markdown(dispositif.base_legislative_md(disp))
-```
+{{< include _gen/is-base-legislative.md >}}
