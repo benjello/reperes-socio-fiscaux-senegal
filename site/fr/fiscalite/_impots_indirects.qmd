@@ -3,35 +3,28 @@
 Les principaux impôts indirects du Sénégal sont la **taxe sur la valeur ajoutée** (TVA) et les
 **droits de douane**, ces derniers encadrés par le tarif extérieur commun de la CEDEAO.
 
+<!-- Valeurs, historiques, continuités et base législative : blocs _gen/ écrits par
+socle-engendrer (lancé par socle-verifier-tout) d'après docs/notes/fiscalite-impots-indirects-plan.yml
+(recette de régénération de l'instantané figé : voir ce plan). -->
+
 ```{python}
 #| echo: false
 import sys; sys.path.insert(0, ".")
-from socle import instantanes
-from socle import dispositif
-from socle import repere
 from socle.quarto import racine
 from IPython.display import Markdown
-
-# Valeurs : saisies d'après la loi dans dispositifs/*.yml (parametres:), elles font foi ; l'instantané
-# figé (pas d'import du modèle au rendu) ne sert qu'à repérer les écarts. Régénération :
-#   uv run --with-editable ../openfisca-senegal socle-instantanes --module \
-#   openfisca_senegal:CountryTaxBenefitSystem --demandes data/instantanes_demandes.yml \
-#   --depuis-dispositifs dispositifs --sortie data/instantanes.yml
-_inst = instantanes.lire(racine() / "data" / "instantanes.yml")
-R = racine() / "dispositifs"
-tva = dispositif.charger(R / "tva.yml")
-douane = dispositif.charger(R / "droits-douane.yml")
-DATE = "2026-01-01"
 ```
 
 ## La taxe sur la valeur ajoutée
 
 La [TVA](#g-tva) frappe la consommation. Au Sénégal, elle comporte un taux normal et un taux réduit.
 
-```{python}
-#| output: asis
-Markdown(repere.section_md(tva, _inst, date=DATE, niveau=3, base=False))
-```
+{{< include _gen/indirects-tva-valeurs.md >}}
+
+{{< include _gen/indirects-tva-historique.md >}}
+
+### Continuités et ruptures
+
+{{< include _gen/indirects-tva-chronologie.md >}}
 
 ::: {.callout-note title="Le texte qui fixe les taux"}
 L'**article 369** du Code général des impôts (loi n° 2012-31, J.O. n° 6706 du 31 décembre 2012,
@@ -111,13 +104,12 @@ Les importations hors zone CEDEAO supportent un droit de douane selon le
 [tarif extérieur commun](#g-tarif-exterieur-commun), réparti en cinq bandes, auquel s'ajoutent des
 [prélèvements communautaires](#g-prelevements-communautaires).
 
-```{python}
-#| output: asis
-# Redevance statistique et prélèvement communautaire de solidarité : déclarés dans le dispositif,
-# non publiés tant qu'aucun texte n'en date le taux.
-Markdown(repere.section_md(douane, _inst, date=DATE, ids=["bandes"], niveau=3,
-                           chronologie=False, base=False))
-```
+<!-- Redevance statistique et prélèvement communautaire de solidarité : déclarés dans le
+dispositif, non publiés tant qu'aucun texte n'en date le taux (blocs restreints aux bandes). -->
+
+{{< include _gen/indirects-douane-valeurs.md >}}
+
+{{< include _gen/indirects-douane-historique.md >}}
 
 S'y ajoutent la redevance statistique (1 %) et les prélèvements communautaires de l'UEMOA et de la
 CEDEAO (dont les taux exacts, 0,8 % à 1 %, sont à confirmer sur les textes douaniers).
@@ -134,14 +126,8 @@ rendement de la TVA](#sec-tva-rendement)).
 
 ### Continuités et ruptures
 
-```{python}
-#| output: asis
-Markdown(dispositif.chronologie_md(douane))
-```
+{{< include _gen/indirects-douane-chronologie.md >}}
 
 ## Base législative {.unnumbered}
 
-```{python}
-#| output: asis
-Markdown(dispositif.base_legislative_md(tva) + "\n" + dispositif.base_legislative_md(douane))
-```
+{{< include _gen/indirects-base-legislative.md >}}

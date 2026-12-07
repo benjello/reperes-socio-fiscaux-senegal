@@ -24,12 +24,16 @@
   "dispositifs/impot-societes.yml": "c3bc6a3c68e2cd2735863657f73819926c83e3f7"
  },
  "_impots_indirects.qmd": {
-  "data/instantanes.yml": "12433d9a47366e31f0fab38c66beaa6d34288cd7",
   "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c",
   "data/seriescache/sn-recettes-fiscales.csv": "b22f237e8a72b8817e617fbc09f8aa6db56b2185",
   "data/seriescache/sn-tofe-recettes.csv": "2c172685287c7cca61f6c371914ad7bfce83b612",
-  "dispositifs/droits-douane.yml": "745a9ca4504f30f6f88e97939a63022912a40a1e",
-  "dispositifs/tva.yml": "29f867db1db160306e5e75141c958d9e9ceafc9f"
+  "site/fr/fiscalite/_gen/indirects-base-legislative.md": "fe62f735e2a1b908d3e3cfe7b8d794f3c0b7ed27",
+  "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "73390982893989544a19c0b0d1b96bfd81533dbe",
+  "site/fr/fiscalite/_gen/indirects-douane-historique.md": "3186ef5bd748f82d411a703c976900b880876284",
+  "site/fr/fiscalite/_gen/indirects-douane-valeurs.md": "9040482dfdedb7a6cbf6559b2fbe41b824b29c78",
+  "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "428102edeb9bdfdd4f8ac0ef0d0a9bc6b67c2be3",
+  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "943202113dba5734911e5f2d5a44e284de27a902",
+  "site/fr/fiscalite/_gen/indirects-tva-valeurs.md": "ac30b62c2f21bfe93c72d741cd087fd4d28df662"
  },
  "_taxe_fonciere.qmd": {
   "dispositifs/taxe-fonciere.yml": "4dcd6603047b289afc62bc7d35a17d514ff8fe07"

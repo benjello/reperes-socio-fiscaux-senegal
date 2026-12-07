@@ -127,3 +127,10 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   `nouvelles-taxes-2020` (`docs/notes/sourcage-etapes-accises-2021.md`). Reste : dates d'effet retenues
   (2021-01-01 ; 2021-07-05, date de la loi) faute de clause, à confirmer par une circulaire DGID ou la
   règle d'entrée en vigueur des lois. À committer avec le relèvement du verrou du socle (étape 5).
+
+## Premier plan de chapitre (étape 6 du helper de section, 2026-12-07)
+
+- `docs/notes/fiscalite-impots-indirects-plan.yml` : `_impots_indirects.qmd` inclut les blocs
+  `_gen/indirects-*.md` (valeurs, historique, continuités TVA et douane, base législative) écrits
+  par `socle-engendrer`. Socle verrouillé à `1ee3ce0` ; `socle-verifier-tout` vert.
+- Suite : pages minimales (IS, accises, enregistrement, taxe foncière) en blocs de plan, même patron.
