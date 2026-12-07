@@ -1,4 +1,6 @@
-<!-- Engendré par socle-engendrer depuis le dispositif : ne pas éditer. -->
+```{=comment}
+Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+```
 
 - Instauration de la TVA (1980) — texte à reconstituer
 - Loi du 18 septembre 2001 (taux unique de TVA) — référence à reconstituer

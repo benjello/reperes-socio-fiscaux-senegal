@@ -27,13 +27,13 @@
   "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c",
   "data/seriescache/sn-recettes-fiscales.csv": "b22f237e8a72b8817e617fbc09f8aa6db56b2185",
   "data/seriescache/sn-tofe-recettes.csv": "2c172685287c7cca61f6c371914ad7bfce83b612",
-  "site/fr/fiscalite/_gen/indirects-base-legislative.md": "fe62f735e2a1b908d3e3cfe7b8d794f3c0b7ed27",
-  "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "73390982893989544a19c0b0d1b96bfd81533dbe",
-  "site/fr/fiscalite/_gen/indirects-douane-historique.md": "3186ef5bd748f82d411a703c976900b880876284",
-  "site/fr/fiscalite/_gen/indirects-douane-valeurs.md": "9040482dfdedb7a6cbf6559b2fbe41b824b29c78",
-  "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "428102edeb9bdfdd4f8ac0ef0d0a9bc6b67c2be3",
-  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "943202113dba5734911e5f2d5a44e284de27a902",
-  "site/fr/fiscalite/_gen/indirects-tva-valeurs.md": "ac30b62c2f21bfe93c72d741cd087fd4d28df662"
+  "site/fr/fiscalite/_gen/indirects-base-legislative.md": "802b3f69e90a193af0e5d1002aead136a0cb2ca7",
+  "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "2220b9edc41405871ae4806aa46b6f1cf2602ead",
+  "site/fr/fiscalite/_gen/indirects-douane-historique.md": "a8a84fbd4042f79c6ae4530d4f51149ed8e0f7f3",
+  "site/fr/fiscalite/_gen/indirects-douane-valeurs.md": "badd875c4b3348590c48dd5899c41482c6bd6afe",
+  "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "42d5dcfb0b5b50ecc99ff5b429f73f0569ded1f7",
+  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "cec012a3fd59d24b5fb1ac884b238e7f633f013d",
+  "site/fr/fiscalite/_gen/indirects-tva-valeurs.md": "0e2d966122c9bb25cdfed70061b28bd9a30c7981"
  },
  "_taxe_fonciere.qmd": {
   "dispositifs/taxe-fonciere.yml": "4dcd6603047b289afc62bc7d35a17d514ff8fe07"
