@@ -35,3 +35,18 @@ La section « Ce qui manque » de `site/fr/fiscalite/_annexe_comptes_nation.qmd`
   lignes vides dans le TOFE EDEN 2018-2022 → annexes budgétaires, DGID/DGD ;
 - une fois ces catégories isolées, afficher `structure_recettes_md` (structure des recettes par
   catégorie) et `ratios_prelevements_md` (prélèvements obligatoires stricto sensu).
+
+## 2026-12-07 : rendement par le bloc du socle (non commité)
+
+- `_impots_indirects.qmd` (`sec-tva-rendement`) : la cellule écrite à la main est remplacée par le
+  bloc `{type: rendement, ref: tva}` du plan `fiscalite-impots-indirects-plan.yml`
+  (`_gen/indirects-tva-rendement.md`) et une figure `figure_rendement` (% du PIB). `plan-macro.yml` :
+  `base_pib: 2014`, `unite`, `serie_prix: sn-ipc` (montants aux prix de 2024),
+  `denominateurs.recettes_publiques` (sn-tofe-recettes). Table identique à l'ancienne, plus la
+  colonne aux prix constants ; golden re-capturé (3 lignes).
+- ~~Bloquant avant rendu en CI : push du socle~~ : fait (socle a7d9ac0, verrou relevé) ;
+  `socle-verifier-tout --tout` OK sans `--with-editable`.
+- 2026-12-07 : en-tête « Recettes fiscales » au lieu de « Rendement » (`libelles` du rattachement
+  `tva`, socle `Rattachement.libelles`) ; golden re-capturé.
+- Reste : les citations [@bceaoeden] et [@ansd2024cn] sont passées dans la prose (les sources du
+  bloc viennent de la colonne `source` du cache, sans clé bibliographique).

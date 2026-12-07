@@ -8,11 +8,18 @@
 titre: Plan comptes nationaux — Sénégal
 pays: SN
 # PIB nominal par base (ANSD) : les ratios sont calculés à l'intérieur d'une base, jamais raccordés.
-# Pas de base_pib : les vues rendent les deux bases, chacune avec sa base.
+# base_pib : base retenue par la vue « rendement » (bloc du chapitre des impôts indirects) ; les
+# ratios ne sont jamais raccordés entre bases.
 series_pib:
   2014: sn-pib-nominal
   2021: sn-pib-nominal-base2021
+base_pib: 2014
 serie_tofe: sn-tofe-recettes
+# Rendement d'un dispositif (socle.plan.rendement_md, bloc `rendement` des plans de chapitre).
+unite: Md FCFA
+serie_prix: sn-ipc                 # IHPC annuel (BCEAO EDEN) ; montants constants aux prix de 2024
+denominateurs:
+  recettes_publiques: {serie: sn-tofe-recettes, libelle: recettes totales et dons}
 
 rattachements:
   - ref: impot-revenu
@@ -26,6 +33,7 @@ rattachements:
     libelle: Taxe sur la valeur ajoutée
     ligne_tofe: Recettes fiscales
     serie_rendement: sn-recettes-fiscales
+    libelles: {rendement: Recettes fiscales}   # la série est l'agrégat, pas la seule TVA
 
   - ref: droits-douane
     categorie: recette_fiscale

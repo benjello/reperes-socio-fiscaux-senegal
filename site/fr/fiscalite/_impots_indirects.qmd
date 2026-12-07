@@ -45,54 +45,18 @@ comme meilleure approximation disponible du bloc des impôts indirects. Les lign
 **« Impôts sur le commerce extérieur »** (rattachée aux [droits de douane](#sec-douane-rendement)) sont **vides** (« - ») dans
 ce TOFE : leur rendement reste **à reconstituer** et aucune série n'est publiée ici tant qu'aucune valeur n'est sourcée. On présente le rendement des recettes fiscales et sa part dans les
 **recettes totales** et dans le **PIB**, pour les seules années où **les deux séries existent**.
-Les chiffres sont ceux des séries publiées par la BCEAO à la date de consultation indiquée en source.
+Les recettes viennent du TOFE du Sénégal publié par la BCEAO [@bceaoeden], le PIB nominal des comptes nationaux de l'ANSD en base 2014 [@ansd2024cn] et les prix de l'indice harmonisé des prix à la consommation (BCEAO EDEN), qui sert à exprimer les montants aux prix de 2024.
+
+{{< include _gen/indirects-tva-rendement.md >}}
 
 ```{python}
 #| echo: false
-#| output: asis
-from socle import cache, quarto
-
-def _n(cell):
-    c = str(cell or "").strip().replace(" ", "").replace("\u202f", "").replace(",", ".")
-    if c in ("", "-"):
-        return None
-    try:
-        return float(c)
-    except ValueError:
-        return None
-
-base = racine() / "data" / "seriescache"
-rf = {l["periode"]: _n(l["valeur"]) for l in cache.lire("sn-recettes-fiscales", base)}
-pibn = {l["periode"]: _n(l["valeur"]) for l in cache.lire("sn-pib-nominal", base)}
-rec = {l["periode"]: _n(l["valeur"]) for l in cache.lire("sn-tofe-recettes", base)}
-
-ans, parts_pib = [], []
-corps = ["| Année | Recettes fiscales (Md FCFA) | En % des recettes totales et dons | En % du PIB |",
-         "|---|---:|---:|---:|"]
-for a in sorted(set(rf) & set(pibn)):
-    v, p = rf[a], pibn[a]
-    if v is None or p in (None, 0):
-        continue
-    part_pib = 100.0 * v / p
-    r = rec.get(a)
-    part_rec = f"{100.0 * v / r:.1f} %" if r not in (None, 0) else "—"
-    ans.append(int(a)); parts_pib.append(part_pib)
-    corps.append(f"| {a} | {v:,.1f} | {part_rec} | {part_pib:.1f} % |".replace(",", " ").replace(".", ","))
-table = "\n".join(corps) + "\n\n: Rendement des recettes fiscales, part dans les recettes et le PIB {#tbl-rendement-fiscal}\n"
-
-fig = quarto.figure_serie(ans, parts_pib, xlabel="Année",
-                          ylabel="Recettes fiscales (% du PIB)") if ans else None
-sources = ("- Recettes fiscales : BCEAO EDEN, TOFE du Sénégal, ligne « Recettes fiscales » [@bceaoeden].\n"
-           "- Recettes totales et dons : BCEAO EDEN, TOFE du Sénégal [@bceaoeden].\n"
-           "- PIB nominal : ANSD, comptes nationaux base 2014 [@ansd2024cn].")
-Markdown(quarto.figure_tabs(
-    fig, table, slug="rendement-fiscal",
-    caption="Rendement des recettes fiscales du Sénégal (% du PIB, base 2014)",
-    sources_md=sources,
-    note_lecture=(f"Ratios calculés pour les seules années couvertes par les deux séries "
-                  f"({ans[0]}-{ans[-1]}). « Impôts directs » et « commerce extérieur » "
-                  "restent à reconstituer (lignes vides dans le TOFE EDEN)."),
-))
+#| label: fig-rendement-fiscal
+#| fig-cap: "Recettes fiscales du Sénégal en % du PIB (base 2014)"
+from socle import plan as socle_plan
+_ = socle_plan.figure_rendement(socle_plan.charger(racine() / "plan-macro.yml"), "tva",
+                                dossier=racine() / "data" / "seriescache", mesure="ratio_pib",
+                                ylabel="Recettes fiscales (% du PIB)")
 ```
 
 La pression fiscale au sens large (recettes totales et dons rapportées au PIB) est présentée dans

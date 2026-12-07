@@ -4,7 +4,7 @@
   "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c",
   "data/seriescache/sn-tofe-recettes.csv": "2c172685287c7cca61f6c371914ad7bfce83b612",
   "dispositifs/pib.yml": "86cb6e2ac52597f9664a77f9ec6010e3a1ae219b",
-  "plan-macro.yml": "c86d95ce478489e00c160ef86e23f49924dcc592"
+  "plan-macro.yml": "22da3ddef98be1aa93235bd31aa2047fbc45e1e9"
  },
  "_annexe_pib.qmd": {
   "data/seriescache/sn-pib-nominal-base2021.csv": "278cfd2903152f618e0d8a042a59af411e245074",
@@ -12,18 +12,22 @@
  },
  "_impot_revenu.qmd": {
   "data/instantanes.yml": "12433d9a47366e31f0fab38c66beaa6d34288cd7",
-  "dispositifs/impot-revenu.yml": "d1cefcff1b0683faa3999aaa473cc416d293d25f"
+  "dispositifs/impot-revenu.yml": "d1cefcff1b0683faa3999aaa473cc416d293d25f",
+  "site/fr/fiscalite/figdata/ir-bareme-evolution.csv": "bd762e5a4a41f74f86e3a0c019e54ef400ce0719",
+  "site/fr/fiscalite/figdata/ir-bareme-evolution.csv.yml": "32684ebbec6d70b9d4954f4f911bb3a5df06bf02",
+  "site/fr/fiscalite/figdata/ir-tms.csv": "1e7f949832d7c19cebc5113fd3918b5ed7cba25c",
+  "site/fr/fiscalite/figdata/ir-tms.csv.yml": "a5021913c648937e51f17f88e1ca75d1cee60007"
  },
  "_impots_indirects.qmd": {
-  "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c",
-  "data/seriescache/sn-recettes-fiscales.csv": "b22f237e8a72b8817e617fbc09f8aa6db56b2185",
-  "data/seriescache/sn-tofe-recettes.csv": "2c172685287c7cca61f6c371914ad7bfce83b612",
+  "dispositifs/tva.yml": "29f867db1db160306e5e75141c958d9e9ceafc9f",
+  "plan-macro.yml": "22da3ddef98be1aa93235bd31aa2047fbc45e1e9",
   "site/fr/fiscalite/_gen/indirects-base-legislative.md": "802b3f69e90a193af0e5d1002aead136a0cb2ca7",
   "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "2220b9edc41405871ae4806aa46b6f1cf2602ead",
   "site/fr/fiscalite/_gen/indirects-douane-historique.md": "a8a84fbd4042f79c6ae4530d4f51149ed8e0f7f3",
   "site/fr/fiscalite/_gen/indirects-douane-valeurs.md": "badd875c4b3348590c48dd5899c41482c6bd6afe",
   "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "42d5dcfb0b5b50ecc99ff5b429f73f0569ded1f7",
   "site/fr/fiscalite/_gen/indirects-tva-historique.md": "cec012a3fd59d24b5fb1ac884b238e7f633f013d",
+  "site/fr/fiscalite/_gen/indirects-tva-rendement.md": "a2cf69db2479623c84957efdd75a4a2c622c6f46",
   "site/fr/fiscalite/_gen/indirects-tva-valeurs.md": "0e2d966122c9bb25cdfed70061b28bd9a30c7981"
  }
 }
