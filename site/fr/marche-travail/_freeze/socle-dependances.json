@@ -1,4 +1,7 @@
 {
+ "#resultats": {
+  "_salaire_minimum.qmd": "80a1afb866066f5d44dd25420cdd180d630fdbfa"
+ },
  "_salaire_minimum.qmd": {
   "data/smig.csv": "7f1422ccbd8a30b64c74c1afb482601224768342",
   "dispositifs/smig.yml": "9bc06e6883c7b969800c9bcb6895d04c4bb9f6e9"

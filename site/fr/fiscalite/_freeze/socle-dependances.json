@@ -1,4 +1,10 @@
 {
+ "#resultats": {
+  "_annexe_comptes_nation.qmd": "54aa62ebdfa3e38ef9530bc46278952aa9c61578",
+  "_annexe_pib.qmd": "4b7df9ffb19e4eb4fda31cd62b17df0b82a3811a",
+  "_impot_revenu.qmd": "b9b2abb940be71de30b7b29b16f7ae54e4b73169",
+  "_impots_indirects.qmd": "0dc6c621ddc38a5bdbb885d418322297712d0d03"
+ },
  "_annexe_comptes_nation.qmd": {
   "data/seriescache/sn-pib-nominal-base2021.csv": "278cfd2903152f618e0d8a042a59af411e245074",
   "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c",
