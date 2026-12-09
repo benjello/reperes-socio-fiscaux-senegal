@@ -1,0 +1,18 @@
+# Millésimes en vigueur des grandeurs pivots (convention : socle-socio-fiscal/docs/conventions/pivots.md).
+# Contrôle : uv run --project ../socle-socio-fiscal socle-pivots --etat
+# Dépôt de données régional : sources-afrique-ouest (pivots/pivots.yml, docs/chaines/pivots.md).
+depot_donnees: ../sources-afrique-ouest
+exclure: [local_site]
+pivots:
+  pib-courant-ansd:
+    # Classeur Tableaux-publication_CN2025_provisoire_MAJ_1_22-09-2026.xlsx (base 2021, 2014-2025),
+    # lu par scripts/ansd_pib.py. Pivot en millions de FCFA, cache en milliards arrondis à 0,1.
+    millesime: "2026-09-22"
+    echelle: 0.001
+    series: [sn-pib-nominal-base2021]
+  ihpc-bceao:
+    # IHPC annuel, ensemble (EDEN A_5 via DBnomics), lu par sources-afrique-ouest/scripts/ihpc_bceao_extraire.py
+    # (API DBnomics, indexée 2025-03-19 = dernier commit de bceao-source-data). Cache depuis 1971
+    # (point isolé de 1967 écarté), le pivot garde 1967 : sans effet sur le contrôle.
+    millesime: "2025-03-19"
+    series: [sn-ipc]

@@ -5,6 +5,14 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
 
 ## À faire
 
+- **Grandeurs pivots** (2026-12-09) : `pivots.lock.yml` épingle `pib-courant-ansd` au millésime
+  2026-09-22 (classeur lu par `scripts/ansd_pib.py`), `echelle: 0.001` ; dépôt de données
+  `../sources-afrique-ouest` (`docs/chaines/pivots.md`, backlog `docs/notes/backlog-veille-pivots.md`).
+  Contrôle : `uv run --project ../socle-socio-fiscal socle-pivots --etat`. À faire : relever le
+  verrou du socle (la clé `echelle` n'est lue qu'après commit du socle) ; `ihpc-bceao` épinglé
+  au 2025-03-19 (série `sn-ipc`, suite 14) ; `depenses-tofe-bceao` (ligne D1) capturé en amont,
+  à épingler quand une série de dépenses entrera au cache ; population à capturer ; `catalog.yml` n'a pas
+  de `raw`/`output`, donc `--etat` ne voit que les séries déclarées dans `series`.
 - **Séries de rendement par impôt** (`serie_rendement` des rattachements, aujourd'hui vides) :
   rendement de l'impôt sur le revenu, de la TVA et des droits de douane, versés au cache
   (`data/seriescache/`). Débloquent les vues `plan.ratios_prelevements_md` (prélèvements
