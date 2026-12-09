@@ -171,3 +171,13 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
 - `socle-verifier-tout` : golden en écart attendu (non recapturé) ; pytest `test_catalogue_valide`
   rouge (`sn.tofe_depenses` absent de `TABLEAUX_EDEN`, catalog.yml modifié hors de ce chantier) ;
   le rendu exige le socle ≥ 2f1363a (`socle.plan.figure_rendement_parts`).
+
+## Modèle 0.13.0-0.14.0 (PR openfisca-senegal #110, #114, fusionnées le 10/12/2026) — reports
+- #110 (barème IR 43 % au-delà de 50 M, LFR 2022 ; cotisations IPRES/CSS) fusionnée : la recapture
+  depuis master perdait sinon la tranche à 43 %.
+- #114 : IS/IMF au 2012-01-01 (CGI art. 718, exercices clos au 31/12/2012) ; `official_journal_date`.
+- À trancher : LF 2025 (publiée le 13/01, valeurs au 2025-01-15, sans clause « à compter du 1er janvier ») ;
+  accises du CGI 2012 au 2013-01-01 par convention (droit commun ≈ 2013-01-04) ; accises LF 2021 et
+  LF 2024 au 1er janvier ; 2018-04-04 (jour férié, loi n° 70-14 non lue).
+- Pas de date de J.O. pour le taux réduit de TVA ni pour les règlements UEMOA (douane).
+- Pivots : contrôle rouge (recettes-fiscales-tofe-bceao, « valeurs périmées » suspectes) — autre session.
