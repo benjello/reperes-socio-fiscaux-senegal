@@ -10,7 +10,9 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
   `../sources-afrique-ouest` (`docs/chaines/pivots.md`, backlog `docs/notes/backlog-veille-pivots.md`).
   Contrôle : `uv run --project ../socle-socio-fiscal socle-pivots --etat`. Verrou du socle relevé (suite 17) ; `ihpc-bceao` épinglé
   au 2025-03-19 (série `sn-ipc`, suite 14) ; `depenses-tofe-bceao` (ligne D1) épinglé au 2025-03-19
-  (série `sn-tofe-depenses`, version post-audit, suite 17) ; `--etat` : 3 à jour. À faire : population à capturer ; `catalog.yml` n'a pas
+  (série `sn-tofe-depenses`, version post-audit, suite 17) ; `pib-volume-ansd` épinglé au 2026-09-22
+  (série `sn-pib-volume-base2021`, `echelle: 0.001`, suite 20) ; `--etat` : 4 à jour. Recettes du TOFE
+  (`sn-tofe-recettes`, `sn-recettes-fiscales`) sans pivot, reporté (règle de datation EDEN direct à fixer). À faire : population à capturer ; `catalog.yml` n'a pas
   de `raw`/`output`, donc `--etat` ne voit que les séries déclarées dans `series`.
 - **Séries de rendement par impôt** (`serie_rendement` des rattachements, aujourd'hui vides) :
   rendement de l'impôt sur le revenu, de la TVA et des droits de douane, versés au cache

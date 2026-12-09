@@ -10,6 +10,12 @@ pivots:
     millesime: "2026-09-22"
     echelle: 0.001
     series: [sn-pib-nominal-base2021]
+  pib-volume-ansd:
+    # Même classeur que pib-courant-ansd (feuille « Ressources et emplois de B&S », volume chaîné,
+    # référence 2021). Pivot en millions de FCFA, cache en milliards arrondis à 0,1.
+    millesime: "2026-09-22"
+    echelle: 0.001
+    series: [sn-pib-volume-base2021]
   ihpc-bceao:
     # IHPC annuel, ensemble (EDEN A_5 via DBnomics), lu par sources-afrique-ouest/scripts/ihpc_bceao_extraire.py
     # (API DBnomics, indexée 2025-03-19 = dernier commit de bceao-source-data). Cache depuis 1971
