@@ -113,9 +113,11 @@ parametres:
     libelle: Contribution foncière des propriétés bâties
     champ: valeur locative ; tous locaux depuis 2018 (7,5 % pour les usines de 2013 à 2017)
     unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.contribution_fonciere.cfpb
     valeurs: {"2013-01-01": 0.05, "2018-01-01": 0.05}
   - id: cfpnb
     libelle: Contribution foncière des propriétés non bâties
     champ: valeur vénale
     unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.contribution_fonciere.cfpnb
     valeurs: {"2013-01-01": 0.05}

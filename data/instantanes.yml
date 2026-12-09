@@ -1,9 +1,219 @@
 _metadonnees:
+  droits-accises.alcools:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+    - Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022,
+      art. 68 (art. 413), 78 (art. 431), 79-80 (art. 444 bis-ter), J.O. n° 7533 du
+      27-05-2022, p. 601, 603-604 - https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
+    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
+      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+    - Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI,
+      exposé des motifs ; art. 6 (art. 413), 7 (art. 434), 8 (art. 439), J.O. n° 7853
+      du 02-10-2025, p. 1272-1274 - https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
+    - Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour 2026 (contrôle
+      négatif), J.O. n° 7873 du 08-01-2026, p. 15-20 - https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
+  droits-accises.alcools_additionnelle_moins_15:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+    - Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022,
+      art. 68 (art. 413), 78 (art. 431), 79-80 (art. 444 bis-ter), J.O. n° 7533 du
+      27-05-2022, p. 601, 603-604 - https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
+    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
+      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+    - Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour 2024, art. 24
+      (art. 432), 25 (art. 444 ter), 37 (art. 412), 38 (art. 424), 40 (art. 413),
+      J.O. n° 7687 du 26-12-2023, p. 1507-1509 - https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
+  droits-accises.alcools_additionnelle_plus_15:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+    - Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022,
+      art. 68 (art. 413), 78 (art. 431), 79-80 (art. 444 bis-ter), J.O. n° 7533 du
+      27-05-2022, p. 601, 603-604 - https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
+    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
+      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+    - Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour 2024, art. 24
+      (art. 432), 25 (art. 444 ter), 37 (art. 412), 38 (art. 424), 40 (art. 413),
+      J.O. n° 7687 du 26-12-2023, p. 1507-1509 - https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
+  droits-accises.alcools_locaux:
+    reference:
+    - Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour 2024, art. 24
+      (art. 432), 25 (art. 444 ter), 37 (art. 412), 38 (art. 424), 40 (art. 413),
+      J.O. n° 7687 du 26-12-2023, p. 1507-1509 - https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
+    - Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI,
+      exposé des motifs ; art. 6 (art. 413), 7 (art. 434), 8 (art. 439), J.O. n° 7853
+      du 02-10-2025, p. 1272-1274 - https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
+    - Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour 2026 (contrôle
+      négatif), J.O. n° 7873 du 08-01-2026, p. 15-20 - https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
+    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
+      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+  droits-accises.autres_boissons:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
+      7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
+      434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+    - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
+      reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+  droits-accises.bouillons_alimentaires:
+    reference:
+    - Loi n° 2021-29 du 5 juillet 2021 portant loi de finances rectificative pour
+      2021, art. 46-48 (chapitres renumérotés), 49-50 (art. 442 bis à quater), J.O.
+      n° 7437 du 09-07-2021, p. 855-856 - https://www.vie-publique.sn/docs/95431a9f-9d54-4950-8d99-3528589654e4/JO-7437-du-09-juillet-2021.pdf
+    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
+      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+  droits-accises.cafe:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+  droits-accises.corps_gras_autres:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
+      7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
+      434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+    - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
+      reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+  droits-accises.corps_gras_beurres:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
+      7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
+      434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+    - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
+      reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+  droits-accises.cosmetiques:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Ordonnance n° 07-2020 du 17 juin 2020 modifiant la loi de finances pour 2020,
+      art. 28 (art. 442), J.O. n° 7337 du 08-07-2020, p. 1410 - https://www.vie-publique.sn/docs/ab88d794-054a-4a18-8ce0-5e3bcb0610d4/JO-7337-du-08-juillet-2020.pdf
+    - Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour 2021, art. 38-40
+      (art. 429, 431, 444 bis à quinquies), J.O. n° 7383 du 24-12-2020, p. 2174-2175
+      - https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf
+    - Loi n° 2021-29 du 5 juillet 2021 portant loi de finances rectificative pour
+      2021, art. 46-48 (chapitres renumérotés), 49-50 (art. 442 bis à quater), J.O.
+      n° 7437 du 09-07-2021, p. 855-856 - https://www.vie-publique.sn/docs/95431a9f-9d54-4950-8d99-3528589654e4/JO-7437-du-09-juillet-2021.pdf
+    - Loi n° 2021-42 du 20 décembre 2021 portant loi de finances pour 2022, art. 21-22
+      (art. 444 quater, 430), J.O. n° 7484 du 24-12-2021, p. 2029 - https://www.vie-publique.sn/docs/061c0cfd-d134-4b37-b4f9-839bf2849a04/JO-7484-du-24-decembre-2021.pdf
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+  droits-accises.produits_petroliers:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+  droits-accises.tabacs:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
+      7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
+      434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+    - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
+      reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+    - Loi n° 2025-02 du 6 janvier 2025 portant loi de finances pour 2025, art. 35
+      (art. 413 a), 36 (art. 434), J.O. n° 7800 du 13-01-2025, p. 37 - https://www.vie-publique.sn/docs/798a2d73-b3f3-4fd6-8967-8eb2e1a6262c/JO-7800-du-13-janvier-2025.pdf
+    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
+      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+    - Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI,
+      exposé des motifs ; art. 6 (art. 413), 7 (art. 434), 8 (art. 439), J.O. n° 7853
+      du 02-10-2025, p. 1272-1274 - https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
+    - Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour 2026 (contrôle
+      négatif), J.O. n° 7873 du 08-01-2026, p. 15-20 - https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
+  droits-accises.textiles:
+    reference:
+    - Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour 2021, art. 38-40
+      (art. 429, 431, 444 bis à quinquies), J.O. n° 7383 du 24-12-2020, p. 2174-2175
+      - https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf
+  droits-accises.the:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+  droits-accises.vehicules:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
   droits-douane.bandes:
     reference:
     - UEMOA, Tarif extérieur commun de l'UEMOA, édition du 17 janvier 2017, préface
       (règlements n° 02/97/CM/UEMOA et n° 06/2014/CM/UEMOA ; entrée en vigueur le
       1er janvier 2000 et le 1er janvier 2015), p. 4-5 du PDF - https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
+  impot-societes.imf_maximum:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
+      (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
+      J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
+      718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-societes.imf_minimum:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
+      (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
+      J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
+      718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-societes.imf_taux:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
+      (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
+      J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
+      718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-societes.taux:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
+      (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
+      J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
+      718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  taxe-fonciere.cfpb:
+    reference:
+    - Code général des impôts (loi n° 2012-31), copie diffusée par l'ITIE Sénégal
+      (PDF du 9 janvier 2013), art. 294 et 302 — copie non officielle, faute des p.
+      1510-1511 du JO n° 6706 - https://itie.sn/wp-content/uploads/2017/03/cgi2013-2.pdf
+    - Loi n° 2018-10 du 30 mars 2018, exposé des motifs, J.O. n° 7082 (numéro spécial)
+      du 30-03-2018, p. 340 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+    - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du Code général
+      des impôts, art. 59 (art. 294 du CGI), 61 (application au 1er janvier 2018)
+      ; exposé des motifs, J.O. n° 7082 (numéro spécial) du 30-03-2018, p. 340, 350-351,
+      359 (texte natif) - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+    - Décret n° 2020-765 du 9 mars 2020 fixant le mode de calcul de la valeur locative
+      des locaux à usage d'habitation imposables à la CFPB, J.O. n° 7280 du 10-03-2020,
+      p. 495-496 (texte natif) - https://www.vie-publique.sn/docs/a6458add-c2ea-4802-829f-6755fcfcb2a0/JO-7280-du-10-mars-2020.pdf
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+  taxe-fonciere.cfpnb:
+    reference:
+    - Code général des impôts (loi n° 2012-31), copie diffusée par l'ITIE Sénégal
+      (PDF du 9 janvier 2013), art. 294 et 302 — copie non officielle, faute des p.
+      1510-1511 du JO n° 6706 - https://itie.sn/wp-content/uploads/2017/03/cgi2013-2.pdf
+    - Loi n° 2018-10 du 30 mars 2018, exposé des motifs, J.O. n° 7082 (numéro spécial)
+      du 30-03-2018, p. 340 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
+      2 (règle rapportée par https://github.com/lexifina/senegal-law)
   tva.taux_normal:
     reference:
     - Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions
@@ -20,6 +230,57 @@ _metadonnees:
       motifs, J.O. n° 6861 du 18-07-2015 - http://web.archive.org/web/20220730084606/http://www.jo.gouv.sn/spip.php?article10403
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 369,
       J.O. n° 6706 du 31-12-2012, p. 1525 - https://www.dgid.sn/loi-reglement
+droits-accises.alcools:
+  '2013-01-04': 0.4
+  '2022-05-29': 0.5
+  '2025-10-04': 0.65
+droits-accises.alcools_additionnelle_moins_15:
+  '2013-01-04': 800
+  '2022-05-29': 2000
+  '2024-01-01': 800
+droits-accises.alcools_additionnelle_plus_15:
+  '2013-01-04': 3000
+  '2022-05-29': 6000
+  '2024-01-01': 3000
+droits-accises.alcools_locaux:
+  '2024-01-01': 0.25
+  '2025-10-04': 0.4
+droits-accises.autres_boissons:
+  '2013-01-04': 0.03
+  '2018-04-04': 0.05
+droits-accises.bouillons_alimentaires:
+  '2021-07-11': 0.15
+droits-accises.cafe:
+  '2013-01-04': 0.05
+droits-accises.corps_gras_autres:
+  '2013-01-04': 0.05
+  '2018-04-04': 0.1
+droits-accises.corps_gras_beurres:
+  '2013-01-04': 0.12
+  '2018-04-04': 0.15
+droits-accises.cosmetiques:
+  '2013-01-04': 0.1
+  '2020-07-11': 0.1
+droits-accises.produits_petroliers:
+  essence_ordinaire:
+    '2013-01-04': 19847
+  essence_pirogue:
+    '2013-01-04': 3856
+  gasoil:
+    '2013-01-04': 10395
+  supercarburant:
+    '2013-01-04': 21665
+droits-accises.tabacs:
+  '2013-01-04': 0.45
+  '2018-04-04': 0.5
+  '2025-01-15': 0.7
+  '2025-10-04': 1.0
+droits-accises.textiles:
+  '2021-01-01': 0.05
+droits-accises.the:
+  '2013-01-04': 0.05
+droits-accises.vehicules:
+  '2013-01-04': 0.1
 droits-douane.bandes:
   biens_specifiques:
     '2015-01-01': 0.35
@@ -39,6 +300,14 @@ droits-douane.prelevement_communautaire_solidarite:
   '2007-01-01': 0.01
 droits-douane.redevance_statistique:
   '2007-01-01': 0.01
+impot-societes.imf_maximum:
+  '2012-01-01': 5000000
+impot-societes.imf_minimum:
+  '2012-01-01': 500000
+impot-societes.imf_taux:
+  '2012-01-01': 0.005
+impot-societes.taux:
+  '2012-01-01': 0.3
 ir_bareme_2026:
 - - 0.0
   - 0.0
@@ -83,6 +352,11 @@ ir_baremes_histoire:
     - 0.4
   - - 50000000.0
     - 0.43
+taxe-fonciere.cfpb:
+  '2013-01-01': 0.05
+  '2018-01-01': 0.05
+taxe-fonciere.cfpnb:
+  '2013-01-01': 0.05
 tva.taux_normal:
   '2001-09-21': 0.18
 tva.taux_reduit:

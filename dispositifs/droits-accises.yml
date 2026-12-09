@@ -50,8 +50,10 @@ etapes:
       10 % (art. 439-440) ; produits cosmétiques 10 %, 15 % pour les dépigmentants (art. 442) ;
       produits pétroliers, tarif par hectolitre : supercarburant 21 665 F, essence ordinaire
       19 847 F, essence pirogue 3 856 F, gasoil 10 395 F, diminué de 1 000 F/hl (sauf pirogue)
-      représentatif de la taxe sur les véhicules (art. 443-444).
-    date_effet: "2013-01-01"
+      représentatif de la taxe sur les véhicules (art. 443-444). En vigueur le 4 janvier 2013 :
+      l'art. 718 ne fixe pas de date d'application aux accises, d'où l'entrée en vigueur de droit
+      commun (JO n° 6706 du 31/12/2012 + délai de la loi n° 70-14), comme dans le modèle.
+    date_effet: "2013-01-04"
     rupture: true
     statut: verifie
     textes:
@@ -221,77 +223,91 @@ parametres:
     libelle: Tabacs
     champ: cigarettes et autres produits du tabac (en 2013, 40 % pour les cigarettes économiques)
     unite: "%"
-    valeurs: {"2013-01-01": 0.45, "2018-04-04": 0.50, "2025-01-15": 0.70, "2025-10-04": 1.00}
-    etapes: {"2013-01-01": cgi-2012}
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.tabacs
+    valeurs: {"2013-01-04": 0.45, "2018-04-04": 0.50, "2025-01-15": 0.70, "2025-10-04": 1.00}
+    etapes: {"2013-01-04": cgi-2012}
   - id: alcools
     libelle: Boissons alcoolisées
     champ: boissons et liquides alcoolisés
     unite: "%"
-    valeurs: {"2013-01-01": 0.40, "2022-05-29": 0.50, "2025-10-04": 0.65}
-    etapes: {"2013-01-01": cgi-2012}
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.alcools
+    valeurs: {"2013-01-04": 0.40, "2022-05-29": 0.50, "2025-10-04": 0.65}
+    etapes: {"2013-01-04": cgi-2012}
   - id: alcools_locaux
     libelle: Boissons alcoolisées produites localement
     unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.alcools_locaux
     valeurs: {"2024-01-01": 0.25, "2025-10-04": 0.40}
   - id: alcools_additionnelle_moins_15
     libelle: Taxe additionnelle, boissons de plus de 6° à 15°
     champ: par litre (d'alcool de 2013 à 2024, de liquide alcoolisé depuis 2025)
     unite: FCFA
-    valeurs: {"2013-01-01": 800, "2022-05-29": 2000, "2024-01-01": 800}
-    etapes: {"2013-01-01": cgi-2012}
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.alcools_additionnelle_moins_15
+    valeurs: {"2013-01-04": 800, "2022-05-29": 2000, "2024-01-01": 800}
+    etapes: {"2013-01-04": cgi-2012}
   - id: alcools_additionnelle_plus_15
     libelle: Taxe additionnelle, boissons de plus de 15°
     champ: par litre (d'alcool de 2013 à 2024, de liquide alcoolisé depuis 2025)
     unite: FCFA
-    valeurs: {"2013-01-01": 3000, "2022-05-29": 6000, "2024-01-01": 3000}
-    etapes: {"2013-01-01": cgi-2012}
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.alcools_additionnelle_plus_15
+    valeurs: {"2013-01-04": 3000, "2022-05-29": 6000, "2024-01-01": 3000}
+    etapes: {"2013-01-04": cgi-2012}
   - id: autres_boissons
     libelle: Autres boissons
     champ: boissons non alcoolisées, hors eau (jus de fruits et de légumes depuis 2018)
     unite: "%"
-    valeurs: {"2013-01-01": 0.03, "2018-04-04": 0.05}
-    etapes: {"2013-01-01": cgi-2012}
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.autres_boissons
+    valeurs: {"2013-01-04": 0.03, "2018-04-04": 0.05}
+    etapes: {"2013-01-04": cgi-2012}
   - id: cafe
     libelle: Café
     unite: "%"
-    valeurs: {"2013-01-01": 0.05}
-    etapes: {"2013-01-01": cgi-2012}
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.cafe
+    valeurs: {"2013-01-04": 0.05}
+    etapes: {"2013-01-04": cgi-2012}
   - id: the
     libelle: Thé
     unite: "%"
-    valeurs: {"2013-01-01": 0.05}
-    etapes: {"2013-01-01": cgi-2012}
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.the
+    valeurs: {"2013-01-04": 0.05}
+    etapes: {"2013-01-04": cgi-2012}
   - id: corps_gras_beurres
     libelle: Corps gras alimentaires, beurres et crèmes
     unite: "%"
-    valeurs: {"2013-01-01": 0.12, "2018-04-04": 0.15}
-    etapes: {"2013-01-01": cgi-2012}
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.corps_gras_beurres
+    valeurs: {"2013-01-04": 0.12, "2018-04-04": 0.15}
+    etapes: {"2013-01-04": cgi-2012}
   - id: corps_gras_autres
     libelle: Autres corps gras alimentaires
     champ: huiles d'arachide exclues
     unite: "%"
-    valeurs: {"2013-01-01": 0.05, "2018-04-04": 0.10}
-    etapes: {"2013-01-01": cgi-2012}
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.corps_gras_autres
+    valeurs: {"2013-01-04": 0.05, "2018-04-04": 0.10}
+    etapes: {"2013-01-04": cgi-2012}
   - id: vehicules
     libelle: Véhicules
     champ: véhicules de tourisme de 13 CV et plus en 2013, tous depuis 2018, tous véhicules importés depuis octobre 2025
     unite: "%"
-    valeurs: {"2013-01-01": 0.10}
-    etapes: {"2013-01-01": cgi-2012}
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.vehicules
+    valeurs: {"2013-01-04": 0.10}
+    etapes: {"2013-01-04": cgi-2012}
   - id: cosmetiques
     libelle: Produits cosmétiques
     champ: taux unique depuis 2020 (15 % pour les dépigmentants auparavant)
     unite: "%"
-    valeurs: {"2013-01-01": 0.10, "2020-07-11": 0.10}
-    etapes: {"2013-01-01": cgi-2012}
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.cosmetiques
+    valeurs: {"2013-01-04": 0.10, "2020-07-11": 0.10}
+    etapes: {"2013-01-04": cgi-2012}
   - id: textiles
     libelle: Produits textiles
     unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.textiles
     valeurs: {"2021-01-01": 0.05}
     etapes: {"2021-01-01": nouvelles-taxes-2020#2}
   - id: bouillons_alimentaires
     libelle: Bouillons alimentaires
     unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.bouillons_alimentaires
     valeurs: {"2021-07-11": 0.15}
     etapes: {"2021-07-11": nouvelles-taxes-2020#3}
   - id: produits_petroliers
@@ -299,10 +315,11 @@ parametres:
     libelle: Produits pétroliers
     champ: Produit
     unite: FCFA/hl
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.produits_petroliers
     libelles:
       supercarburant: Supercarburant
       essence_ordinaire: Essence ordinaire
       essence_pirogue: Essence pirogue
       gasoil: Gasoil
-    valeurs: {"2013-01-01": {supercarburant: 21665, essence_ordinaire: 19847, essence_pirogue: 3856, gasoil: 10395}}
-    etapes: {"2013-01-01": cgi-2012}
+    valeurs: {"2013-01-04": {supercarburant: 21665, essence_ordinaire: 19847, essence_pirogue: 3856, gasoil: 10395}}
+    etapes: {"2013-01-04": cgi-2012}
