@@ -3,7 +3,7 @@
   "_annexe_comptes_nation.qmd": "99a72054dced1a7c5955ad24f13eea74be2fed92",
   "_annexe_pib.qmd": "7e34c22cba5f86ee642f73e6388d8165e103f074",
   "_impot_revenu.qmd": "f62f459386e412843a4e6d33e1fc483d66cc8ddc",
-  "_impots_indirects.qmd": "60e276f3d9895d0e82809b259aedf42a3cdf498f"
+  "_impots_indirects.qmd": "1c289a24b28481c07161944caa25b67555a275b4"
  },
  "_annexe_comptes_nation.qmd": {
   "catalog.yml": "1cc32d3dea7c57575895d667780cabb124626df8",
@@ -43,7 +43,7 @@
   "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "cbfa162811ba2ccac53b8a574c1576d68813c0d6",
   "site/fr/fiscalite/_gen/indirects-tva-historique.md": "1179aa7b180c11be6e5424a2dd2482a95583a013",
   "site/fr/fiscalite/_gen/indirects-tva-valeurs.md": "0e2d966122c9bb25cdfed70061b28bd9a30c7981",
-  "site/fr/fiscalite/figdata/rendement-fiscal.csv": "a6c4246da31162005a902291fd77e7834ddc9bbc",
-  "site/fr/fiscalite/figdata/rendement-fiscal.csv.yml": "fd5b4d1749fb3e8d1d1fe4ea07492ad5b1f3dc23"
+  "site/fr/fiscalite/figdata/rendement-fiscal.csv": "fec7e900aa7fac92c0b06592038e4a7481ac55b4",
+  "site/fr/fiscalite/figdata/rendement-fiscal.csv.yml": "69a0586b5d95872db6b3ca8fdf181b5575f2091d"
  }
 }
