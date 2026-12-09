@@ -145,7 +145,11 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)
 
 - **Dates (décision du 10/12/2026, voir socle `.pi/agents/modeliste.md`)** : date de la valeur = entrée en vigueur (obligatoire) ; sans clause d'effet, JO + délai légal (CIV 3 jours francs, décret 61-175 ; SN lois 70-14/2021-21 ; Mali à documenter). `official_journal_date` = date réelle du JO, absente si pas de JO ou inconnue ; signature, délai, raisonnement → `documentation`.
+- [x] PR modèle https://github.com/openfisca/openfisca-senegal/pull/115 (0.15.0, FUSIONNÉE le 10/12, 8d6e5e7 ; dispositif accises redaté 2013-01-04, 21 chemins ajoutés accises/IS/foncier, instantané recapturé, 0 écart) : accises CGI 2012 redatées 2013-01-04 (loi 70-14, art. 2 ; art. 718 ne couvre que IR/IS/salaires) ; foncier reste 2013-01-01 (règle 2). Après fusion : instantané, dispositifs droits-accises.
+- [ ] Paramètres CSS (AT/MP, prestations familiales, code 1973) datés 2013-01-01 sans lien avec le CGI : à redater.
+- [ ] Sans chemin : droits-enregistrement (9 paramètres, absents du modèle).
 - [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même page _impots_indirects) ; déploiement à la prochaine poussée.
+- [ ] Test modèle impots_indirects/tva.yaml en échec sur master (antérieur à la PR 115).
 
 Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-09-2001, JO 6007 du
 18-09-2001, lue ; étape `taux-reduit-2011`, 10 % au 2011-01-01, annonce), `droits-accises.yml`
