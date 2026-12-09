@@ -52,7 +52,11 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
 - **Séries** : seuils du barème et abattements en FCFA constants (IHPC `sn.ipc` catalogué, non
   capturé) ; population couverte (rôles d'IR — arrêté n° 036360, JO 7703 —, DGID) ; rendement
   budgétaire de l'IR (lois de règlement, annexes de recettes, DGID), puis ratio au PIB par base ;
-  série coloniale capitation / IR (Cogneau et al. 2018, annexe) ; montant de la subvention COVID
+  série coloniale capitation / IR (Cogneau et al. 2018, annexe ; fichiers du papier JEH reçus des
+  auteurs le 07/12/2026, rangés hors dépôt en attendant la licence : `FrEmpirePubFin.xlsx` couvre
+  l'**AOF agrégée** 1905-1967, 27 années, pas le Sénégal seul ; capitation (« head taxes ») et
+  impôts directs modernes par tête, en F 1937 PPA ; à rapprocher des budgets locaux pour isoler le
+  Sénégal) ; montant de la subvention COVID
   (art. 185 bis). La figure du taux marginal supérieur pourrait remonter à 1998 (droit progressif).
 - **CGU** : naissance (2004), tarif et évolution 2013-2026.
 - **Glossaire** (non modifié pour ne pas toucher les autres pages) : entrées utiles — retenue à la
@@ -137,3 +141,33 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   (`docs/notes/fiscalite-<dispositif>-plan.yml`, blocs valeurs, historique, continuités, base
   législative dans `_gen/`) ; socle verrouillé à `11728ea` ; `socle-verifier-tout` vert.
   IS sans bloc historique (paramètre à un seul état).
+
+## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)
+
+Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-09-2001, JO 6007 du
+18-09-2001, lue ; étape `taux-reduit-2011`, 10 % au 2011-01-01, annonce), `droits-accises.yml`
+(dates de signature → entrée en vigueur, alignées sur la PR #113 : 2018-04-04, 2020-07-11,
+2021-07-11, 2022-05-29, 2025-01-15, 2025-10-04 ; jalon 2001 dans l'étape « avant 2013 »),
+`droits-enregistrement.yml` (droit fixe 10 000 F : 2019 → 2020-01-01, LF 2020 ; étape LFR 2022 →
+2022-05-29), `droits-douane.yml` (bandes TEC UEMOA au 2000-01-01, d'après FMI/modèle). Reports :
+- **Règle 3 de la convention** (« date de publication au J.O. ») appliquée comme *entrée en vigueur
+  de droit commun* (publication + délai des lois n° 70-14 / n° 2021-21), comme le modèle : à confirmer
+  par l'utilisateur ; sinon toutes ces dates reculent de 1 à 5 jours (dispositifs **et** PR #112/#113).
+- **2018-04-04** (loi n° 2018-10) : jour férié lui-même, « date à confirmer » dans le modèle ; textes
+  des lois n° 70-14 et n° 2021-21 non lus (règle rapportée par lexifina/senegal-law).
+- **LF 2025** publiée le 13-01-2025 : règle 1 (1er janvier N) contre 2025-01-15 (modèle) — gardé
+  2025-01-15 (pas de rétroactivité lue) ; à arbitrer.
+- **IS/IMF** : 2012-12-31 (art. 718, exercices clos au 31-12-2012 ; modèle idem) contre 2012-01-01
+  par la règle 2 / `datation: revenus` — à arbitrer ; `Parametre.datation` absent du socle verrouillé
+  (c301dfe), disponible à partir de 2f1363a : relever le verrou.
+- Enregistrement : CGI 2012 au 2012-12-31 (TVA, accises : 2013-01-01) ; loi n° 2015-06 datée de sa
+  signature (JO non identifié) ; JO de la LF 2020 (loi n° 2019-17) à lire (2019 non moissonné).
+- Taxe foncière : étape LFR 2022 au 2022-05-27 (exonérations) — règle 2 suggérerait 2023-01-01.
+- Taux réduit TVA : texte instituant de 2011 non retrouvé (piste : loi n° 2012-04 du 3 janvier 2012,
+  lien dri.gouv.sn mort ; LF 2011) ; taux de 20 %/10 % d'avant 2001 non datés.
+- Douane : taux 2000 du FMI (IMF Country Report 00/91), page non vérifiée ; RS et PCS toujours sans texte.
+- Après fusion des PR #112/#113 : recapturer `data/instantanes.yml`, ajouter `chemin:` aux accises,
+  IS, foncier (30 paramètres « sans chemin ») ; `metadata.official_journal_date` (règle 4) absent des PR.
+- `socle-verifier-tout` : golden en écart attendu (non recapturé) ; pytest `test_catalogue_valide`
+  rouge (`sn.tofe_depenses` absent de `TABLEAUX_EDEN`, catalog.yml modifié hors de ce chantier) ;
+  le rendu exige le socle ≥ 2f1363a (`socle.plan.figure_rendement_parts`).

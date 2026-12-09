@@ -52,11 +52,10 @@ Les recettes viennent du TOFE du Sénégal publié par la BCEAO [@bceaoeden], le
 ```{python}
 #| echo: false
 #| label: fig-rendement-fiscal
-#| fig-cap: "Recettes fiscales du Sénégal en % du PIB (base 2014)"
+#| fig-cap: "Recettes fiscales du Sénégal : montants (Md FCFA courants et aux prix de 2024), en % du PIB (base 2014) et des recettes totales et dons du TOFE"
 from socle import plan as socle_plan
-_ = socle_plan.figure_rendement(socle_plan.charger(racine() / "plan-macro.yml"), "tva",
-                                dossier=racine() / "data" / "seriescache", mesure="ratio_pib",
-                                ylabel="Recettes fiscales (% du PIB)")
+_ = socle_plan.figure_rendement_parts(socle_plan.charger(racine() / "plan-macro.yml"), "tva",
+                                      dossier=racine() / "data" / "seriescache")
 ```
 
 La pression fiscale au sens large (recettes totales et dons rapportées au PIB) est présentée dans

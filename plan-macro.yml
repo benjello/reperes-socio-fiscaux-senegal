@@ -20,6 +20,7 @@ unite: Md FCFA
 serie_prix: sn-ipc                 # IHPC annuel (BCEAO EDEN) ; montants constants aux prix de 2024
 denominateurs:
   recettes_publiques: {serie: sn-tofe-recettes, libelle: recettes totales et dons}
+  depenses_etat: {serie: sn-tofe-depenses, libelle: dépenses totales et prêts nets}
 
 rattachements:
   - ref: impot-revenu

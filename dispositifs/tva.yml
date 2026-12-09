@@ -11,13 +11,39 @@ etapes:
     textes:
       - titre: Instauration de la TVA (1980) — texte à reconstituer
 
-  - periode: à partir de 2001
-    nature: Passage à un taux unique de TVA de 18 %
-    date_effet: "2001-09-24"
+  - periode: à partir de septembre 2001
+    nature: >
+      Passage à un taux unique de TVA de 18 % (nouvel art. 299 du CGI de 1992), en application de
+      la directive n° 02/98/CM/UEMOA ; le taux normal de 20 % et le taux réduit de 10 % alors en
+      vigueur (exposé des motifs) disparaissent. La loi ne fixe pas de date d'effet : elle entre
+      en vigueur à Dakar le troisième jour suivant le dépôt du J.O. qui la publie (loi n° 70-14 du
+      6 février 1970, art. 2), soit le 21 septembre 2001 pour le J.O. du mardi 18 septembre.
+    date_effet: "2001-09-21"
     rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions du livre II du Code général des impôts
+        article: art. 2 (art. 299 du CGI) ; exposé des motifs
+        jo: J.O. n° 6007 du 18-09-2001
+        lecture: texte de la loi lu sur le site du J.O. (copie Wayback Machine) ; règle de la loi n° 70-14 reprise du modèle OpenFisca (texte de 1970 non lu)
+        url: http://web.archive.org/web/20220822112900/http://www.jo.gouv.sn/spip.php?article1695
+
+  - id: taux-reduit-2011
+    periode: à partir de 2011 (taux réduit)
+    nature: >
+      Rétablissement d'un taux réduit de 10 % pour les prestations d'hébergement et de
+      restauration des établissements d'hébergement touristique agréés, décidé par le
+      gouvernement « en janvier 2011 » en transposition de la directive n° 02/2009/CM/UEMOA.
+      Texte instituant non retrouvé : la date (1er janvier 2011) est une convention, le mois
+      seul étant connu par l'exposé des motifs d'une loi de 2015.
+    date_effet: "2011-01-01"
     statut: annonce
     textes:
-      - titre: Loi du 18 septembre 2001 (taux unique de TVA) — référence à reconstituer
+      - titre: Loi n° 2015-13 du 3 juillet 2015 portant statut fiscal spécial des entreprises touristiques installées dans le pôle touristique de la Casamance
+        article: exposé des motifs
+        jo: J.O. n° 6861 du 18-07-2015
+        lecture: texte lu sur le site du J.O. (copie Wayback Machine)
+        url: http://web.archive.org/web/20220730084606/http://www.jo.gouv.sn/spip.php?article10403
 
   - periode: depuis 2013
     nature: >
@@ -25,8 +51,8 @@ etapes:
       (prestations d'hébergement et de restauration fournies par les établissements
       d'hébergement touristique agréés). Le CGI ne fixe pas de date d'effet propre à la TVA
       (art. 718-719 visent l'impôt sur le revenu et les art. 529-530) : le 1er janvier 2013
-      est retenu par convention (code promulgué et publié le 31 décembre 2012). L'existence du
-      taux réduit avant 2013 n'est pas vérifiée.
+      est retenu par convention (code promulgué et publié le 31 décembre 2012). Le taux réduit
+      existait depuis 2011 (étape précédente).
     date_effet: "2013-01-01"
     rupture: true
     statut: verifie
@@ -108,18 +134,20 @@ etapes:
         jo: J.O. n° 7873 du 08-01-2026, p. 19-20
 
 # Paramètres chiffrés (socle.repere) : valeurs saisies d'après la loi (elles font foi) ; le chemin
-# désigne le paramètre du modèle, capturé pour repérer les écarts (dates du modèle : bouche-trou).
+# désigne le paramètre du modèle, capturé pour repérer les écarts. Dates alignées sur le modèle daté
+# (openfisca-senegal 0.11.3, PR #112 : 2001-09-21 et 2011-01-01) ; l'instantané capturé sur master
+# porte encore les dates bouche-trou de 2007 jusqu'à la fusion.
 parametres:
   - id: taux_normal
     libelle: Taux normal
     champ: cas général
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.tva.taux_normal
-    valeurs: {"2001-09-24": 0.18, "2013-01-01": 0.18}
+    valeurs: {"2001-09-21": 0.18, "2013-01-01": 0.18}
   - id: taux_reduit
     libelle: Taux réduit
     glossaire: taux-reduit
     champ: hébergement et restauration touristiques agréés
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.tva.taux_reduit
-    valeurs: {"2013-01-01": 0.10}
+    valeurs: {"2011-01-01": 0.10, "2013-01-01": 0.10}

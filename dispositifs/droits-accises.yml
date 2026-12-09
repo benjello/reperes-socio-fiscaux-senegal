@@ -6,6 +6,12 @@
 # recoupement et de fil des lois modificatives ; il n'est cité seul que pour ce que le JO n'a pas
 # montré (statut annonce).
 # Dépouillement : docs/notes/depouillement-retraites-accises.md (2026-12-03).
+# Datation (convention de date, 10/12/2026, règle 3 ; alignée sur openfisca-senegal 0.12.0, PR #113) :
+# faute de clause d'effet, une loi modificative prend effet à son entrée en vigueur de droit commun,
+# non à sa signature : troisième jour suivant le dépôt du J.O., prorogé par dimanche ou férié (loi
+# n° 70-14 du 6 février 1970, art. 2) jusqu'en 2021, puis un jour franc après la publication (loi
+# n° 2021-21 du 2 mars 2021, art. 10, J.O. n° 7409). Loi de finances de l'année N publiée avant le
+# 1er janvier : 1er janvier N (règle 1). CGI 2012 : 1er janvier 2013 par convention.
 
 id: droits-accises
 titre: Droits d'accises (taxes spécifiques du Code général des impôts)
@@ -16,9 +22,18 @@ etapes:
       reconstitués (JO n° 5476 introuvable). L'exposé des motifs du CGI 2012 indique seulement que
       la refonte étend « le champ des droits d'accises aux produits cosmétiques et aux véhicules à
       grosse cylindrée » — ces deux taxes sont donc nouvelles en 2013.
+      Jalon connu : la loi n° 2001-07 (directive n° 03/98/CM/UEMOA) fond les taxes sur l'alcool et
+      sur les boissons gazeuses en une taxe sur les boissons (alcools 30 %, parfums 10 %, boissons
+      gazeuses 2,75 %), porte la taxe sur les tabacs à 30 % pour les importations comme pour la
+      production locale (suppression du taux réduit de 15 %) et ramène la taxe sur le café de
+      30 % à 3,8 % (taux du thé).
     statut: a_reconstituer
     textes:
       - titre: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476 introuvable)
+      - titre: Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions du livre II du CGI
+        article: art. 4 (art. 328-344), 5 (art. 353, 368) ; exposé des motifs
+        jo: J.O. n° 6007 du 18-09-2001
+        url: http://web.archive.org/web/20220822112900/http://www.jo.gouv.sn/spip.php?article1695
       - titre: Loi n° 2012-31 du 31 décembre 2012 portant CGI
         article: exposé des motifs
         jo: J.O. n° 6706 du 31-12-2012, p. 1448
@@ -67,7 +82,7 @@ etapes:
       création d'une taxe sur les sachets en plastique de 3 F par gramme (art. 444 bis-ter).
       Arrêté n° 019479 du 17 août 2018 : base minimale de 280 F par paquet de 20 cigarettes
       (connu par le CGI annoté de la DGID seulement).
-    date_effet: "2018-03-30"
+    date_effet: "2018-04-04"
     rupture: true
     statut: verifie
     textes:
@@ -89,7 +104,7 @@ etapes:
       les produits textiles de 5 % (art. 444 quater-quinquies). LFR 2021 : taxe sur les bouillons
       alimentaires de 15 % (art. 442 bis à quater). LF 2022 : exonérations (tissus destinés à la
       confection, art. 444 quater ; corps gras destinés à la production, art. 430).
-    date_effet: "2020-06-17"
+    date_effet: "2020-07-11"
     statut: verifie
     textes:
       - titre: Ordonnance n° 07-2020 du 17 juin 2020 modifiant la loi de finances pour 2020
@@ -117,7 +132,7 @@ etapes:
       emballages plastiques : taxe ad valorem (avec contenu : 0,5 % / 0,3 % du prix de cession
       local, 0,6 % / 0,8 % de la valeur en douane à l'import ; sans contenu : 1,5 % local, 2,5 %
       import ; préformes et films exonérés, art. 444 bis-ter).
-    date_effet: "2022-05-27"
+    date_effet: "2022-05-29"
     statut: verifie
     textes:
       - titre: Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022
@@ -147,7 +162,7 @@ etapes:
       quantité de liquide alcoolisé contenue dans chaque boisson (et non plus sur la teneur en
       alcool, art. 413 a). Taux de 50 % entre 2018 et 2024 présumé : aucune modification de
       l'art. 434 dans le corpus 2020-2024 (LF 2019 et 2020 non contrôlées).
-    date_effet: "2025-01-13"
+    date_effet: "2025-01-15"
     statut: verifie
     textes:
       - titre: Loi n° 2025-02 du 6 janvier 2025 portant loi de finances pour 2025
@@ -162,7 +177,7 @@ etapes:
       (art. 434) ; taxe sur les véhicules (10 %) étendue à tous les véhicules importés (art. 439).
       Mesures du Plan de redressement économique et social (exposé des motifs). La loi de finances
       pour 2026 (loi n° 2025-19) ne modifie aucune taxe spécifique (articles 1-26 lus).
-    date_effet: "2025-10-02"
+    date_effet: "2025-10-04"
     rupture: true
     statut: verifie
     textes:
@@ -198,43 +213,43 @@ etapes:
 # Valeurs saisies d'après les textes des étapes (socle.repere) ; elles font foi. Un point n'est
 # saisi qu'au changement. Taxes textile (LF 2021, art. 40) et bouillons (LFR 2021, art. 50) :
 # rattachées aux textes 2 et 3 de l'étape nouvelles-taxes-2020 ; la loi ne fixe pas de date
-# d'effet (retenu : 1er janvier 2021 pour la LF, date de la loi pour la LFR, statut annonce ; note
-# docs/notes/sourcage-etapes-accises-2021.md). Non saisis : taxes sur les emballages plastiques
+# d'effet (retenu : 1er janvier 2021 pour la LF ; pour la LFR, J.O. du 9 juillet 2021 + un jour
+# franc = 11 juillet 2021 ; note docs/notes/sourcage-etapes-accises-2021.md). Non saisis : taxes sur les emballages plastiques
 # (assiette changeante) ; taxes antérieures à 2013.
 parametres:
   - id: tabacs
     libelle: Tabacs
     champ: cigarettes et autres produits du tabac (en 2013, 40 % pour les cigarettes économiques)
     unite: "%"
-    valeurs: {"2013-01-01": 0.45, "2018-03-30": 0.50, "2025-01-13": 0.70, "2025-10-02": 1.00}
+    valeurs: {"2013-01-01": 0.45, "2018-04-04": 0.50, "2025-01-15": 0.70, "2025-10-04": 1.00}
     etapes: {"2013-01-01": cgi-2012}
   - id: alcools
     libelle: Boissons alcoolisées
     champ: boissons et liquides alcoolisés
     unite: "%"
-    valeurs: {"2013-01-01": 0.40, "2022-05-27": 0.50, "2025-10-02": 0.65}
+    valeurs: {"2013-01-01": 0.40, "2022-05-29": 0.50, "2025-10-04": 0.65}
     etapes: {"2013-01-01": cgi-2012}
   - id: alcools_locaux
     libelle: Boissons alcoolisées produites localement
     unite: "%"
-    valeurs: {"2024-01-01": 0.25, "2025-10-02": 0.40}
+    valeurs: {"2024-01-01": 0.25, "2025-10-04": 0.40}
   - id: alcools_additionnelle_moins_15
     libelle: Taxe additionnelle, boissons de plus de 6° à 15°
     champ: par litre (d'alcool de 2013 à 2024, de liquide alcoolisé depuis 2025)
     unite: FCFA
-    valeurs: {"2013-01-01": 800, "2022-05-27": 2000, "2024-01-01": 800}
+    valeurs: {"2013-01-01": 800, "2022-05-29": 2000, "2024-01-01": 800}
     etapes: {"2013-01-01": cgi-2012}
   - id: alcools_additionnelle_plus_15
     libelle: Taxe additionnelle, boissons de plus de 15°
     champ: par litre (d'alcool de 2013 à 2024, de liquide alcoolisé depuis 2025)
     unite: FCFA
-    valeurs: {"2013-01-01": 3000, "2022-05-27": 6000, "2024-01-01": 3000}
+    valeurs: {"2013-01-01": 3000, "2022-05-29": 6000, "2024-01-01": 3000}
     etapes: {"2013-01-01": cgi-2012}
   - id: autres_boissons
     libelle: Autres boissons
     champ: boissons non alcoolisées, hors eau (jus de fruits et de légumes depuis 2018)
     unite: "%"
-    valeurs: {"2013-01-01": 0.03, "2018-03-30": 0.05}
+    valeurs: {"2013-01-01": 0.03, "2018-04-04": 0.05}
     etapes: {"2013-01-01": cgi-2012}
   - id: cafe
     libelle: Café
@@ -249,13 +264,13 @@ parametres:
   - id: corps_gras_beurres
     libelle: Corps gras alimentaires, beurres et crèmes
     unite: "%"
-    valeurs: {"2013-01-01": 0.12, "2018-03-30": 0.15}
+    valeurs: {"2013-01-01": 0.12, "2018-04-04": 0.15}
     etapes: {"2013-01-01": cgi-2012}
   - id: corps_gras_autres
     libelle: Autres corps gras alimentaires
     champ: huiles d'arachide exclues
     unite: "%"
-    valeurs: {"2013-01-01": 0.05, "2018-03-30": 0.10}
+    valeurs: {"2013-01-01": 0.05, "2018-04-04": 0.10}
     etapes: {"2013-01-01": cgi-2012}
   - id: vehicules
     libelle: Véhicules
@@ -267,7 +282,7 @@ parametres:
     libelle: Produits cosmétiques
     champ: taux unique depuis 2020 (15 % pour les dépigmentants auparavant)
     unite: "%"
-    valeurs: {"2013-01-01": 0.10, "2020-06-17": 0.10}
+    valeurs: {"2013-01-01": 0.10, "2020-07-11": 0.10}
     etapes: {"2013-01-01": cgi-2012}
   - id: textiles
     libelle: Produits textiles
@@ -277,8 +292,8 @@ parametres:
   - id: bouillons_alimentaires
     libelle: Bouillons alimentaires
     unite: "%"
-    valeurs: {"2021-07-05": 0.15}
-    etapes: {"2021-07-05": nouvelles-taxes-2020#3}
+    valeurs: {"2021-07-11": 0.15}
+    etapes: {"2021-07-11": nouvelles-taxes-2020#3}
   - id: produits_petroliers
     type: ensemble
     libelle: Produits pétroliers

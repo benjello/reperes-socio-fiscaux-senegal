@@ -10,6 +10,7 @@ TABLEAUX_EDEN = {
     "sn.pib_nominal": "3",
     "sn.pib_constant": "17",
     "sn.tofe": "2",
+    "sn.tofe_depenses": "2",  # même tableau A_2 (TOFE), ligne D1
     "sn.ipc": "5",
 }
 

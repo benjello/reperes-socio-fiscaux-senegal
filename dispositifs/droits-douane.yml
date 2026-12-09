@@ -4,14 +4,19 @@ titre: Droits de douane (tarif extérieur commun)
 etapes:
   - periode: depuis 2000
     nature: >
-      Tarif extérieur commun de l'UEMOA (union douanière) : droit de douane, redevance statistique
-      et prélèvement communautaire de solidarité.
+      Tarif extérieur commun de l'UEMOA (union douanière), adopté par le règlement
+      n° 02/97/CM/UEMOA du 28 novembre 1997 et entré en vigueur le 1er janvier 2000 : droit de
+      douane en quatre catégories (0 %, 5 %, 10 %, 20 %), redevance statistique et prélèvement
+      communautaire de solidarité. Les quatre taux ne sont pas lus dans le règlement de 1997 :
+      ils viennent du FMI (rapport sur le Sénégal de 2000, page non vérifiée).
     date_effet: "2000-01-01"
     rupture: true
     statut: annonce
     textes:
-      - titre: Tarif extérieur commun de l'UEMOA
-        url: https://www.uemoa.int/
+      - titre: Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur commun de l'UEMOA, cité par la préface du TEC de l'UEMOA (édition du 17 janvier 2017), p. 2-3
+        url: https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
+      - titre: "FMI, Senegal: Recent Economic Developments, IMF Staff Country Report n° 00/91, 2000 (taux des quatre catégories)"
+        lecture: page non vérifiée (document scanné) ; source reprise de la documentation du modèle
 
   - periode: depuis 2015
     nature: >
@@ -26,8 +31,9 @@ etapes:
       - titre: Prélèvements communautaires (RS, PCS, PCC, PUA)
         url: https://www.douanes.ci/node/42571
 
-# Paramètres chiffrés (socle.repere). Bandes du TEC CEDEAO saisies d'après le tarif (elles font
-# foi) ; le nœud du modèle porte aussi la redevance statistique et le PCS, déclarés à part et
+# Paramètres chiffrés (socle.repere). Bandes du TEC UEMOA (2000 : quatre catégories, d'après le
+# FMI et le modèle, PR #112) puis CEDEAO (2015 : cinquième bande) ; le nœud du modèle porte
+# aussi la redevance statistique et le PCS, déclarés à part et
 # non publiés tant qu'aucun texte n'en date le taux (dates du modèle : bouche-trou).
 parametres:
   - id: bandes
@@ -37,6 +43,11 @@ parametres:
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.droits_douane
     valeurs:
+      "2000-01-01":
+        exonere: 0
+        equipements: 0.05
+        consommation_intermediaire: 0.10
+        consommation_finale: 0.20
       "2015-01-01":
         exonere: 0
         equipements: 0.05
