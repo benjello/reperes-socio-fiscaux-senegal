@@ -144,6 +144,8 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)
 
+- **Dates (décision du 10/12/2026, voir socle `.pi/agents/modeliste.md`)** : date de la valeur = entrée en vigueur (obligatoire) ; sans clause d'effet, JO + délai légal (CIV 3 jours francs, décret 61-175 ; SN lois 70-14/2021-21 ; Mali à documenter). `official_journal_date` = date réelle du JO, absente si pas de JO ou inconnue ; signature, délai, raisonnement → `documentation`.
+
 Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-09-2001, JO 6007 du
 18-09-2001, lue ; étape `taux-reduit-2011`, 10 % au 2011-01-01, annonce), `droits-accises.yml`
 (dates de signature → entrée en vigueur, alignées sur la PR #113 : 2018-04-04, 2020-07-11,
