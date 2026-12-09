@@ -29,3 +29,15 @@ pivots:
     # (4 803,6) — voir sources-afrique-ouest/docs/chaines/pivots.md § BCEAO.
     millesime: "2025-03-19"
     series: [sn-tofe-depenses]
+  recettes-tofe-bceao:
+    # Ligne R1 du TOFE (EDEN, KKKFP1001A0AP). Cache sn-tofe-recettes : 2018-2022 = export EDEN direct du
+    # 2026-11-27 (millésime daté de l'export, couverture 2018-2022) ; 2015-2017 identiques dans tous les
+    # millésimes ; 2023 (3 859,8) ne vient pas d'EDEN : rapport annuel BCEAO 2025 (annexe, TOFE du
+    # Sénégal) et REF de la LFI 2026 — source à dire au catalogue (sources-afrique-ouest, pivots.md § BCEAO).
+    millesime: "2026-11-27"
+    series: [sn-tofe-recettes]
+  recettes-fiscales-tofe-bceao:
+    # Recettes fiscales du TOFE (EDEN, KKKFP1004A0AP). Cache sn-recettes-fiscales (2018-2022) = export
+    # EDEN direct du 2026-11-27 ; le miroir DBnomics 2025-03-19 donnait 2022 = 3 135,5 (contre 3 058,7).
+    millesime: "2026-11-27"
+    series: [sn-recettes-fiscales]

@@ -11,8 +11,15 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
   Contrôle : `uv run --project ../socle-socio-fiscal socle-pivots --etat`. Verrou du socle relevé (suite 17) ; `ihpc-bceao` épinglé
   au 2025-03-19 (série `sn-ipc`, suite 14) ; `depenses-tofe-bceao` (ligne D1) épinglé au 2025-03-19
   (série `sn-tofe-depenses`, version post-audit, suite 17) ; `pib-volume-ansd` épinglé au 2026-09-22
-  (série `sn-pib-volume-base2021`, `echelle: 0.001`, suite 20) ; `--etat` : 4 à jour. Recettes du TOFE
-  (`sn-tofe-recettes`, `sn-recettes-fiscales`) sans pivot, reporté (règle de datation EDEN direct à fixer). À faire : population à capturer ; `catalog.yml` n'a pas
+  (série `sn-pib-volume-base2021`, `echelle: 0.001`, suite 20). Suite 21 : règle de datation EDEN
+  (millésime = date de lecture d'EDEN ; l'export direct du 2026-11-27 est un millésime partiel 2018-2022
+  des mêmes pivots) ; `recettes-tofe-bceao` et `recettes-fiscales-tofe-bceao` épinglés au 2026-11-27
+  (`sn-tofe-recettes`, `sn-recettes-fiscales`) ; `--etat` : 5 à jour, `depenses-tofe-bceao` **en retard**
+  (l'export direct révise D1 2019-2022, 2022 : 5 725,7 → 6 256,9). À décider ici : monter D1 (cache
+  `sn-tofe-depenses` à deux sources : 2018-2022 export, le reste miroir) ou rester au miroir.
+  - [ ] `catalog.yml` § `sn.tofe` : dire que `sn-tofe-recettes` 2023 (3 859,8) vient du rapport annuel
+    2025 de la BCEAO (annexe A20 ; aussi REF de la LFI 2026), pas d'EDEN (miroir 2025-03-19 : 3 907,8).
+  À faire : population à capturer ; `catalog.yml` n'a pas
   de `raw`/`output`, donc `--etat` ne voit que les séries déclarées dans `series`.
 - **Séries de rendement par impôt** (`serie_rendement` des rattachements, aujourd'hui vides) :
   rendement de l'impôt sur le revenu, de la TVA et des droits de douane, versés au cache
