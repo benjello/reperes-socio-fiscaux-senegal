@@ -145,6 +145,7 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)
 
 - **Dates (décision du 10/12/2026, voir socle `.pi/agents/modeliste.md`)** : date de la valeur = entrée en vigueur (obligatoire) ; sans clause d'effet, JO + délai légal (CIV 3 jours francs, décret 61-175 ; SN lois 70-14/2021-21 ; Mali à documenter). `official_journal_date` = date réelle du JO, absente si pas de JO ou inconnue ; signature, délai, raisonnement → `documentation`.
+- [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même page _impots_indirects) ; déploiement à la prochaine poussée.
 
 Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-09-2001, JO 6007 du
 18-09-2001, lue ; étape `taux-reduit-2011`, 10 % au 2011-01-01, annonce), `droits-accises.yml`
@@ -183,3 +184,14 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
   LF 2024 au 1er janvier ; 2018-04-04 (jour férié, loi n° 70-14 non lue).
 - Pas de date de J.O. pour le taux réduit de TVA ni pour les règlements UEMOA (douane).
 - Pivots : contrôle rouge (recettes-fiscales-tofe-bceao, « valeurs périmées » suspectes) — autre session.
+
+
+## Figures riches (2026-12-09, chantier « figures riches » du socle)
+- [x] Toutes les figures des volumes passent par le composant riche du socle (onglets Graphique,
+  Données exportables, Sources détaillées tirées de `catalog.yml` par `figtools_riche.charger_catalogue`) :
+  rendement (`plan.rendement_onglets`), annexes PIB/comptes, salaire minimum (`figure_escalier_csv`,
+  FCFA courants et constants, IHPC BCEAO), IPRES. Include `_gen/*-rendement.md` retiré (même table dans
+  l'onglet Données). `_freeze` régénéré, golden recapturé, `socle-verifier-tout` vert (`figures_riches : 0`).
+- [x] Commit APRÈS poussée du socle et de socle-uemoa, avec `uv lock --upgrade-package socle-socio-fiscal
+  --upgrade-package socle-uemoa` (les pages appellent les nouvelles fonctions). `.venv` local : socle en
+  éditable, `uv sync --extra site` le rétablit.

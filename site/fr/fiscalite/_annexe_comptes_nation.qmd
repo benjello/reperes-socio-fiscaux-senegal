@@ -112,19 +112,21 @@ tofe = {l["periode"]: _num(l["valeur"]) for l in cache.lire("sn-tofe-recettes", 
 
 pib21 = {l["periode"]: _num(l["valeur"]) for l in cache.lire("sn-pib-nominal-base2021", base)}
 
-annees, ratios = [], []
-corps = ["| Année | Recettes totales et dons (Md FCFA) | PIB base 2014 (Md FCFA) | En % du PIB base 2014 | En % du PIB base 2021 |",
-         "|---|---:|---:|---:|---:|"]
+import pandas as pd
+from socle import figtools_riche as fr
+fr.charger_catalogue(racine() / "catalog.yml")
+annees, ratios, lignes = [], [], []
 for a in sorted(set(pib) & set(tofe)):
     rp, pp = tofe[a], pib[a]
     if rp is None or pp in (None, 0):
         continue
     r = 100.0 * rp / pp
     p21 = pib21.get(a)
-    r21 = f"{100.0 * rp / p21:.1f} %" if p21 else "—"
     annees.append(int(a)); ratios.append(r)
-    corps.append(f"| {a} | {rp:,.1f} | {pp:,.1f} | {r:.1f} % | {r21} |".replace(",", " ").replace(".", ","))
-table = "\n".join(corps) + "\n\n: Recettes totales et dons de l'État en % du PIB, dans chaque base {#tbl-recettes-pib}\n"
+    lignes.append({"Année": a, "Recettes totales et dons (Md FCFA)": round(rp, 1),
+                   "PIB base 2014 (Md FCFA)": round(pp, 1), "En % du PIB base 2014": round(r, 1),
+                   "En % du PIB base 2021": round(100.0 * rp / p21, 1) if p21 else None})
+table = pd.DataFrame(lignes)
 
 fig = quarto.figure_serie(annees, ratios, xlabel="Année",
                           ylabel="Recettes totales et dons (% du PIB)") if annees else None
@@ -133,7 +135,8 @@ sources = ("- Recettes : BCEAO EDEN, TOFE du Sénégal, ligne « Recettes totale
            "[@ansd2026cn].")
 periode = f"{annees[0]}-{annees[-1]}" if annees else "—"
 Markdown(quarto.figure_tabs(
-    fig, table, slug="recettes-pib",
+    fig, table, slug="recettes-pib", generated="{{< meta date >}}",
+    series_ids=("sn-pib-nominal", "sn-pib-nominal-base2021"),
     caption=f"Recettes totales et dons de l'État en % du PIB, {periode} (graphique : base 2014)",
     sources_md=sources,
     note_lecture=(f"Ratio calculé pour les seules années couvertes par les deux séries ({periode}), "

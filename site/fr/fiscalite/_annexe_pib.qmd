@@ -10,9 +10,13 @@ raccordées.
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, ".")
+import pandas as pd
 from socle import cache, quarto
+from socle import figtools_riche as fr
 from socle.quarto import racine
 from IPython.display import Markdown
+
+fr.charger_catalogue(racine() / "catalog.yml")
 
 dossier = racine() / "data" / "seriescache"
 
@@ -23,10 +27,11 @@ def _serie(serie_id):
 
 a14, v14 = _serie("sn-pib-nominal")
 fig = quarto.figure_serie(a14, v14, xlabel="Année", ylabel="PIB nominal (milliards FCFA)")
-table = "| Année | PIB nominal (Md FCFA) |\n|---|---|\n" + "\n".join(
-    f"| {a}{' *' if a == 2023 else ''} | {v:,.0f} |".replace(",", " ") for a, v in zip(a14, v14))
+table = pd.DataFrame({"Année": [f"{a}{' *' if a == 2023 else ''}" for a in a14],
+                      "PIB nominal (Md FCFA)": [round(v) for v in v14]})
 Markdown(quarto.figure_tabs(
-    fig, table, slug="pib-nominal",
+    fig, table, slug="pib-nominal", series_ids=("sn-pib-nominal",),
+    generated="{{< meta date >}}",
     caption=f"PIB nominal du Sénégal en base 2014, {a14[0]}-{a14[-1]}, en milliards de FCFA",
     sources_md=("- ANSD, comptes nationaux 1999-2023, édition de décembre 2024 [@ansd2024cn] ; "
                 "1999-2013 rétropolés [@ansd2018retro].\n"
@@ -41,16 +46,15 @@ Markdown(quarto.figure_tabs(
 a21, v21 = _serie("sn-pib-nominal-base2021")
 fig = quarto.figure_serie(a21, v21, xlabel="Année", ylabel="PIB nominal (milliards FCFA)")
 b14 = dict(zip(a14, v14))
-corps = ["| Année | PIB base 2021 (Md FCFA) | PIB base 2014 (Md FCFA) | Révision |", "|---|---:|---:|---:|"]
+lignes = []
 for a, v in zip(a21, v21):
     marque = " (r)" if a < 2021 else (" (p)" if a == 2025 else "")
-    if a in b14:
-        corps.append(f"| {a}{marque} | {v:,.0f} | {b14[a]:,.0f} | {100 * (v / b14[a] - 1):+.1f} % |"
-                     .replace(",", " ").replace(".", ","))
-    else:
-        corps.append(f"| {a}{marque} | {v:,.0f} | — | — |".replace(",", " "))
+    lignes.append({"Année": f"{a}{marque}", "PIB base 2021 (Md FCFA)": round(v),
+                   "PIB base 2014 (Md FCFA)": round(b14[a]) if a in b14 else None,
+                   "Révision (%)": round(100 * (v / b14[a] - 1), 1) if a in b14 else None})
 Markdown(quarto.figure_tabs(
-    fig, "\n".join(corps), slug="pib-nominal-base2021",
+    fig, pd.DataFrame(lignes), slug="pib-nominal-base2021",
+    series_ids=("sn-pib-nominal-base2021", "sn-pib-nominal"), generated="{{< meta date >}}",
     caption=f"PIB nominal du Sénégal en base 2021, {a21[0]}-{a21[-1]}, en milliards de FCFA",
     sources_md=("- ANSD, comptes nationaux base 2021, tableaux de publication de septembre 2026 "
                 "[@ansd2026cn].\n"

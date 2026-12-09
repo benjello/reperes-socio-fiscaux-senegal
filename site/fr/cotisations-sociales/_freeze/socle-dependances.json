@@ -1,11 +1,14 @@
 {
  "#resultats": {
   "_css.qmd": "112c3c7681e77256baa261ac3b4243db87f0c32c",
-  "_ipres.qmd": "8422a00477ebb78d7d3f047c3e8b40583f419a29",
+  "_ipres.qmd": "281a8618208485aee20502e06d91aa153d835180",
   "_prestations_familiales.qmd": "d4f22e78c21b6ac4cb3659277d895661f459ecda"
  },
  "_css.qmd": {},
- "_ipres.qmd": {},
+ "_ipres.qmd": {
+  "site/fr/cotisations-sociales/figdata/ipres-taux.csv": "3e19d10cb219a5964365d3b51ffa7cfd557aa60e",
+  "site/fr/cotisations-sociales/figdata/ipres-taux.csv.yml": "c18834bafbf1924aac1ae581b0dada8f9671b8e6"
+ },
  "_prestations_familiales.qmd": {
   "dispositifs/prestations-familiales.yml": "97908e169193d3617f1d9df64b9298f1b1365f4e"
  }

@@ -22,7 +22,6 @@ sociale (articles 74 et 212). Les taux ci-dessous sont ceux affichés par le **p
 commun de l'IPRES et de la CSS** [@ndamli2026].
 
 ```{python}
-#| label: fig-ipres-taux
 #| echo: false
 #| output: asis
 regimes = ["Régime général\n(vieillesse / décès)", "Régime complémentaire\ndes cadres"]
@@ -43,11 +42,11 @@ ax.legend(loc="upper right")
 ax.grid(True, axis="y", alpha=0.3)
 fig.tight_layout()
 
-table = (
-    "| Régime | Part patronale | Part salariale | Total |\n"
-    "|---|---|---|---|\n"
-    "| Régime général (vieillesse / décès) | 8,4 % | 5,6 % | **14 %** |\n"
-    "| Régime complémentaire des cadres | 3,6 % | 2,4 % | **6 %** |\n")
+import pandas as pd
+table = pd.DataFrame({
+    "Régime": ["Régime général (vieillesse / décès)", "Régime complémentaire des cadres"],
+    "Part patronale (%)": patronal, "Part salariale (%)": salarial,
+    "Total (%)": [p + s for p, s in zip(patronal, salarial)]})
 sources = (
     "- Taux : **portail officiel IPRES-CSS « Ndamli »**, rubrique « Le taux de cotisations », "
     "consulté le 3 décembre 2026 (statut *vérifié*).\n"
@@ -60,7 +59,7 @@ sources = (
     "- Les **délibérations du conseil d'administration** de l'IPRES fixant ces taux ne sont pas "
     "citées ici : *à reconstituer*.")
 Markdown(quarto.figure_tabs(
-    fig, table, slug="ipres-taux",
+    fig, table, slug="ipres-taux", generated="{{< meta date >}}",
     caption="Cotisations de retraite IPRES : parts patronale et salariale, régime général et régime des cadres, Sénégal (état 2026)",
     sources_md=sources,
     note_lecture=("Barres empilées : la hauteur totale est le taux global (14 % au régime général, "

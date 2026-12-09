@@ -59,9 +59,9 @@
    ]
   },
   "fr/cotisations-sociales/_ipres.html": {
-   "empreinte": "088b7fce049c7fa974b820cff9382d6a85f387fb",
+   "empreinte": "ae7b3dc04827daf1448fe3a3c25c79004f0a8118",
    "figures": 1,
-   "mots_prose": 867,
+   "mots_prose": 869,
    "n_cellules": 12,
    "titres": [
     "Table des matières",
@@ -96,9 +96,9 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "c2ffab707a9b71a6f121b23549436d5db808462f",
+   "empreinte": "9b95f8a5b51d2074ec125a396d6efd6b9b2fa385",
    "figures": 2,
-   "mots_prose": 1168,
+   "mots_prose": 1303,
    "n_cellules": 415,
    "titres": [
     "Table des matières",
@@ -112,16 +112,16 @@
    ]
   },
   "fr/fiscalite/_annexe_pib.html": {
-   "empreinte": "3aebee483da483acf7b76200ccbfdb4f423b941d",
+   "empreinte": "4e807bb6eb81eb64caffaf6e92a87819807b41da",
    "figures": 2,
-   "mots_prose": 287,
+   "mots_prose": 507,
    "n_cellules": 104,
    "titres": [
     "Annexe B — Annexe — Le produit intérieur brut"
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "8c60504e51938aea450f3ef4a22d716044dd27a4",
+   "empreinte": "4254d618e30fc15178f2fd970c6a557067190a35",
    "figures": 0,
    "mots_prose": 650,
    "n_cellules": 214,
@@ -217,9 +217,9 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "9f7cdc2d16b161c29fcc1d814816ed8e44b1c909",
+   "empreinte": "efacdc483658a3e074c129b5ebb877239e9c6b6e",
    "figures": 1,
-   "mots_prose": 1025,
+   "mots_prose": 1216,
    "n_cellules": 135,
    "titres": [
     "Table des matières",
@@ -285,10 +285,10 @@
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "7475e74331f2dd9fa3660bf41c4e7cf2430d84e3",
+   "empreinte": "da9187983834cc97f5adb9d495bc04d0539c2ac0",
    "figures": 1,
-   "mots_prose": 224,
-   "n_cellules": 21,
+   "mots_prose": 364,
+   "n_cellules": 56,
    "titres": [
     "Table des matières",
     "1 Le salaire minimum",
