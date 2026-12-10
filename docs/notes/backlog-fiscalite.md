@@ -49,8 +49,9 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   loi 2004-12 (CGU « annoncée »).
 - **Contexte des réformes** : sources de l'époque pour 2012 (presse, FMI, débats) et exposé des
   motifs / rapport de commission de la LFR 2022 (absent du JO).
-- **Séries** : seuils du barème et abattements en FCFA constants (IHPC `sn.ipc` catalogué, non
-  capturé) ; population couverte (rôles d'IR — arrêté n° 036360, JO 7703 —, DGID) ; rendement
+- **Séries** : ~~seuils du barème en FCFA constants~~ fait (2026-12-09, `socle.bareme_reel`,
+  @fig-ir-annuel, IHPC `sn-ipc`, FCFA de 2024) ; reste les abattements (900 000, 1 800 000 FCFA)
+  en FCFA constants ; population couverte (rôles d'IR — arrêté n° 036360, JO 7703 —, DGID) ; rendement
   budgétaire de l'IR (lois de règlement, annexes de recettes, DGID), puis ratio au PIB par base ;
   série coloniale capitation / IR (Cogneau et al. 2018, annexe ; fichiers du papier JEH reçus des
   auteurs le 07/12/2026, rangés hors dépôt en attendant la licence : `FrEmpirePubFin.xlsx` couvre

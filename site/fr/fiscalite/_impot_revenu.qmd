@@ -473,7 +473,7 @@ fr.figure_tabs(
   famille](_quotient_familial.html)).
 - **Le plafond** est de 43 % du revenu imposable depuis les revenus 2022.
 
-<!-- TODO (statisticien) : seuils du barème (630 000, 1 500 000, 4 000 000, 8 000 000, 13 500 000, 50 000 000 FCFA) et abattements (900 000, 1 800 000 FCFA) en FCFA constants 2013-2026, avec l'IHPC de la BCEAO (série cataloguée, non encore capturée) ; note de lecture : indice, année de référence, valeurs calculées. -->
+<!-- TODO (statisticien) : abattements (900 000, 1 800 000 FCFA) en FCFA constants 2013-2026, avec l'IHPC de la BCEAO, comme les seuils du barème (@sec-ir-bareme-annuel). -->
 <!-- TODO (documentaliste) : population couverte — nombre de foyers imposés et de salariés soumis à la retenue (rôles d'IR, DGID, ANSD), et son complément (revenus exonérés, secteur informel). -->
 
 ::: {.callout-note title="Ce qui est attesté pour 2026"}
@@ -484,6 +484,69 @@ ne les modifie, et les lois de finances de 2014 à 2017 et de 2019 n'ont pas ét
 articles.
 <!-- RECHERCHE ir-2014-2019 : dépouillement IR des lois de finances 2014-2020 et de la loi 2015-06 ; voir docs/notes/backlog-fiscalite.md. -->
 :::
+
+## Le barème année par année, en FCFA constants {#sec-ir-bareme-annuel}
+
+@fig-ir-annuel suit, pour chaque année de revenus de 2013 à 2024, le barème en vigueur, ses seuils
+et le taux d'un même revenu réel. Les FCFA constants sont ceux de 2024, dernière année dont
+l'indice harmonisé des prix à la consommation est publié : chaque montant est multiplié par le
+rapport de l'indice de 2024 à celui de l'année [@bceaoeden]. Les seuils n'ayant pas bougé en francs
+courants, la fin de la tranche à taux nul passe de 801 100 FCFA de 2024 pour les revenus 2013 à
+630 000 pour les revenus 2024, et un revenu de 2 millions de FCFA de 2024 supporte un taux moyen
+de 12,5 % en 2013, de 13,8 % en 2021 et de 16,2 % en 2024 ; l'essentiel de la hausse tient à la
+poussée des prix de 2022 et 2023, non au barème. La loi n° 2022-19 ne joue qu'au sommet : à
+60 millions de FCFA de 2024, le taux marginal passe de 40 % à 43 %.<!-- Choix des vues : un même revenu réel rend la dérive lisible par un taux ; les seuils en FCFA constants en montrent l'origine. -->
+
+```{python}
+#| label: fig-ir-annuel
+#| echo: false
+#| output: asis
+from socle import bareme_reel, cache
+fr.charger_catalogue(racine() / "catalog.yml")
+# Libellés du barème année par année en francs CFA (socle.bareme_reel, clés rr_*).
+fr.set_ui(
+    rr_vue_seuils={"fr": "Seuils en FCFA de {base}"},
+    rr_revenu_ref={"fr": "Revenu de {r} FCFA de {base}"},
+    rr_y_seuil={"fr": "Seuil (FCFA)"},
+    rr_courants={"fr": "FCFA courants"},
+    rr_constants={"fr": "FCFA de {base}"},
+    rr_c_marg_ref={"fr": "Taux marginal à {r} FCFA de {base}"},
+    rr_c_moyen_ref={"fr": "Taux moyen à {r} FCFA de {base}"},
+    rr_u_courants={"fr": "FCFA courants"},
+    rr_u_constants={"fr": "FCFA de {base}"})
+_ihpc = {int(l["periode"]): float(l["valeur"])
+         for l in cache.lire("sn-ipc", racine() / "data" / "seriescache")}
+_baremes_dates = {"2013-01-01": baremes_ir["revenus 2013"], "2022-01-01": baremes_ir["revenus 2022"]}
+_revenus_ref = (2_000_000, 8_000_000, 60_000_000)  # FCFA de l'année de base
+_base = 2024  # dernière année dont l'IHPC est publié
+_lignes = bareme_reel.lignes_revenu_reel(_baremes_dates, debut=2013, fin=2026, indice=_ihpc,
+                                         base=_base, revenus=_revenus_ref)
+_tab = {"revenus": _revenus_ref, "base": _base, "base_indice": 2014,
+        "libelles_baremes": {"2013-01-01": "loi n° 2012-31", "2022-01-01": "loi n° 2022-19"}}
+fr.figure_tabs(
+    bareme_reel.vues_revenu_reel(_lignes, revenus=_revenus_ref, base=_base, debut=2013),
+    bareme_reel.table_plate(bareme_reel.table_revenu_reel(_lignes, **_tab)),
+    "ir-bareme-evolution", "sn-ipc",
+    slug="ir-bareme-annuel", nominal=False,
+    caption=("Impôt sur le revenu, année par année : taux d'un même revenu réel et seuils du "
+             "barème en FCFA de 2024, revenus 2013 à 2024, Sénégal"),
+    note_lecture=(
+        "Vue « Taux d'un revenu réel constant » : trois revenus imposables de 2, 8 et 60 millions "
+        "de FCFA de 2024, convertis chaque année en FCFA courants par l'indice harmonisé des prix "
+        "à la consommation (BCEAO, moyenne annuelle), puis imposés au barème de l'année ; trait "
+        "plein : taux moyen, droit rapporté au revenu, barème appliqué par tranche ; tireté : taux "
+        "marginal. Les taux s'entendent avant réduction pour charges de famille et plafond. Vue "
+        "« Seuils en FCFA de 2024 » : fin de la tranche à taux nul et début de la tranche au taux "
+        "le plus élevé, en trait plein en FCFA de 2024 et en tireté en FCFA courants ; le seuil du "
+        "taux le plus élevé saute en 2022 parce que la tranche à 43 % commence à 50 millions. Le "
+        "trait vertical marque le barème de la loi n° 2022-19 ; aucun raccord n'est tracé entre "
+        "deux barèmes. Barèmes : @cgi2012, art. 173 ; @lfr2022, art. 52 ; le barème de 2013 est "
+        "tenu pour inchangé jusqu'aux revenus 2021, les lois de finances de 2014 à 2017 et de 2019 "
+        "n'ayant pas été examinées pour l'article 173. Indice : @bceaoeden ; l'indice n'étant pas "
+        "publié pour 2025 et 2026, l'onglet « Données » ne donne ces années qu'en FCFA courants. "
+        "Valeurs calculées, non observées."),
+    generated="{{< meta date >}}")
+```
 
 ## Les dispositifs secondaires {#sec-ir-secondaires}
 

@@ -177,10 +177,10 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "0a0c1c6ce0d8bf8ec929848dfa98e879d83352ba",
-   "figures": 2,
-   "mots_prose": 5250,
-   "n_cellules": 396,
+   "empreinte": "9676be736b972cb7b336113cc4803eba1db7e60a",
+   "figures": 3,
+   "mots_prose": 5792,
+   "n_cellules": 617,
    "titres": [
     "Table des matières",
     "1 L'impôt sur le revenu",
@@ -193,12 +193,13 @@
     "1.4.1 Revenus 2013 : un impôt unique et allégé",
     "1.4.2 Revenus 2022 : une tranche à 43 % pour les plus hauts revenus",
     "1.5 L'état du droit au 1 er janvier 2026",
-    "1.6 Les dispositifs secondaires",
-    "1.6.1 La retenue à la source sur les salaires et les pensions",
-    "1.6.2 Les revenus de capitaux mobiliers",
-    "1.6.3 La contribution globale unique",
-    "1.6.4 Les impositions particulières",
-    "1.7 Le rendement",
+    "1.6 Le barème année par année, en FCFA constants",
+    "1.7 Les dispositifs secondaires",
+    "1.7.1 La retenue à la source sur les salaires et les pensions",
+    "1.7.2 Les revenus de capitaux mobiliers",
+    "1.7.3 La contribution globale unique",
+    "1.7.4 Les impositions particulières",
+    "1.8 Le rendement",
     "Base législative",
     "Notations"
    ]
